@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-10-25",
-   "forms": 9,
-   "jobs": 5,
-   "flags": 1,
-   "AGT": 5,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-10-26",
    "forms": 24,
@@ -1997,61 +1987,6 @@
    "cm": "Foreman_East Ops 1",
    "note": "Crew killed the well then they replaced the tubing rubber",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 27 UNIT 3 2771JH",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SCARLET UNIT 2 2988NH",
-   "crew": "Michael Jobe / Robbie Henigan 1099",
-   "cm": "Foreman_East Ops 4",
-   "note": "Crew didn't have a tag line or spotter told them they had to have one",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-10-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MEEK LINDSAY 6L 12H",
-   "crew": "Ruben Rojo / Rolando Flores 1099",
-   "cm": "Foreman_West Ops 11",
-   "note": "Disconnect and flange installation",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MCCLINTIC A 8H",
-   "crew": "Michael Jobe / Robbie Henigan 1099",
-   "cm": "Foreman_East Ops 6",
-   "note": "Canceling due to hole in casing",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK N-13D 100H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]
