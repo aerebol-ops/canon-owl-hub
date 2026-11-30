@@ -6,45 +6,131 @@
   "ytdSubmitted": 3488,
   "ytdFilled": 2963,
   "pdfsScanned": 3560,
-  "totalSubmitted": 0,
-  "blankForms": 0,
+  "insightSince": "Sep 8, 2026",
+  "insightFallback": true,
+  "totalSubmitted": 1609,
+  "blankForms": 9,
+  "scoreboardSubmitted": 0,
+  "scoreboardBlank": 0,
   "excusedBlanks": 0,
-  "totalForms": 0,
-  "techs": 0,
-  "locations": 0,
-  "firstDate": "",
-  "lastDate": "",
-  "leftBetterYes": 0,
-  "leftBetterTotal": 0,
-  "observe": [],
-  "win": [],
-  "improvePct": 0,
-  "improveCount": 0,
+  "totalForms": 1600,
+  "techs": 227,
+  "locations": 1019,
+  "firstDate": "09/08/2026",
+  "lastDate": "11/10/2026",
+  "leftBetterYes": 1031,
+  "leftBetterTotal": 1043,
+  "observe": [
+    {
+      "label": "Job scope completed safely and as planned",
+      "n": 1269
+    },
+    {
+      "label": "Safety control measures were utilized(ex. Hot work/LOTO/Confined Space)",
+      "n": 1084
+    },
+    {
+      "label": "Evaluation and discussion of life saving rules",
+      "n": 1081
+    },
+    {
+      "label": "Atmospheric hazards tested prior to first break",
+      "n": 1071
+    },
+    {
+      "label": "Discussed and outlined exclusion zones",
+      "n": 1060
+    },
+    {
+      "label": "Repiratory protection utilized",
+      "n": 837
+    },
+    {
+      "label": "Communicated issues with PIC and corrected before work began",
+      "n": 762
+    },
+    {
+      "label": "Hold points utilized",
+      "n": 684
+    },
+    {
+      "label": "Stop work authority was discussed",
+      "n": 438
+    },
+    {
+      "label": "Unsafe conditions",
+      "n": 245
+    }
+  ],
+  "win": [
+    {
+      "label": "Strong communication between Canon technician and PIC",
+      "n": 1256
+    },
+    {
+      "label": "Strong communication between Canon technician and crews",
+      "n": 1242
+    },
+    {
+      "label": "Crew verified conditions in the field instead of relying on paperwork",
+      "n": 1140
+    },
+    {
+      "label": "All personnel on location work together effectively to mitigate any hazards",
+      "n": 1104
+    },
+    {
+      "label": "Life saving rules understood and discussed with all personnel on site",
+      "n": 1080
+    },
+    {
+      "label": "Standard rig up completed correctly with no rework required",
+      "n": 895
+    },
+    {
+      "label": "Last Minute Risk Assessment utilized",
+      "n": 806
+    },
+    {
+      "label": "Midland",
+      "n": 24
+    },
+    {
+      "label": "Midkiff",
+      "n": 16
+    },
+    {
+      "label": "TX 79706",
+      "n": 10
+    }
+  ],
+  "improvePct": 62,
+  "improveCount": 984,
   "improveQuotes": [
     {
-      "who": "Larry Jaramillo",
-      "date": "06/18/2026",
-      "text": "Utilize a cheater pipe from the beginning stages of the job instead of \u201cbouncing\u201d on the pipe wrench and risking a potential fall."
+      "who": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
+      "date": "11/10/2026",
+      "text": "Informed how arriving to location and what to do before job starts by company man. Park off to the side . When crew is on location in discussion is head of where placement is going to be of all equipment and vehicles\u2026"
     },
     {
-      "who": "Brianda Sandoval",
-      "date": "07/08/2026",
-      "text": "Set up a completely sealed exclusion zone \u2014 not just cones \u2014 because some people felt entitled to walk right in. I had to kick them out."
+      "who": "Humberto Salazar / Dermont Morgan 1099",
+      "date": "11/05/2026",
+      "text": "Translate Meeting to workers ,make sure everyone Understands Job ,Hazards!"
     },
     {
-      "who": "Nathan Contreras",
-      "date": "07/23/2026",
-      "text": "Do a pre-task briefing beforehand to ensure everyone is on the same page on job progression."
+      "who": "Stefanie Kirschke / Rolando Flores 1099",
+      "date": "10/31/2026",
+      "text": "Confirm equipment placement and crew positioning before starting to minimize unnecessary movement."
     },
     {
-      "who": "Ralph Forbes",
-      "date": "07/14/2026",
-      "text": "Language barrier is a concern \u2014 roustabouts speak and understand Spanish, not so good with English."
+      "who": "Nathan Contreras / Joseph Popillion 1099",
+      "date": "10/29/2026",
+      "text": "Better at communication about missing parts"
     },
     {
-      "who": "Jacob Hernandez",
-      "date": "07/25/2026",
-      "text": "Interpret the Spanish side of the 12 Life-Saving Rules."
+      "who": "Luis Zarate / Cindy Smith 1099",
+      "date": "10/26/2026",
+      "text": "Continue to grow my communication with crew and MT"
     }
   ],
   "people": []
