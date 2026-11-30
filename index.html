@@ -1296,6 +1296,20 @@
   .stars label:hover,
   .stars label:hover ~ label { color: var(--gold); }
 
+  /* Truck Inspections tab (11/30/2026) */
+  .tk-opt { display:flex; align-items:center; gap:10px; margin-top:8px; font-size:14px; font-weight:600; color:var(--text); cursor:pointer; }
+  .tk-opt input { width:auto; padding:0; margin:0; -webkit-appearance:auto; appearance:auto; width:20px; height:20px; flex-shrink:0; accent-color:var(--red); }
+  .tk-items { display:grid; grid-template-columns:1fr 1fr; gap:2px 14px; margin-top:6px; }
+  @media (max-width:560px) { .tk-items { grid-template-columns:1fr; } }
+  .tk-grid td, .tk-grid th { padding:7px 8px; white-space:nowrap; }
+  .tk-grid tr.hold { background:#fff5f5; }
+  .tk-grid tr.ok { background:#f0fdf4; }
+  .tk-cell-ok { display:inline-block; min-width:38px; text-align:center; background:#dcfce7; color:#166534; border-radius:6px; font-weight:800; font-size:11px; padding:3px 4px; }
+  .tk-cell-no { display:inline-block; min-width:38px; text-align:center; color:#b91c1c; font-weight:800; }
+  .tk-cell-cur { box-shadow: inset 0 0 0 2px var(--navy); }
+  .tk-two { display:flex; gap:10px; }
+  .tk-two > div { flex:1; min-width:0; }
+  .tk-two label { margin-top:16px; }
   .submit-btn {
     display: block;
     width: 100%;
@@ -1697,6 +1711,7 @@
     <button data-page="template" onclick="showPage('template', this)">Daily Template</button>
     <button data-page="submit" onclick="showPage('submit', this)">Submit Review</button>
     <button data-page="safetycomp" onclick="showPage('safetycomp', this)">Safety Compliance</button>
+    <button data-page="trucks" onclick="showPage('trucks', this)">Truck Inspections</button>
     <button data-page="fieldvisits" onclick="showPage('fieldvisits', this)">Field Visits</button>
     <button data-page="rentals" onclick="showPage('rentals', this)">Rentals</button>
     <button data-page="jobs" onclick="showPage('jobs', this)">Job Forms — Review &amp; Tracking</button>
@@ -2078,6 +2093,62 @@
   <div id="driving-content"></div>
   <div id="formcomp-content"></div>
   <div id="sc-content"></div>
+</div>
+
+<!-- ── TRUCK INSPECTIONS (11/30/2026) ── -->
+<div id="page-trucks" class="page">
+  <div id="trucks-content"><div style="padding:30px 0; text-align:center; color:var(--muted);">Loading truck inspections&hellip;</div></div>
+
+  <div class="section-label">Step 2 &mdash; Confirm to Leadership</div>
+  <div class="form-card" id="truck-confirm-form">
+    <h2>Weekly Truck Inspection &mdash; Leadership Confirmation</h2>
+    <p class="form-sub">Do the inspection and submit the <strong>Truck Inspection Form</strong> in the app first (photos + mileage). Then send this confirmation. It goes straight to <strong>Mike Lyons, Kyle Williams and the Team Leads</strong>. Leadership replies <strong>CLEARED</strong> &mdash; that is your release to drive for the week.</p>
+
+    <label for="tk-driver">Driver</label>
+    <select id="tk-driver" onchange="truckDriverPick()">
+      <option value="">Select your name...</option>
+      <option value="__other">Not listed / other</option>
+    </select>
+    <input type="text" id="tk-driver-other" placeholder="First and last name" style="display:none; margin-top:8px;">
+
+    <div class="tk-two">
+      <div><label for="tk-unit">Unit #</label><input type="text" id="tk-unit" inputmode="numeric" placeholder="e.g. 17"></div>
+      <div><label for="tk-div">Division</label>
+        <select id="tk-div"><option value="">Select...</option><option>WTX</option><option>ETX</option></select></div>
+    </div>
+    <div class="tk-two">
+      <div><label for="tk-date">Date inspected</label><input type="date" id="tk-date"></div>
+      <div><label for="tk-miles">Mileage</label><input type="text" id="tk-miles" inputmode="numeric" placeholder="Odometer"></div>
+    </div>
+
+    <label>Result</label>
+    <label class="tk-opt"><input type="radio" name="tk-result" value="pass" checked onchange="truckResultPick()"> Passed all 14 items</label>
+    <label class="tk-opt"><input type="radio" name="tk-result" value="fail" onchange="truckResultPick()"> One or more items failed</label>
+    <div id="tk-fail-wrap" style="display:none;">
+      <label style="margin-top:12px;">Which items failed?</label>
+      <div class="tk-items" id="tk-fail-items"></div>
+    </div>
+
+    <label for="tk-damage">New damage this week &mdash; what and how it happened (or "none")</label>
+    <textarea id="tk-damage" placeholder="Dent on passenger door, backing at location X &hellip; / none"></textarea>
+
+    <label for="tk-lead">Team Lead notified</label>
+    <select id="tk-lead">
+      <option value="">Select your Team Lead...</option>
+    </select>
+
+    <label class="tk-opt" style="margin-top:16px;"><input type="checkbox" id="tk-submitted"> I submitted the Truck Inspection Form in the app this week</label>
+
+    <button class="submit-btn" onclick="submitTruckConfirm()" style="margin-top:24px; width:100%;">Send Confirmation to Leadership &rarr;</button>
+    <p style="margin-top:12px; color:var(--muted); font-size:12px; text-align:center;">Opens your Mail app addressed to Mike &amp; Kyle, Team Leads copied. Hit Send.</p>
+  </div>
+
+  <div id="truck-confirm-sent" class="form-card" style="display:none; text-align:center;">
+    <div style="font-size:48px; margin-bottom:12px;">&#10003;</div>
+    <h2 style="color:var(--teal);">Confirmation Sent</h2>
+    <p class="form-sub">Mike, Kyle and the Team Leads have it. Watch for a <strong>CLEARED</strong> reply before you roll. Failed items: call your Team Lead the same day (30-Minute Loop).</p>
+    <button class="submit-btn" onclick="resetTruckConfirm()" style="margin-top:16px;">Submit Another</button>
+  </div>
 </div>
 
 <!-- ── FIELD VISITS ── -->
@@ -6702,6 +6773,287 @@ async function renderRentals() {
   <div style="font-size:11px;color:var(--muted);text-align:center;margin-bottom:14px;">Read from ${rj.source} &middot; updated ${fmtD(rj.generated)} by the daily sweep &middot; check history scanned across ${rj.boardsScanned.length} month board(s)</div>`;
 }
 
+// ── TRUCK INSPECTIONS (11/30/2026) ─────────────────────────
+// Data: truckinspections.json (make_truckinspections_json.py, daily sweep) —
+// parsed from the Dropbox Truck Inspection PDFs + unit roster + Matt Croom's
+// monthly report email. Policy: weekly inspection or the truck does not roll.
+let _tk = null;
+const TK_TO = ['mlyons@csrhigroup.com', 'kwilliams@csrhigroup.com'];
+const TK_CC = ['rsolis@csrhigroup.com', 'jhernandez@csrhigroup.com', 'csmith@csrhigroup.com', 'aclubb@csrhigroup.com'];
+const TK_LEADS = ['Ray Solis', 'Jacob Hernandez', 'Caleb Smith', 'Alex Clubb'];
+const TK_FAIL_ITEMS = ['Body damage', 'Windshield cracked', 'Mirrors', 'Headlights out', 'Brake lights out', 'Turn signals out',
+  'Tires under-inflated', 'Tire tread', 'Fluid leak under vehicle', 'Seatbelts', 'Horn', 'Wipers',
+  'Dashboard warning light on', 'Registration/insurance card missing'];
+
+function tkFmtD(iso, yr) {
+  if (!iso) return '—';
+  const [y, m, d] = iso.split('-');
+  return `${Number(m)}/${Number(d)}` + (yr ? `/${y.slice(2)}` : '');
+}
+function tkEsc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+function tkFillForm(tk) {
+  const ds = document.getElementById('tk-driver');
+  if (ds && ds.options.length <= 2) {
+    const units = (tk && tk.units) || [];
+    const other = ds.options[1];
+    units.forEach(u => {
+      const o = document.createElement('option');
+      o.value = u.driver; o.textContent = `${u.driver} — Unit ${u.unit} (${u.div})`;
+      o.dataset.unit = u.unit; o.dataset.div = u.div;
+      ds.insertBefore(o, other);
+    });
+    ((tk && tk.unassigned) || []).forEach(a => {
+      const o = document.createElement('option');
+      o.value = a.driver; o.textContent = `${a.driver} — no unit on list`;
+      ds.insertBefore(o, other);
+    });
+  }
+  const ls = document.getElementById('tk-lead');
+  if (ls && ls.options.length <= 1) {
+    const leads = (tk && tk.teamLeads) ? tk.teamLeads.map(l => l.name) : TK_LEADS;
+    leads.forEach(n => { const o = document.createElement('option'); o.textContent = n; ls.appendChild(o); });
+  }
+  const fi = document.getElementById('tk-fail-items');
+  if (fi && !fi.children.length) {
+    TK_FAIL_ITEMS.forEach(it => {
+      const l = document.createElement('label'); l.className = 'tk-opt';
+      const c = document.createElement('input'); c.type = 'checkbox'; c.value = it;
+      l.appendChild(c); l.appendChild(document.createTextNode(' ' + it));
+      fi.appendChild(l);
+    });
+  }
+  const dt = document.getElementById('tk-date');
+  if (dt && !dt.value) {
+    const n = new Date();
+    dt.value = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`;
+  }
+}
+function truckDriverPick() {
+  const ds = document.getElementById('tk-driver');
+  const o = ds.options[ds.selectedIndex];
+  document.getElementById('tk-driver-other').style.display = ds.value === '__other' ? 'block' : 'none';
+  if (o && o.dataset.unit) {
+    document.getElementById('tk-unit').value = o.dataset.unit;
+    document.getElementById('tk-div').value = o.dataset.div;
+  }
+}
+function truckResultPick() {
+  const fail = document.querySelector('input[name="tk-result"]:checked').value === 'fail';
+  document.getElementById('tk-fail-wrap').style.display = fail ? 'block' : 'none';
+}
+function submitTruckConfirm() {
+  const ds = document.getElementById('tk-driver');
+  const name = ds.value === '__other' ? document.getElementById('tk-driver-other').value.trim() : ds.value;
+  const unit = document.getElementById('tk-unit').value.trim();
+  const div = document.getElementById('tk-div').value;
+  const date = document.getElementById('tk-date').value;
+  const miles = document.getElementById('tk-miles').value.trim();
+  const fail = document.querySelector('input[name="tk-result"]:checked').value === 'fail';
+  const failed = fail ? [...document.querySelectorAll('#tk-fail-items input:checked')].map(c => c.value) : [];
+  const damage = document.getElementById('tk-damage').value.trim();
+  const lead = document.getElementById('tk-lead').value;
+  const submitted = document.getElementById('tk-submitted').checked;
+
+  if (!name || !unit || !date) { alert('Name, Unit # and date inspected are required.'); return; }
+  if (fail && !failed.length) { alert('Tick the item(s) that failed.'); return; }
+  if (!lead) { alert('Pick the Team Lead you notified.'); return; }
+  if (!submitted) { alert('Submit the Truck Inspection Form in the app first, then tick the box.'); return; }
+
+  const wk = _tk && _tk.currentWeek ? `${tkFmtD(_tk.currentWeek.start, true)} – ${tkFmtD(_tk.currentWeek.end, true)}` : '';
+  const dStr = (() => { const [y, m, d] = date.split('-'); return `${Number(m)}/${Number(d)}/${y}`; })();
+  const body = [
+    'TRUCK INSPECTION — WEEKLY CONFIRMATION',
+    wk ? `Week of: ${wk}` : null,
+    `Driver: ${name}`,
+    `Unit: ${unit}${div ? ' (' + div + ')' : ''}`,
+    `Inspected: ${dStr}${miles ? '   Mileage: ' + miles : ''}`,
+    `Result: ${fail ? 'FAILED — ' + failed.join('; ') : 'PASSED all 14 items'}`,
+    `New damage: ${damage || 'none reported'}`,
+    'Truck Inspection Form submitted in the app: YES',
+    `Team Lead notified: ${lead}`,
+    '',
+    'Leadership: reply CLEARED to release this truck for the week.',
+    'Sent from the Canon Owl Hub — Truck Inspections tab.',
+  ].filter(l => l !== null).join('\n');
+  const subject = `Truck Inspection Confirmation — Unit ${unit} — ${name} — ${dStr}${fail ? ' — FAILED ITEMS' : ''}`;
+  window.location.href = `mailto:${TK_TO.join(',')}?cc=${TK_CC.join(',')}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  setTimeout(() => {
+    document.getElementById('truck-confirm-form').style.display = 'none';
+    document.getElementById('truck-confirm-sent').style.display = 'block';
+  }, 500);
+}
+function resetTruckConfirm() {
+  ['tk-driver-other', 'tk-unit', 'tk-miles', 'tk-damage'].forEach(id => { document.getElementById(id).value = ''; });
+  document.getElementById('tk-driver').value = '';
+  document.getElementById('tk-div').value = '';
+  document.getElementById('tk-lead').value = '';
+  document.getElementById('tk-submitted').checked = false;
+  document.querySelector('input[name="tk-result"][value="pass"]').checked = true;
+  document.querySelectorAll('#tk-fail-items input').forEach(c => { c.checked = false; });
+  truckResultPick(); truckDriverPick();
+  document.getElementById('truck-confirm-sent').style.display = 'none';
+  document.getElementById('truck-confirm-form').style.display = 'block';
+  window.scrollTo(0, 0);
+}
+
+async function renderTruckInspections() {
+  const el = document.getElementById('trucks-content');
+  if (!el) return;
+  let tk = null;
+  try {
+    const r = await fetch('truckinspections.json?_=' + Date.now(), { cache: 'no-store' });
+    if (r.ok) tk = await r.json();
+  } catch (e) { tk = null; }
+  _tk = tk;
+  tkFillForm(tk);
+  if (!tk || !tk.units) {
+    el.innerHTML = `<div class="section-label">Truck Inspections</div>
+      <div style="background:var(--red);color:#fff;border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin-bottom:14px;">
+        <div style="font-size:18px;font-weight:800;">&#128666; Weekly Truck Inspection &mdash; Policy</div>
+        <div style="font-size:13px;margin-top:6px;line-height:1.5;">Every assigned company truck gets a Truck Inspection Form submitted every week. No inspection on file for the week = the truck does not roll until one is submitted.</div>
+      </div>
+      <div style="font-size:12px;color:var(--muted);text-align:center;margin-bottom:14px;">Status board unavailable (data file not loaded). The confirmation form below still works.</div>`;
+    return;
+  }
+
+  const weeks = tk.weeks || [];
+  const cur = tk.currentWeek || {};
+  const units = tk.units;
+  const cleared = units.filter(u => u.thisWeek);
+  const hold = units.filter(u => !u.thisWeek);
+  const m = tk.month || {};
+  const never30 = units.filter(u => !u.inspections30d);
+
+  const tile = (n, lbl, color) => `
+    <div style="flex:1;min-width:100px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:12px;text-align:center;">
+      <div style="font-size:26px;font-weight:900;color:${color};">${n}</div>
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:700;">${lbl}</div>
+    </div>`;
+
+  // week grid, grouped by division
+  const grid = div => {
+    const rows = units.filter(u => u.div === div).map(u => {
+      const cells = weeks.map(w => {
+        const hit = u.weeks[w.start];
+        const cur = w.current ? ' tk-cell-cur' : '';
+        if (hit) {
+          const bad = hit.failed && hit.failed.length;
+          return `<td style="text-align:center;"><span class="tk-cell-ok${cur}" title="${tkEsc(hit.failed.join('; '))}" style="${bad ? 'background:#fef3c7;color:#92400e;' : ''}">&#10003; ${tkFmtD(hit.date)}</span></td>`;
+        }
+        return `<td style="text-align:center;"><span class="tk-cell-no${cur}" style="${cur ? 'border-radius:6px;padding:3px 4px;' : ''}">&mdash;</span></td>`;
+      }).join('');
+      const last = u.lastInspected ? `${tkFmtD(u.lastInspected)} &middot; ${u.daysSince}d ago` : '<span style="color:#b91c1c;font-weight:800;">never</span>';
+      const chip = u.thisWeek
+        ? '<span style="display:inline-block;background:#dcfce7;color:#166534;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">CLEARED</span>'
+        : '<span style="display:inline-block;background:#fee2e2;color:#991b1b;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">HOLD &middot; not on file</span>';
+      return `<tr class="${u.thisWeek ? 'ok' : 'hold'}" style="border-top:1px solid #e5e7eb;">
+        <td style="font-weight:900;color:var(--navy);">${u.unit}</td>
+        <td style="font-size:12.5px;">${tkEsc(u.driver)}${u.lastFailed && u.lastFailed.length ? `<div style="font-size:10.5px;color:#92400e;white-space:normal;">last fail: ${tkEsc(u.lastFailed.join('; '))}</div>` : ''}</td>
+        <td>${chip}</td>
+        ${cells}
+        <td style="font-size:11.5px;color:#374151;">${last}</td>
+      </tr>`;
+    }).join('');
+    const n = units.filter(u => u.div === div).length, ok = units.filter(u => u.div === div && u.thisWeek).length;
+    return `
+    <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;">
+        <div style="font-size:13px;font-weight:800;color:var(--navy);">${div} &mdash; ${n} assigned trucks</div>
+        <div style="font-size:12px;font-weight:800;color:${ok === n ? '#16a34a' : '#b00020'};">${ok}/${n} inspected this week</div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="tk-grid" style="width:100%;border-collapse:collapse;min-width:720px;">
+          <thead><tr style="font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);text-align:left;">
+            <th>Unit</th><th>Driver</th><th>This week</th>
+            ${weeks.map(w => `<th style="text-align:center;${w.current ? 'color:var(--navy);font-weight:900;' : ''}">${w.current ? 'THIS WEEK<br>' : ''}${w.label}</th>`).join('')}
+            <th>Last inspected</th>
+          </tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+    </div>`;
+  };
+
+  // failed items & defects (newest first)
+  const defects = (tk.inspections || []).filter(r => (r.failed && r.failed.length) || r.damageNote);
+  const defRows = defects.map(r => `
+    <tr style="border-top:1px solid #e5e7eb;">
+      <td style="padding:7px 8px;white-space:nowrap;font-weight:700;">${tkFmtD(r.date)}</td>
+      <td style="padding:7px 8px;white-space:nowrap;">${tkEsc(r.driver)}</td>
+      <td style="padding:7px 8px;text-align:center;font-weight:800;color:var(--navy);">${r.unit != null ? r.unit : '<span style="color:#b91c1c;font-size:10.5px;white-space:nowrap;">not on list</span>'}</td>
+      <td style="padding:7px 8px;white-space:nowrap;font-size:12px;">${tkEsc(r.location)}</td>
+      <td style="padding:7px 8px;white-space:nowrap;font-size:12px;">${r.mileage != null ? r.mileage.toLocaleString() : '—'}</td>
+      <td style="padding:7px 8px;font-size:12px;color:#991b1b;font-weight:700;">${r.failed.length ? tkEsc(r.failed.join('; ')) : '<span style="color:#166534;">passed</span>'}</td>
+      <td style="padding:7px 8px;font-size:12px;color:#374151;min-width:160px;">${r.damageNote ? '&ldquo;' + tkEsc(r.damageNote) + '&rdquo;' : ''}${r.damagePhotos ? ` <span style="color:var(--muted);">(${r.damagePhotos} photo${r.damagePhotos > 1 ? 's' : ''})</span>` : ''}</td>
+    </tr>`).join('');
+
+  const rep = tk.report;
+  const repCard = rep ? `
+    <div class="section-label">Monthly Review &mdash; ${tkEsc(rep.month || m.label)}</div>
+    <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:14px;">
+      <div style="font-size:13px;line-height:1.6;color:#1a2233;margin-bottom:12px;">${tkEsc(rep.summary)}</div>
+      ${rep.topActions && rep.topActions.length ? `<div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--red);margin-bottom:6px;">Top actions</div>
+      <ol style="margin:0 0 12px 18px;padding:0;font-size:13px;line-height:1.55;">${rep.topActions.map(a => `<li style="margin-bottom:6px;">${tkEsc(a)}</li>`).join('')}</ol>` : ''}
+      ${rep.dataQuality && rep.dataQuality.length ? `<div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--navy);margin-bottom:6px;">Form &amp; data fixes</div>
+      <ul style="margin:0 0 8px 18px;padding:0;font-size:12.5px;line-height:1.55;color:#374151;">${rep.dataQuality.map(a => `<li style="margin-bottom:5px;">${tkEsc(a)}</li>`).join('')}</ul>` : ''}
+      <div style="font-size:11px;color:var(--muted);margin-top:8px;">From Matt Croom&rsquo;s <em>${tkEsc(rep.subject)}</em>, received ${rep.received ? rep.received.slice(0, 10).replace(/^(\d{4})-(\d\d)-(\d\d)$/, '$2/$3/$1') : ''}.</div>
+    </div>` : '';
+
+  const byItem = (m.byItem || []).map(x => `<span style="display:inline-block;background:#fee2e2;color:#991b1b;border-radius:6px;padding:3px 9px;font-size:11.5px;font-weight:700;margin:0 6px 6px 0;">${tkEsc(x.item)} &times;${x.n}</span>`).join('');
+
+  el.innerHTML = `
+  <div class="section-label">Truck Inspections &mdash; Weekly Policy &amp; Status</div>
+  <div style="background:var(--red);color:#fff;border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);margin-bottom:14px;">
+    <div style="font-size:18px;font-weight:800;">&#128666; Weekly Truck Inspection &mdash; Policy</div>
+    <div style="font-size:13px;margin-top:6px;line-height:1.55;">${tkEsc(tk.policy)}</div>
+    <div style="font-size:12px;margin-top:8px;opacity:.92;"><strong>This week:</strong> Mon ${tkFmtD(cur.start)} &ndash; Sun ${tkFmtD(cur.end)} &middot; weeks run Monday&ndash;Sunday</div>
+  </div>
+
+  <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
+    ${tile(`${cleared.length}/${units.length}`, 'Inspected this week', cleared.length === units.length ? '#16a34a' : '#b00020')}
+    ${tile(hold.length, 'On hold — no form this week', hold.length ? '#b00020' : '#16a34a')}
+    ${tile(`${m.trucksInspected || 0}/${m.trucksAssigned || units.length}`, `Trucks inspected — ${tkEsc(m.label || '')}`, 'var(--navy)')}
+    ${tile(m.failedItems || 0, `Failed items — ${tkEsc(m.label || '')}`, (m.failedItems ? '#92400e' : '#16a34a'))}
+  </div>
+
+  ${hold.length ? `
+  <div style="background:#fff5f5;border-left:4px solid #b00020;border-radius:8px;padding:12px 14px;margin-bottom:14px;">
+    <div style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#b00020;margin-bottom:6px;">&#9888; ${hold.length} truck${hold.length > 1 ? 's' : ''} with no inspection on file this week</div>
+    <div style="font-size:13px;color:#7f1d1d;line-height:1.7;">${hold.map(u => `<strong>Unit ${u.unit}</strong> ${tkEsc(u.driver)}`).join(' &nbsp;&middot;&nbsp; ')}</div>
+    ${never30.length ? `<div style="font-size:11.5px;color:#991b1b;margin-top:6px;"><strong>No inspection in 30+ days:</strong> ${never30.map(u => `Unit ${u.unit} (${tkEsc(u.driver)})`).join(', ')}.</div>` : ''}
+    <div style="font-size:11.5px;color:#991b1b;margin-top:6px;">Inspect, submit the form in the app, then send the confirmation below. The truck is released when leadership replies CLEARED.</div>
+  </div>` : `
+  <div style="background:#f0fdf4;border-left:4px solid #16a34a;border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:13px;color:#166534;font-weight:700;">Every assigned truck has an inspection on file this week.</div>`}
+
+  <div class="section-label">Step 1 &mdash; Inspection on File (last 6 weeks)</div>
+  ${grid('WTX')}
+  ${grid('ETX')}
+  ${tk.unassigned && tk.unassigned.length ? `
+  <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 16px;margin-bottom:14px;font-size:12.5px;color:#374151;line-height:1.6;">
+    <strong style="color:var(--navy);">Submitted a form but no truck on the unit list:</strong> ${tk.unassigned.map(a => `${tkEsc(a.driver)} (${a.inspections} form${a.inspections > 1 ? 's' : ''}, last ${tkFmtD(a.last)}${a.failed.length ? ', failed: ' + tkEsc(a.failed.join('; ')) : ''})`).join(' &middot; ')}. ${tk.excludedUnits && tk.excludedUnits.length ? `Not counted: ${tk.excludedUnits.map(x => `unit ${x.unit} (${tkEsc(x.note)})`).join(', ')}.` : ''}
+  </div>` : ''}
+
+  <div class="section-label">Failed Items &amp; Damage Reported</div>
+  <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px;">
+    ${byItem ? `<div style="margin-bottom:8px;">${byItem}</div>` : ''}
+    ${defRows ? `<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;min-width:760px;">
+      <thead><tr style="font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);text-align:left;">
+        <th style="padding:4px 8px;">Inspected</th><th style="padding:4px 8px;">Driver</th><th style="padding:4px 8px;text-align:center;">Unit</th><th style="padding:4px 8px;">Location</th><th style="padding:4px 8px;">Mileage</th><th style="padding:4px 8px;">Failed items</th><th style="padding:4px 8px;">Driver notes</th>
+      </tr></thead><tbody>${defRows}</tbody></table></div>` : '<div style="font-size:13px;color:#166534;font-weight:700;">No failed items on file.</div>'}
+  </div>
+
+  ${repCard}
+
+  <div class="section-label">How the Confirmation Path Works</div>
+  <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px;font-size:13px;line-height:1.6;color:#1a2233;">
+    <div style="margin-bottom:6px;"><strong style="color:var(--red);">1. Inspect &amp; submit.</strong> Walk the truck, take the photos, enter mileage, submit the Truck Inspection Form in the app. Once a week, every week.</div>
+    <div style="margin-bottom:6px;"><strong style="color:var(--red);">2. Confirm to leadership.</strong> Send the confirmation form below. It emails Mike Lyons and Kyle Williams directly, with the Team Leads copied.</div>
+    <div><strong style="color:var(--red);">3. Get CLEARED.</strong> Leadership replies CLEARED &mdash; that is your release for the week. Failed items: call your Team Lead the same day (30-Minute Loop). No form on file = no keys.</div>
+  </div>
+  <div style="font-size:11px;color:var(--muted);text-align:center;margin-bottom:14px;">${tkEsc(tk.source)} &middot; updated ${tkFmtD(tk.generated, true)} by the daily sweep</div>`;
+}
+
 function shareSopPdf() {
   const dateStr = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
   const imgUrl = new URL('sop/workover_4sensor_rev_b.jpg', location.href).href;
@@ -7338,6 +7690,7 @@ renderDriving();
 renderFormCompliance();
 renderFieldVisits();
 renderRentals();
+renderTruckInspections();
 renderJobLog();
 renderOwlStats();
 </script>

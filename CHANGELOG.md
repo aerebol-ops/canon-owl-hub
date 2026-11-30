@@ -4,6 +4,10 @@ Newest entries at top. Format: `YYYY-MM-DD | commit | description`
 
 ---
 
+## 2026-11-30
+
+- (pending commit) | Truck Inspections tab added to hub: nav button (after Safety Compliance), `#page-trucks` with policy banner (weekly inspection or the truck does not roll), this-week CLEARED/HOLD board, 6-week Mon–Sun coverage grid per unit (WTX/ETX), failed-items & damage table, Matt Croom's monthly report (top actions + form fixes), and a Leadership Confirmation form that mails Mike + Kyle with the four Team Leads copied (`mailto:`, same pattern as Submit Review). Data: `truckinspections.json` built by `_claude\make_truckinspections_json.py` from the Dropbox "Truck Inspection" PDFs + `COMPANY TRUCK UNIT NUMBERS.xlsx` + `_claude\matt_updates	ruck\`; runs in `run_sweep.ps1` after the Matt ingest; `fetch_matt_updates.ps1` now files "Truck Inspection Report" emails as type `truck`
+
 ## 2026-07-23
 
 - `2b8661c` | 30-Minute Loop tab added to hub: nav button (after Home) + home-screen quick-access link, `#page-loop` div with sticker photo (`thirty-minute-loop.jpg`, converted from Mike's HEIC), loop steps (Field → Regional → Corporate), red-flag examples (H2S scope change, running late, upset company man), and ground rules; nav buttons given `data-page` attributes and home quick-links switched from hardcoded `nav button[N]` indexes to `data-page` selectors so future nav changes can't break highlighting

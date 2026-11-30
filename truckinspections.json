@@ -1,0 +1,937 @@
+{
+  "generated": "2026-11-30",
+  "policy": "Every assigned company truck gets a Truck Inspection Form submitted every week (Mon–Sun). No inspection on file for the week = the truck does not roll until one is submitted.",
+  "source": "Dropbox · Truck Inspection (22 PDFs, 19 unique forms) · roster sheet \"Updated 11-17-2026\"",
+  "currentWeek": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "weeks": [
+    {
+      "start": "2026-10-26",
+      "end": "2026-11-01",
+      "label": "10/26–11/1",
+      "current": false
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "label": "11/2–11/8",
+      "current": false
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "label": "11/9–11/15",
+      "current": false
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "label": "11/16–11/22",
+      "current": false
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "label": "11/23–11/29",
+      "current": false
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "label": "11/30–12/6",
+      "current": true
+    }
+  ],
+  "units": [
+    {
+      "unit": 2,
+      "div": "WTX",
+      "driver": "Ray Solis",
+      "key": "RAY SOLIS",
+      "plate": "S39 9CJ",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {
+        "2026-11-02": {
+          "date": "2026-11-05",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-11-05",
+      "daysSince": 25,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 1,
+      "status": "hold"
+    },
+    {
+      "unit": 3,
+      "div": "WTX",
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "plate": "S20 5CJ",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": "2026-10-29",
+      "weeks": {
+        "2026-11-23": {
+          "date": "2026-11-25",
+          "failed": []
+        },
+        "2026-11-09": {
+          "date": "2026-11-13",
+          "failed": [
+            "Body damage"
+          ]
+        },
+        "2026-11-02": {
+          "date": "2026-11-06",
+          "failed": []
+        },
+        "2026-10-26": {
+          "date": "2026-10-29",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-11-25",
+      "daysSince": 5,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 3,
+      "status": "hold"
+    },
+    {
+      "unit": 4,
+      "div": "WTX",
+      "driver": "Pablo Soto",
+      "key": "PABLO SOTO",
+      "plate": "S21 7CJ",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 12,
+      "div": "WTX",
+      "driver": "Larry Jarmillo",
+      "key": "LARRY JARAMILLO",
+      "plate": "S47 2CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 13,
+      "div": "WTX",
+      "driver": "Ruben Rojo",
+      "key": "RUBEN ROJO",
+      "plate": "S47 3CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 15,
+      "div": "WTX",
+      "driver": "Dawson Drake",
+      "key": "DAWSON DRAKE",
+      "plate": "S46 3CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 17,
+      "div": "WTX",
+      "driver": "Bryan Medlin",
+      "key": "BRYAN MEDLIN",
+      "plate": "S46 6CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {
+        "2026-11-23": {
+          "date": "2026-11-29",
+          "failed": [
+            "Tire tread"
+          ]
+        },
+        "2026-11-16": {
+          "date": "2026-11-16",
+          "failed": [
+            "Tire tread",
+            "Registration/insurance card missing"
+          ]
+        },
+        "2026-11-09": {
+          "date": "2026-11-09",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-11-29",
+      "daysSince": 1,
+      "lastFailed": [
+        "Tire tread"
+      ],
+      "thisWeek": false,
+      "inspections30d": 4,
+      "status": "hold"
+    },
+    {
+      "unit": 18,
+      "div": "WTX",
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "plate": "S17 9CU",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {
+        "2026-11-23": {
+          "date": "2026-11-23",
+          "failed": [
+            "Windshield cracked",
+            "Tires under-inflated",
+            "Dashboard warning light on"
+          ]
+        },
+        "2026-11-16": {
+          "date": "2026-11-16",
+          "failed": []
+        },
+        "2026-11-02": {
+          "date": "2026-11-08",
+          "failed": [
+            "Windshield cracked"
+          ]
+        }
+      },
+      "lastInspected": "2026-11-23",
+      "daysSince": 7,
+      "lastFailed": [
+        "Windshield cracked",
+        "Tires under-inflated",
+        "Dashboard warning light on"
+      ],
+      "thisWeek": false,
+      "inspections30d": 3,
+      "status": "hold"
+    },
+    {
+      "unit": 19,
+      "div": "WTX",
+      "driver": "Tyrell Sanders",
+      "key": "TYRELL SANDERS",
+      "plate": "S17 5CU",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": "2026-11-13",
+      "weeks": {
+        "2026-11-09": {
+          "date": "2026-11-13",
+          "failed": [
+            "Body damage"
+          ]
+        }
+      },
+      "lastInspected": "2026-11-13",
+      "daysSince": 17,
+      "lastFailed": [
+        "Body damage"
+      ],
+      "thisWeek": false,
+      "inspections30d": 1,
+      "status": "hold"
+    },
+    {
+      "unit": 20,
+      "div": "WTX",
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "plate": "S18 0CU",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {
+        "2026-11-09": {
+          "date": "2026-11-13",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-11-13",
+      "daysSince": 17,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 1,
+      "status": "hold"
+    },
+    {
+      "unit": 6,
+      "div": "ETX",
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "plate": "S17 4CU",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {
+        "2026-11-23": {
+          "date": "2026-11-29",
+          "failed": []
+        },
+        "2026-11-16": {
+          "date": "2026-11-21",
+          "failed": []
+        },
+        "2026-11-09": {
+          "date": "2026-11-13",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-11-29",
+      "daysSince": 1,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 3,
+      "status": "hold"
+    },
+    {
+      "unit": 7,
+      "div": "ETX",
+      "driver": "Daniel Medrano",
+      "key": "DANIEL MEDRANO",
+      "plate": "S47 4CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 9,
+      "div": "ETX",
+      "driver": "Caleb Smith",
+      "key": "CALEB SMITH",
+      "plate": "S46 7CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 10,
+      "div": "ETX",
+      "driver": "Jimmy White",
+      "key": "JIMMY WHITE",
+      "plate": "S46 8CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 11,
+      "div": "ETX",
+      "driver": "Michael Hutt",
+      "key": "MICHAEL HUTT",
+      "plate": "S48 3CG",
+      "vehicle": "2026 RAM 2500",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 14,
+      "div": "ETX",
+      "driver": "Brey Rasco",
+      "key": "BREY RASCO",
+      "plate": "S10 5CS",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    },
+    {
+      "unit": 16,
+      "div": "ETX",
+      "driver": "Josh Blassingame",
+      "key": "JOSH BLASSINGAME",
+      "plate": "S46 4CG",
+      "vehicle": "2026 GMC Sierra 2500HD",
+      "since": null,
+      "weeks": {},
+      "lastInspected": null,
+      "daysSince": null,
+      "lastFailed": [],
+      "thisWeek": false,
+      "inspections30d": 0,
+      "status": "hold"
+    }
+  ],
+  "excludedUnits": [
+    {
+      "unit": 1,
+      "div": "ETX",
+      "note": "Returned To Barco"
+    },
+    {
+      "unit": 5,
+      "div": "ETX",
+      "note": "Kilgore Yard Spare"
+    },
+    {
+      "unit": 8,
+      "div": "WTX",
+      "note": "Wtx Spare"
+    },
+    {
+      "unit": 21,
+      "div": "WTX",
+      "note": "Awaiting Repair"
+    },
+    {
+      "unit": 22,
+      "div": "ETX",
+      "note": "Kilgore Yard"
+    }
+  ],
+  "unassigned": [
+    {
+      "driver": "Alexander Clubb",
+      "inspections": 1,
+      "last": "2026-11-18",
+      "failed": [
+        "Body damage",
+        "Fluid leak under vehicle"
+      ]
+    },
+    {
+      "driver": "Jacob Hernandez",
+      "inspections": 1,
+      "last": "2026-11-12",
+      "failed": [
+        "Dashboard warning light on"
+      ]
+    }
+  ],
+  "inspections": [
+    {
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "date": "2026-11-29",
+      "time": "14:43",
+      "submitted": "2026-11-29 14:45",
+      "submitDelayMin": 2,
+      "location": "Leesburg",
+      "address": "1091, County Road 3442, Leesburg, Texas 75451",
+      "mileage": 14408,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.29.2026_14.45.pdf",
+      "unit": 6,
+      "div": "ETX"
+    },
+    {
+      "driver": "Bryan Medlin",
+      "key": "BRYAN MEDLIN",
+      "date": "2026-11-29",
+      "time": "07:27",
+      "submitted": "2026-11-29 07:31",
+      "submitDelayMin": 4,
+      "location": "Midland",
+      "address": "Unnamed Road, Midland, TX 79706",
+      "mileage": 19352,
+      "failed": [
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.29.2026_07.30.pdf",
+      "unit": 17,
+      "div": "WTX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-11-25",
+      "time": "14:50",
+      "submitted": "2026-11-25 14:54",
+      "submitDelayMin": 4,
+      "location": "Midkiff",
+      "address": "Unnamed Road, Midkiff, TX 79755",
+      "mileage": 23130,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.25.2026_14.53.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
+    {
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "date": "2026-11-23",
+      "time": "07:41",
+      "submitted": "2026-11-23 07:43",
+      "submitDelayMin": 2,
+      "location": "Texon",
+      "address": "Unnamed Road, Texon, TX 76932",
+      "mileage": 31245,
+      "failed": [
+        "Windshield cracked",
+        "Tires under-inflated",
+        "Dashboard warning light on"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.23.2026_07.42.pdf",
+      "unit": 18,
+      "div": "WTX"
+    },
+    {
+      "driver": "Bryan Medlin",
+      "key": "BRYAN MEDLIN",
+      "date": "2026-11-23",
+      "time": "05:12",
+      "submitted": "2026-11-23 05:15",
+      "submitDelayMin": 3,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 18730,
+      "failed": [
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.23.2026_05.14.pdf",
+      "unit": 17,
+      "div": "WTX"
+    },
+    {
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "date": "2026-11-21",
+      "time": "11:10",
+      "submitted": "2026-11-21 11:12",
+      "submitDelayMin": 2,
+      "location": "Mt Pleasant",
+      "address": "609 Co Rd 1153, Mt Pleasant, TX 75455",
+      "mileage": 13880,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.21.2026_11.11.pdf",
+      "unit": 6,
+      "div": "ETX"
+    },
+    {
+      "driver": "Alexander Clubb",
+      "key": "ALEXANDER CLUBB",
+      "date": "2026-11-18",
+      "time": "15:13",
+      "submitted": "2026-11-18 15:19",
+      "submitDelayMin": 6,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 11238,
+      "failed": [
+        "Body damage",
+        "Fluid leak under vehicle"
+      ],
+      "answered": 14,
+      "damageNote": "Was damaged upon receiving truck.",
+      "damagePhotos": 6,
+      "file": "Truck Inspection Form-11.18.2026_15.19 (1).pdf",
+      "unit": null,
+      "div": null
+    },
+    {
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "date": "2026-11-16",
+      "time": "16:19",
+      "submitted": "2026-11-16 16:21",
+      "submitDelayMin": 2,
+      "location": "Andrews",
+      "address": "405 S Main St, Andrews, TX 79714",
+      "mileage": 30051,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.16.2026_16.20.pdf",
+      "unit": 18,
+      "div": "WTX"
+    },
+    {
+      "driver": "Bryan Medlin",
+      "key": "BRYAN MEDLIN",
+      "date": "2026-11-16",
+      "time": "07:27",
+      "submitted": "2026-11-16 07:31",
+      "submitDelayMin": 4,
+      "location": "Midland",
+      "address": "Unnamed Road, Midland, TX 79706",
+      "mileage": 18138,
+      "failed": [
+        "Tire tread",
+        "Registration/insurance card missing"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.16.2026_07.31.pdf",
+      "unit": 17,
+      "div": "WTX"
+    },
+    {
+      "driver": "Tyrell Sanders",
+      "key": "TYRELL SANDERS",
+      "date": "2026-11-13",
+      "time": "17:33",
+      "submitted": "2026-11-13 17:39",
+      "submitDelayMin": 6,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 33649,
+      "failed": [
+        "Body damage"
+      ],
+      "answered": 14,
+      "damageNote": "Wasn't from Tyrell",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.13.2026_17.38.pdf",
+      "unit": 19,
+      "div": "WTX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-11-13",
+      "time": "13:57",
+      "submitted": "2026-11-13 14:01",
+      "submitDelayMin": 4,
+      "location": "Tarzan",
+      "address": "Unnamed Road, Tarzan, TX 79783",
+      "mileage": 20929,
+      "failed": [
+        "Body damage"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.13.2026_14.00.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
+    {
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "date": "2026-11-13",
+      "time": "08:22",
+      "submitted": "2026-11-13 08:26",
+      "submitDelayMin": 4,
+      "location": "Midland",
+      "address": "4308 W CR-130, Midland, TX 79706",
+      "mileage": 19851,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.13.2026_08.25.pdf",
+      "unit": 20,
+      "div": "WTX"
+    },
+    {
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "date": "2026-11-13",
+      "time": "06:33",
+      "submitted": "2026-11-13 09:44",
+      "submitDelayMin": 191,
+      "location": "Mt Pleasant",
+      "address": "595 Co Rd 1153, Mt Pleasant, TX 75455",
+      "mileage": 13314,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.13.2026_09.43.pdf",
+      "unit": 6,
+      "div": "ETX"
+    },
+    {
+      "driver": "Jacob Hernandez",
+      "key": "JACOB HERNANDEZ",
+      "date": "2026-11-12",
+      "time": "11:58",
+      "submitted": "2026-11-12 12:03",
+      "submitDelayMin": 5,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 33649,
+      "failed": [
+        "Dashboard warning light on"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.12.2026_12.03.pdf",
+      "unit": null,
+      "div": null
+    },
+    {
+      "driver": "Bryan Medlin",
+      "key": "BRYAN MEDLIN",
+      "date": "2026-11-09",
+      "time": "05:01",
+      "submitted": "2026-11-09 05:06",
+      "submitDelayMin": 5,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 17176,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.09.2026_05.05.pdf",
+      "unit": 17,
+      "div": "WTX"
+    },
+    {
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "date": "2026-11-08",
+      "time": "10:40",
+      "submitted": "2026-11-08 10:42",
+      "submitDelayMin": 2,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 28358,
+      "failed": [
+        "Windshield cracked"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.08.2026_10.41.pdf",
+      "unit": 18,
+      "div": "WTX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-11-06",
+      "time": "13:45",
+      "submitted": "2026-11-06 15:25",
+      "submitDelayMin": 100,
+      "location": "Rankin",
+      "address": "3794 Farm to Market Rd 2594, Rankin, TX 79778",
+      "mileage": 19503,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.06.2026_15.25.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
+    {
+      "driver": "Raymundo Solis",
+      "key": "RAY SOLIS",
+      "date": "2026-11-05",
+      "time": "15:07",
+      "submitted": "2026-11-05 15:11",
+      "submitDelayMin": 4,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 32871,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.05.2026_15.10 (1).pdf",
+      "unit": 2,
+      "div": "WTX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-10-29",
+      "time": "16:23",
+      "submitted": "2026-11-02 05:13",
+      "submitDelayMin": 5090,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 17948,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "I just received truck and I did a truck inspection and theirs a dent and a scratch deep",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-11.02.2026_05.13 (1).pdf",
+      "unit": 3,
+      "div": "WTX"
+    }
+  ],
+  "month": {
+    "label": "November 2026",
+    "inspections": 18,
+    "drivers": 9,
+    "withFailure": 9,
+    "failedItems": 13,
+    "trucksInspected": 7,
+    "trucksAssigned": 17,
+    "fullWeeks": 4,
+    "truckWeeks": 68,
+    "truckWeeksHit": 15,
+    "truckWeeksMissed": 53,
+    "byItem": [
+      {
+        "item": "Tire tread",
+        "n": 3
+      },
+      {
+        "item": "Body damage",
+        "n": 3
+      },
+      {
+        "item": "Windshield cracked",
+        "n": 2
+      },
+      {
+        "item": "Dashboard warning light on",
+        "n": 2
+      },
+      {
+        "item": "Tires under-inflated",
+        "n": 1
+      },
+      {
+        "item": "Fluid leak under vehicle",
+        "n": 1
+      },
+      {
+        "item": "Registration/insurance card missing",
+        "n": 1
+      }
+    ]
+  },
+  "report": {
+    "subject": "Truck Inspection Report — November 2026",
+    "received": "2026-11-30T13:24",
+    "month": "November 2026",
+    "summary": "Nine drivers submitted 19 truck inspections in November 2026. Nine of them (47%) failed at least one item, for 13 failed items in total. Only 7 of the 17 trucks assigned to a driver were inspected at all.",
+    "topActions": [
+      "Unit 17 (Bryan Medlin): replace the tires. Tire tread failed on 11/16, 11/23 and 11/29. The 11/16 inspection also found the registration and insurance card missing.",
+      "Unit 18 (Stefanie Kirschke): fix the windshield and check the warning light. The cracked windshield was reported on 11/08 and again on 11/23. The 11/23 inspection also found low tire pressure and a dashboard warning light.",
+      "Alexander Clubb's truck: check the fluid leak. On 11/18 he reported a fluid leak and body damage that was already there when he received the truck. Neither Clubb nor his truck is on the unit list.",
+      "Unit 19: find out where the body damage came from. Jacob Hernandez marked no body damage on 11/12. Tyrell Sanders reported damage on 11/13, his first day with the truck, at the same 33,649 miles.",
+      "Follow up with the 10 drivers who submitted no inspections this month. They are listed under Compliance coverage."
+    ],
+    "dataQuality": [
+      "The form has no unit number or VIN field. I matched trucks by assigned driver and mileage. Add a required Unit # field.",
+      "Humberto Marquez-Salazar, 10/29: he marked \"No visible body damage\" as Yes but described \"a dent and a scratch\" on receiving the truck, with a photo.",
+      "Humberto Marquez-Salazar, 11/13: body damage was marked No, but there is no description or photo. Make the damage description and photo required whenever body damage is marked No.",
+      "Unit 19 handoff: Jacob Hernandez (11/12) and Tyrell Sanders (11/13) both logged 33,649 miles. Jacob reported no body damage, but Tyrell reported damage the next day. Require an inspection at every truck handoff.",
+      "Stefanie Kirschke, unit 18: the windshield failed on 11/08, passed on 11/16 and failed again on 11/23. Confirm whether it was repaired.",
+      "Duplicate files: three PDFs in the Dropbox folder have \"(1)\" copies (11/02, 11/05 and 11/18). Their content is identical, so I counted each inspection once."
+    ]
+  },
+  "items": [
+    "No visible body damage",
+    "Windshield/windows free of cracks",
+    "Mirrors intact and properly adjusted",
+    "Headlights functioning",
+    "Brake lights functioning",
+    "Turn signals functioning",
+    "Tires properly inflated",
+    "Tire tread acceptable",
+    "No fluid leaks under vehicle",
+    "Seatbelts operational",
+    "Horn functioning",
+    "Wipers functioning",
+    "Dashboard warning lights off",
+    "Vehicle registration and insurance card present"
+  ],
+  "teamLeads": [
+    {
+      "name": "Ray Solis",
+      "email": "rsolis@csrhigroup.com"
+    },
+    {
+      "name": "Jacob Hernandez",
+      "email": "jhernandez@csrhigroup.com"
+    },
+    {
+      "name": "Caleb Smith",
+      "email": "csmith@csrhigroup.com"
+    },
+    {
+      "name": "Alex Clubb",
+      "email": "aclubb@csrhigroup.com"
+    }
+  ],
+  "recipients": {
+    "to": [
+      "mlyons@csrhigroup.com",
+      "kwilliams@csrhigroup.com"
+    ],
+    "cc": [
+      "rsolis@csrhigroup.com",
+      "jhernandez@csrhigroup.com",
+      "csmith@csrhigroup.com",
+      "aclubb@csrhigroup.com"
+    ]
+  }
+}
