@@ -3138,9 +3138,9 @@
       "month": "November 2026",
       "year": 2026,
       "monthNum": 11,
-      "compliancePct": 94.9,
+      "compliancePct": 95.0,
       "overallPct": 94.6,
-      "overallYesTotal": 1270,
+      "overallYesTotal": 1271,
       "overallNoTotal": 72,
       "trailerInspYes": 221,
       "trailerReadyYes": 203,
@@ -3149,13 +3149,13 @@
       "trailerInspNo": 4,
       "trailerReadyNo": 23,
       "problemRows": 140,
-      "blanks": 168,
+      "blanks": 167,
       "employees": 74,
       "cleanEmployees": 44,
-      "dailyYesTotal": 846,
+      "dailyYesTotal": 847,
       "dailyNoTotal": 45,
       "rawRows": 1379,
-      "daysCovered": 24,
+      "daysCovered": 25,
       "sheetsInMonth": 30,
       "byDay": [
         {
@@ -3272,6 +3272,11 @@
           "date": "11/23",
           "missed": 4,
           "pct": 97
+        },
+        {
+          "date": "11/28",
+          "missed": 0,
+          "pct": 100
         },
         {
           "date": "11/29",

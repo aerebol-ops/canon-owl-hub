@@ -1,93 +1,114 @@
 {
-  "reportDate": "11/20",
-  "received": "2026-11-20T13:10",
-  "subject": "Fwd: GPS Health report 11/20 vs prior reports: 6 flagged (up from 3); 607 frozen 7 days on a low battery, 134 back on FM 1788, 138 on 4th straight report",
-  "summary": "Only 1 of last week's 3 cleared (504, self-recovered as expected). Nothing is dark 30+ days and the Andrews yard is clear for a second straight week. Biggest concern: 607 has not been touched. Its voltage (4.06V), temperature and last check-in (11/11) are identical to last week, so it is frozen, dark 7 days with a low battery, and it will not come back on its own. Second concern: 134 is back after one week off (7th appearance in 8 reports), now on South FM 1788 near Midland. Last week's note said \"if it was not swapped, expect it back\", and it is. Biggest improvement: 507 is back on the list but at 5.13V (was 4.03V on 11/4), which proves its batteries were changed; its outage this week is a coverage drop in Reagan Co., not a battery failure.",
-  "flagged": 6,
+  "reportDate": "11/30",
+  "received": "2026-11-30T08:51",
+  "subject": "GPS Health report 11/30 vs prior reports: 7 flagged (up from 6); 607 frozen 17 days, 3 Kilgore yard units dark, Andrews yard fault back (139)",
+  "summary": "7 trailers flagged on Robyn's 11/30 report (Monday; no report on 11/27), up from 6 on 11/20. Four of last week's six cleared: 134, 151, 127 and 507. 151, 127 and 507 all had good batteries and recovered on their own, as predicted. Nothing is dark 30+ days. The biggest concern is still 607. Its readings have been identical on three reports in a row (4.06V, 12.31 C, check-in 11/11), so it has been dark 17 days on a low battery and nobody has touched it. That makes it the longest current outage. New this week: three ETX trailers (112, 135, 609) went dark on Cox Drive in Kilgore, on the same street as our 1800 Cox Drive facility, within about two days of each other. All three have good batteries and lost GPS at the same moment they stopped reporting. That points to where they are parked over the holiday, not the batteries. The Andrews yard is back after two clean reports: 139 at 2092 SE 5501, with no GPS signal since 11/20. Biggest improvement: 139 now reads 5.07V. It was frozen at 3.63V in October, so its batteries were changed.",
+  "flagged": 7,
   "units": [
     {
       "trailer": "607",
       "tag": "ETX",
       "issue": "Not detected since 11/12 1:46 PM; low battery since 11/11",
-      "days": "7",
+      "days": "17",
       "location": "FM 1788, China Grove, TX (Permian), last connected 11/11 11:47 AM",
       "battery": "LOW, 4.06V, 12.31 C",
-      "checkin": "11/11 (FROZEN: identical to 11/13; 2/4 VzW)"
+      "checkin": "11/11 (FROZEN: identical on 11/13, 11/20, 11/30; 2/4 VzW)"
     },
     {
       "trailer": "138",
       "tag": "ETX",
       "issue": "Not detected since 11/17 6:35 PM",
-      "days": "2",
-      "location": "24.0 mi SE of Mexia, Leon Co., TX, last connected 11/19 4:26 PM",
+      "days": "12",
+      "location": "24.0 mi SE of Mexia, Leon Co., TX, last connected 11/28 4:31 PM",
       "battery": "OK, 5.13V, 18.81 C",
-      "checkin": "11/16 (NOT frozen: readings changed from 11/13; 1/4 AT&T)"
+      "checkin": "11/20 (battery readings unchanged since 11/20 report; touched the network 11/28 but no fresh data; 1/4 AT&T)"
     },
     {
-      "trailer": "151",
+      "trailer": "504",
       "tag": "WTX",
-      "issue": "Not detected since 11/17 7:38 PM",
+      "issue": "Not detected since 11/24 4:40 AM",
+      "days": "6",
+      "location": "44.3 mi SSE of Midland, Reagan Co., TX, last connected 11/23 3:19 PM",
+      "battery": "OK, 4.75V, 12.81 C",
+      "checkin": "11/23 (1/4, carrier blank)"
+    },
+    {
+      "trailer": "609",
+      "tag": "ETX",
+      "issue": "Not detected and No GPS signal since 11/28 3:52 AM",
       "days": "2",
-      "location": "22.0 mi SSW of Carlsbad, Eddy Co., NM, last connected 11/18 5:34 AM",
-      "battery": "OK, 5.01V, 10.06 C",
-      "checkin": "11/16 (1/4 AT&T)"
+      "location": "130 Cox Drive, Kilgore, TX, last connected 11/30 1:49 AM",
+      "battery": "OK, 5.03V, 3.94 C",
+      "checkin": "11/26 (still connecting; cell field blank)"
     },
     {
-      "trailer": "127",
-      "tag": "WTX",
-      "issue": "Not detected since 11/18 3:02 PM; No GPS signal since 11/20 1:45 AM",
-      "days": "1",
-      "location": "30.3 mi WSW of Hobbs, Lea Co., NM, last connected 11/20 1:44 AM",
-      "battery": "OK, 4.45V, 10.06 C",
-      "checkin": "11/17 (still connecting intermittently; 1/4 VzW)"
-    },
-    {
-      "trailer": "507",
-      "tag": "WTX",
-      "issue": "Not detected since 11/19 4:19 PM",
+      "trailer": "112",
+      "tag": "ETX",
+      "issue": "Not detected and No GPS signal since 11/29 1:08 PM",
       "days": "Under 1",
-      "location": "48.0 mi SSE of Midland, Reagan Co., TX, last connected 11/18 4:08 PM",
-      "battery": "OK, 5.13V, 17.94 C",
-      "checkin": "11/18 (1/4, carrier blank)"
+      "location": "138 Cox Drive, Kilgore, TX, last connected 11/29 11:08 PM",
+      "battery": "OK, 5.17V, 7.50 C",
+      "checkin": "11/28 (still connecting; 2/4 AT&T)"
     },
     {
-      "trailer": "134",
-      "tag": "WTX",
-      "issue": "Not detected and No GPS signal since 11/19 2:10 PM",
+      "trailer": "135",
+      "tag": "ETX",
+      "issue": "Not detected and No GPS signal since 11/30 1:14 AM",
       "days": "Under 1",
-      "location": "South FM 1788, Midland, TX, last connected 11/20 5:02 AM",
-      "battery": "OK, 5.20V, 9.94 C",
-      "checkin": "11/18 (still connecting intermittently; 1/4 VzW)"
+      "location": "134 Cox Drive, Kilgore, TX, last connected 11/29 11:09 PM",
+      "battery": "OK, 4.66V, 7.69 C",
+      "checkin": "11/28 (still connecting; 2/4 AT&T)"
+    },
+    {
+      "trailer": "139",
+      "tag": "WTX",
+      "issue": "Not detected since 11/30 4:19 AM; No GPS signal since 11/20 7:36 PM",
+      "days": "Under 1",
+      "location": "2092 SE 5501, 7.3 mi E of Andrews, TX (Andrews yard), last connected 11/30 2:12 AM",
+      "battery": "OK, 5.07V, 8.06 C",
+      "checkin": "11/29 (still connecting; 2/4 VzW)"
     }
   ],
   "trend": {
     "dates": [
-      "10/9",
       "10/16",
       "10/23",
       "10/30",
       "11/6",
       "11/13",
-      "11/20"
+      "11/20",
+      "11/30"
     ],
     "rows": [
       {
         "m": "Units flagged",
         "vals": [
-          "6",
           "5",
           "6",
           "4",
           "8",
           "3",
-          "6"
+          "6",
+          "7"
+        ]
+      },
+      {
+        "m": "Longest current outage",
+        "vals": [
+          "46 days",
+          "19 days",
+          "5 days",
+          "3 days",
+          "8 days",
+          "7 days",
+          "17 days (607)"
         ]
       },
       {
         "m": "Dark 30+ days",
         "vals": [
           "1",
-          "1",
+          "0",
           "0",
           "0",
           "0",
@@ -98,11 +119,11 @@
       {
         "m": "Low battery",
         "vals": [
-          "n/a",
           "3",
           "4",
           "1",
           "2",
+          "1",
           "1",
           "1 (607, dark, frozen)"
         ]
@@ -110,120 +131,78 @@
       {
         "m": "ETX / WTX by location",
         "vals": [
-          "3 / 3",
           "1 / 4",
           "1 / 5",
           "1 / 3",
           "5 / 3",
           "1 / 2",
-          "1 / 5"
+          "1 / 5",
+          "4 / 3"
         ]
       }
     ]
   },
   "improvements": [
-    "507's batteries were changed: 5.13V this week against 4.03V on 11/4. This is the first time the data itself confirms a battery change rather than inferring it from a unit dropping off.",
-    "504 self-recovered as predicted, and the Reagan Co. gap is now confirmed by three events.",
-    "No Andrews yard fault for the 2nd straight week (streak ended 11/13 after 8 reports).",
-    "Nothing dark 30+ days for the 5th straight week.",
-    "138 is no longer frozen: it checked in on 11/16, so it is alive and reachable."
+    "139's batteries were changed: 5.07V now against a frozen 3.63V in October. That closes the 139 battery question except for who did it and when.",
+    "4 of 6 cleared, and the self-recovery rule held again for good-battery units in known gaps (151, 127, 507).",
+    "Only one low-battery unit for the 4th straight report, and no new low-battery units.",
+    "Nothing dark 30+ days for the 6th straight report.",
+    "Jimmy White replied on 138 (11/20). It is the first GPS field reply since 10/30."
   ],
   "concerns": [
-    "607 was Priority 1 last week and nothing happened. Same readings, 7 days dark, low battery. This is the fourth low-battery unit in three weeks (507, 606, 607) and the first one left untouched for a full week after being flagged.",
-    "134 is a confirmed hardware fault that is still in service. 7 appearances in 8 reports, new batteries, and the fault has now followed the trailer off the Andrews yard. It has not been swapped.",
-    "FM 1788 again. 606 (11/4) and 607 (11/12) went dark on FM 1788 at China Grove, and 134 is now dark on South FM 1788 near Midland. 134's batteries are good, so this one is more likely hardware or coverage, but the road keeps showing up.",
-    "138 keeps dropping out. 4 straight reports, 5 episodes, all in Leon Co. or Fairfield. A reconnection for a day does not fix it.",
-    "Repeat offenders returning: 134, 151 and 507 are all back after a week off. \"Off the list\" has not meant \"fixed\" for these units.",
-    "No field replies on GPS since 10/30. None were found since the 11/13 report went to Jimmy White and Raymundo Solis (cc Robyn, Michael Lyons, Blake Walton). 507's battery change and 138's 11/16 check-in may have been field work, but nobody has said."
+    "607: 17 days dark, 3 reports frozen, Priority 1 twice and untouched. This is now the longest current outage. Left alone, it will be the first unit dark 30+ days since mid-October, around 12/11.",
+    "New Kilgore cluster. Three ETX units (112, 135, 609) went dark on Cox Drive, Kilgore, between 11/28 and 11/30. All have good batteries and lost GPS at the same time. 112 and 135 last connected within one minute of each other. This looks like where they are parked at the yard (indoors, stacked or under cover), not a hardware problem. If they stay dark once they leave the yard, that changes.",
+    "Andrews yard fault is back (139) after two clean reports, and it has had no GPS signal for 10 days while sitting at the yard. That is the same pattern as Kilgore: a parking spot without GPS.",
+    "138 has the longest outage in its chain (12 days). The cause is known (dead zone), but it has been on 5 straight reports and a reboot will not fix a coverage gap. It needs a visit, a hardware check, or a decision to accept it as dark while on that location.",
+    "134 is off the list, not fixed. It has dropped off and come back before. Without a confirmed gateway swap, expect it back.",
+    "No replies on 607, 134 or the confirmation items since the 11/20 report went to Blake, Jimmy and Robyn (cc Michael Lyons). Jimmy's reply on 138 is the only response."
   ],
   "actions": [
     {
       "trailer": "607",
-      "action": "Replace GPS batteries on location (FM 1788 China Grove / Stanton area). Frozen 7 days; it will not recover by itself. Retag ETX to WTX.",
+      "action": "Replace GPS batteries on location (FM 1788 China Grove / Stanton area). Frozen 17 days, 3 reports; it will not recover by itself. Retag ETX to WTX. Name an owner today.",
       "since": "11/11",
       "followup": false,
       "p": 1
     },
     {
       "trailer": "134",
-      "action": "Swap the gateway. Hardware fault confirmed (new batteries, 7 of 8 reports, fault follows the trailer). Currently on South FM 1788, Midland.",
+      "action": "Swap the gateway even though it is off the list this week (hardware fault, 7 of 8 reports). Confirm whether it has already been done.",
       "since": "10/9",
       "followup": false,
       "p": 2
     },
     {
       "trailer": "138",
-      "action": "Field visit SE of Mexia / Friendship area (Leon Co.): hardware check or gateway swap (4th straight report, 5th episode). Confirm whether anyone visited it around 11/16.",
+      "action": "Decide: visit and do a hardware check or swap, or accept it as dark while on this Leon Co. location (Jimmy confirms the trailer is there and secure). Record the decision.",
       "since": "11/4",
       "followup": false,
       "p": 3
     },
     {
-      "trailer": "151",
-      "action": "Watch; good batteries. If still dark next week, hardware check (3rd or later appearance). Confirm which job it is on near Carlsbad, NM. New",
-      "since": "11/20",
+      "trailer": "112, 135, 609",
+      "action": "Check where they are parked at the Kilgore yard (Cox Drive). Move them to open sky if they are indoors or under cover, and confirm they reconnect. If any stays dark after leaving the yard, reboot it and check the hardware.",
+      "since": "New 11/30",
       "followup": false,
       "p": 4
     },
     {
-      "trailer": "127, 507",
-      "action": "Watch; good batteries, expect self-recovery. 507 is in the known Reagan Co. gap. Keep an eye on 127's 4.45V.    New",
-      "since": "11/20",
+      "trailer": "139",
+      "action": "Same check at the Andrews yard: no GPS for 10 days while parked. Confirm where it is sitting after the door repair and move it to open sky.",
+      "since": "New 11/30 (No GPS since 11/20)",
       "followup": false,
       "p": 5
     },
     {
-      "trailer": "507",
-      "action": "Batteries confirmed changed by voltage (5.13V); record who changed them and when.",
-      "since": "11/13",
-      "followup": true,
+      "trailer": "504",
+      "action": "Watch; good batteries, in the known Reagan Co. gap at the same spot as 11/13. Expect it to recover on its own.",
+      "since": "New 11/30",
+      "followup": false,
       "p": 6
-    },
-    {
-      "trailer": "606",
-      "action": "Confirm batteries were changed, by whom and when.",
-      "since": "11/13",
-      "followup": true,
-      "p": 7
-    },
-    {
-      "trailer": "503, 139, 605",
-      "action": "Confirm batteries were changed, by whom and when.",
-      "since": "10/30",
-      "followup": true,
-      "p": 8
-    },
-    {
-      "trailer": "505",
-      "action": "Confirm whether a hardware check was done (4th or later appearance; off the list since 11/13).",
-      "since": "11/13",
-      "followup": true,
-      "p": 9
-    },
-    {
-      "trailer": "136",
-      "action": "Confirm the tracker was pulled or deactivated in Samsara (sold trailer).",
-      "since": "10/23",
-      "followup": true,
-      "p": 10
-    },
-    {
-      "trailer": "605, 608, 606, 607",
-      "action": "Correct region tags from ETX to WTX in Samsara.",
-      "since": "10/23",
-      "followup": true,
-      "p": 11
-    },
-    {
-      "trailer": "134",
-      "action": "Get the date Blake changed the batteries.",
-      "since": "10/30",
-      "followup": true,
-      "p": 12
     }
   ],
   "note": "Samsara GPS tracker health on Canon trailers, from Matt Croom's weekly report.",
   "ingested": {
-    "folder": "2026-11-20_1310_hwH7iAAA"
+    "folder": "2026-11-30_0851_hyMRXAAA"
   }
 }
