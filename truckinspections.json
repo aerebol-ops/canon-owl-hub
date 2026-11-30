@@ -62,7 +62,9 @@
       "lastInspected": "2026-11-05",
       "daysSince": 25,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
       "status": "hold"
     },
@@ -97,7 +99,9 @@
       "lastInspected": "2026-11-25",
       "daysSince": 5,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 3,
       "status": "hold"
     },
@@ -113,7 +117,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -129,7 +135,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -145,7 +153,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -161,7 +171,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -197,7 +209,9 @@
       "lastFailed": [
         "Tire tread"
       ],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 4,
       "status": "hold"
     },
@@ -236,7 +250,9 @@
         "Tires under-inflated",
         "Dashboard warning light on"
       ],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 3,
       "status": "hold"
     },
@@ -261,7 +277,9 @@
       "lastFailed": [
         "Body damage"
       ],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
       "status": "hold"
     },
@@ -282,7 +300,9 @@
       "lastInspected": "2026-11-13",
       "daysSince": 17,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
       "status": "hold"
     },
@@ -311,7 +331,9 @@
       "lastInspected": "2026-11-29",
       "daysSince": 1,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 3,
       "status": "hold"
     },
@@ -327,7 +349,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -343,7 +367,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -359,7 +385,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -375,7 +403,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -391,7 +421,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     },
@@ -407,7 +439,9 @@
       "lastInspected": null,
       "daysSince": null,
       "lastFailed": [],
+      "confirmation": null,
       "thisWeek": false,
+      "cleared": false,
       "inspections30d": 0,
       "status": "hold"
     }
@@ -888,6 +922,7 @@
       "Duplicate files: three PDFs in the Dropbox folder have \"(1)\" copies (11/02, 11/05 and 11/18). Their content is identical, so I counted each inspection once."
     ]
   },
+  "confirmations": [],
   "items": [
     "No visible body damage",
     "Windshield/windows free of cracks",

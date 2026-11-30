@@ -1304,6 +1304,8 @@
   .tk-grid td, .tk-grid th { padding:7px 8px; white-space:nowrap; }
   .tk-grid tr.hold { background:#fff5f5; }
   .tk-grid tr.ok { background:#f0fdf4; }
+  .tk-grid tr.sub { background:#fffbeb; }
+  .tk-cell-mail { display:inline-block; min-width:38px; text-align:center; background:#dbeafe; color:#1e40af; border-radius:6px; font-weight:800; font-size:11px; padding:3px 4px; }
   .tk-cell-ok { display:inline-block; min-width:38px; text-align:center; background:#dcfce7; color:#166534; border-radius:6px; font-weight:800; font-size:11px; padding:3px 4px; }
   .tk-cell-no { display:inline-block; min-width:38px; text-align:center; color:#b91c1c; font-weight:800; }
   .tk-cell-cur { box-shadow: inset 0 0 0 2px var(--navy); }
@@ -6924,6 +6926,8 @@ async function renderTruckInspections() {
   const hold = units.filter(u => !u.thisWeek);
   const m = tk.month || {};
   const never30 = units.filter(u => !u.inspections30d);
+  const clr = units.filter(u => u.cleared);
+  const confs = tk.confirmations || [];
 
   const tile = (n, lbl, color) => `
     <div style="flex:1;min-width:100px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:12px;text-align:center;">
@@ -6939,15 +6943,20 @@ async function renderTruckInspections() {
         const cur = w.current ? ' tk-cell-cur' : '';
         if (hit) {
           const bad = hit.failed && hit.failed.length;
-          return `<td style="text-align:center;"><span class="tk-cell-ok${cur}" title="${tkEsc(hit.failed.join('; '))}" style="${bad ? 'background:#fef3c7;color:#92400e;' : ''}">&#10003; ${tkFmtD(hit.date)}</span></td>`;
+          const cls = hit.viaEmail ? 'tk-cell-mail' : 'tk-cell-ok';
+          const sym = hit.viaEmail ? '&#9993;' : '&#10003;';
+          return `<td style="text-align:center;"><span class="${cls}${cur}" title="${hit.viaEmail ? 'hub confirmation email (form PDF not exported yet). ' : ''}${tkEsc(hit.failed.join('; '))}" style="${bad ? 'background:#fef3c7;color:#92400e;' : ''}">${sym} ${tkFmtD(hit.date)}</span></td>`;
         }
         return `<td style="text-align:center;"><span class="tk-cell-no${cur}" style="${cur ? 'border-radius:6px;padding:3px 4px;' : ''}">&mdash;</span></td>`;
       }).join('');
       const last = u.lastInspected ? `${tkFmtD(u.lastInspected)} &middot; ${u.daysSince}d ago` : '<span style="color:#b91c1c;font-weight:800;">never</span>';
-      const chip = u.thisWeek
-        ? '<span style="display:inline-block;background:#dcfce7;color:#166534;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">CLEARED</span>'
-        : '<span style="display:inline-block;background:#fee2e2;color:#991b1b;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">HOLD &middot; not on file</span>';
-      return `<tr class="${u.thisWeek ? 'ok' : 'hold'}" style="border-top:1px solid #e5e7eb;">
+      const cf = u.confirmation;
+      const chip = u.cleared
+        ? `<span style="display:inline-block;background:#dcfce7;color:#166534;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">CLEARED &middot; ${tkEsc(cf.cleared.by)}</span>`
+        : u.thisWeek
+          ? `<span style="display:inline-block;background:#fef3c7;color:#92400e;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">${cf ? 'SUBMITTED &middot; awaiting CLEARED' : 'FORM ON FILE &middot; send confirmation'}</span>`
+          : '<span style="display:inline-block;background:#fee2e2;color:#991b1b;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:800;white-space:nowrap;">HOLD &middot; not on file</span>';
+      return `<tr class="${u.cleared ? 'ok' : (u.thisWeek ? 'sub' : 'hold')}" style="border-top:1px solid #e5e7eb;">
         <td style="font-weight:900;color:var(--navy);">${u.unit}</td>
         <td style="font-size:12.5px;">${tkEsc(u.driver)}${u.lastFailed && u.lastFailed.length ? `<div style="font-size:10.5px;color:#92400e;white-space:normal;">last fail: ${tkEsc(u.lastFailed.join('; '))}</div>` : ''}</td>
         <td>${chip}</td>
@@ -7011,7 +7020,8 @@ async function renderTruckInspections() {
   </div>
 
   <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
-    ${tile(`${cleared.length}/${units.length}`, 'Inspected this week', cleared.length === units.length ? '#16a34a' : '#b00020')}
+    ${tile(`${cleared.length}/${units.length}`, 'Submitted this week', cleared.length === units.length ? '#16a34a' : '#b00020')}
+    ${tile(`${clr.length}`, 'Cleared by leadership', clr.length ? '#16a34a' : 'var(--navy)')}
     ${tile(hold.length, 'On hold — no form this week', hold.length ? '#b00020' : '#16a34a')}
     ${tile(`${m.trucksInspected || 0}/${m.trucksAssigned || units.length}`, `Trucks inspected — ${tkEsc(m.label || '')}`, 'var(--navy)')}
     ${tile(m.failedItems || 0, `Failed items — ${tkEsc(m.label || '')}`, (m.failedItems ? '#92400e' : '#16a34a'))}
@@ -7025,6 +7035,26 @@ async function renderTruckInspections() {
     <div style="font-size:11.5px;color:#991b1b;margin-top:6px;">Inspect, submit the form in the app, then send the confirmation below. The truck is released when leadership replies CLEARED.</div>
   </div>` : `
   <div style="background:#f0fdf4;border-left:4px solid #16a34a;border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:13px;color:#166534;font-weight:700;">Every assigned truck has an inspection on file this week.</div>`}
+
+  <div class="section-label">Confirmations Received (hub form &rarr; Mike &amp; Kyle)</div>
+  <div class="tk-conf" style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 16px;margin-bottom:14px;">
+    ${confs.length ? confs.map(c => {
+      const v = c.cleared && c.cleared.verdict;
+      const tag = v === 'cleared'
+        ? `<span style="background:#dcfce7;color:#166534;border-radius:99px;padding:2px 9px;font-size:10.5px;font-weight:800;white-space:nowrap;">CLEARED &middot; ${tkEsc(c.cleared.by)} ${c.cleared.at ? c.cleared.at.slice(11) : ''}</span>`
+        : v === 'hold'
+          ? '<span style="background:#fee2e2;color:#991b1b;border-radius:99px;padding:2px 9px;font-size:10.5px;font-weight:800;white-space:nowrap;">NOT CLEARED</span>'
+          : '<span style="background:#fef3c7;color:#92400e;border-radius:99px;padding:2px 9px;font-size:10.5px;font-weight:800;white-space:nowrap;">awaiting CLEARED reply</span>';
+      const when = `${tkFmtD(c.received.slice(0, 10))} ${c.received.slice(11)}`;
+      return `<div style="display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:7px 0;border-top:1px solid #f1f5f9;font-size:12.5px;">
+        <span style="color:var(--muted);white-space:nowrap;">${when}</span>
+        <strong style="color:var(--navy);">${tkEsc(c.driver)}</strong><span>Unit ${c.unit != null ? c.unit : '?'}${c.div ? ' (' + c.div + ')' : ''}</span>
+        <span style="color:${c.result === 'fail' ? '#991b1b' : '#166534'};font-weight:700;">${c.result === 'fail' ? 'FAILED: ' + tkEsc((c.failed || []).join('; ')) : 'passed'}</span>
+        ${c.lead ? `<span style="color:var(--muted);">lead: ${tkEsc(c.lead)}</span>` : ''}
+        ${tag}
+      </div>`;
+    }).join('') : '<div style="font-size:12.5px;color:var(--muted);">No confirmations received yet. The sweep checks the mailbox three times a day plus every evening; a confirmation shows here within a few hours, and flips to CLEARED when Mike or Kyle replies with the word CLEARED.</div>'}
+  </div>
 
   <div class="section-label">Step 1 &mdash; Inspection on File (last 6 weeks)</div>
   ${grid('WTX')}

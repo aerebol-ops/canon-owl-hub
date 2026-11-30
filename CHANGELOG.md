@@ -6,6 +6,7 @@ Newest entries at top. Format: `YYYY-MM-DD | commit | description`
 
 ## 2026-11-30
 
+- (truck sweep) | Truck Inspections tab now closes the loop from the mailbox: `_claudeetch_truck_mail.ps1` (read-only Graph) files hub confirmation emails, Mike/Kyle CLEARED replies and any emailed form PDFs; builder marks units CLEARED / SUBMITTED (awaiting CLEARED) / HOLD and lists confirmations; new Windows task "Canon Owl Truck Inspection Sweep" (`truck_sweep.ps1`, daily 6:30 / 10:00 / 13:00) pushes only `truckinspections.json`; nightly `run_sweep.ps1` also fetches truck mail
 - `e465443` | Truck Inspections tab added to hub: nav button (after Safety Compliance), `#page-trucks` with policy banner (weekly inspection or the truck does not roll), this-week CLEARED/HOLD board, 6-week Mon–Sun coverage grid per unit (WTX/ETX), failed-items & damage table, Matt Croom's monthly report (top actions + form fixes), and a Leadership Confirmation form that mails Mike + Kyle with the four Team Leads copied (`mailto:`, same pattern as Submit Review). Data: `truckinspections.json` built by `_claude\make_truckinspections_json.py` from the Dropbox "Truck Inspection" PDFs + `COMPANY TRUCK UNIT NUMBERS.xlsx` + `_claude\matt_updates	ruck\`; runs in `run_sweep.ps1` after the Matt ingest; `fetch_matt_updates.ps1` now files "Truck Inspection Report" emails as type `truck`
 
 ## 2026-07-23
