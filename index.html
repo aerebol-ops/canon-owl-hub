@@ -6899,6 +6899,82 @@ function resetTruckConfirm() {
   window.scrollTo(0, 0);
 }
 
+function shareTruckPdf() {
+  const tk = _tk;
+  if (!tk || !tk.units) { alert('Truck inspection data has not loaded yet — try again in a moment.'); return; }
+  const E = tkEsc, F = tkFmtD;
+  const cur = tk.currentWeek || {}, units = tk.units, m = tk.month || {}, rep = tk.report || {};
+  const sub = units.filter(u => u.thisWeek), clr = units.filter(u => u.cleared), hold = units.filter(u => !u.thisWeek);
+  const stamp = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+  const chip = u => u.cleared
+    ? `<span class="c ok">CLEARED${u.confirmation && u.confirmation.cleared && u.confirmation.cleared.by ? ' &middot; ' + E(u.confirmation.cleared.by) : ''}</span>`
+    : u.thisWeek ? '<span class="c sub">SUBMITTED &middot; awaiting CLEARED</span>' : '<span class="c no">HOLD &middot; not on file</span>';
+  const table = div => {
+    const us = units.filter(u => u.div === div), k = us.filter(u => u.thisWeek).length;
+    const rows = us.map(u => `<tr class="${u.cleared ? 'ok' : (u.thisWeek ? 'sub' : 'no')}"><td class="u">${u.unit}</td><td>${E(u.driver)}</td><td>${chip(u)}</td>
+      <td class="s">${u.lastInspected ? `${F(u.lastInspected)} &middot; ${u.daysSince}d ago` : '<b style="color:#b91c1c">never</b>'}</td><td class="s amber">${E((u.lastFailed || []).join('; '))}</td></tr>`).join('');
+    return `<div class="card"><div class="ch"><span>${div} &mdash; ${us.length} assigned trucks</span><span class="${k === us.length ? 'g' : 'r'}">${k}/${us.length} on file this week</span></div>
+      <table><thead><tr><th>Unit</th><th>Driver</th><th>This week</th><th>Last inspected</th><th>Last failed items</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  };
+  const defects = (tk.inspections || []).filter(r => (r.failed && r.failed.length) || r.damageNote).slice(0, 12);
+  const drows = defects.map(r => `<tr><td class="s"><b>${F(r.date)}</b></td><td class="s">${E(r.driver)}</td><td class="u s">${r.unit != null ? r.unit : '<span class="amber">not on list</span>'}</td>
+    <td class="s">${E(r.location || '')}</td><td class="s red">${r.failed.length ? E(r.failed.join('; ')) : '<span class="g">passed</span>'}</td><td class="s">${r.damageNote ? '&ldquo;' + E(r.damageNote) + '&rdquo;' : ''}</td></tr>`).join('');
+  const actions = (rep.topActions || []).slice(0, 5).map(a => `<li>${E(a)}</li>`).join('');
+  const byitem = (m.byItem || []).map(x => `<span class="pill">${E(x.item)} &times;${x.n}</span>`).join(' &nbsp;');
+  const tiles = [
+    [`${sub.length}/${units.length}`, 'Submitted this week', sub.length === units.length ? '#16a34a' : '#b00020'],
+    [`${clr.length}`, 'Cleared by leadership', clr.length ? '#16a34a' : '#1F3864'],
+    [`${hold.length}`, 'On hold — no form', hold.length ? '#b00020' : '#16a34a'],
+    [`${m.trucksInspected || 0}/${m.trucksAssigned || units.length}`, `Trucks inspected — ${E(m.label || '')}`, '#1F3864'],
+    [`${m.failedItems || 0}`, `Failed items — ${E(m.label || '')}`, '#92400e'],
+  ].map(([n, l, c]) => `<div class="tile"><div class="n" style="color:${c}">${n}</div><div class="l">${l}</div></div>`).join('');
+  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Canon_Safety-Truck_Inspection_Status</title><style>
+  body{font-family:'Segoe UI',Arial,sans-serif;margin:0;padding:24px;color:#1a2233;width:752px;font-size:12px;}
+  .hdr{background:#1F3864;color:#fff;border-radius:10px;padding:14px 18px;margin-bottom:10px;border-bottom:4px solid #BF8F00;}
+  .hdr h1{margin:0;font-size:20px;} .hdr .sub{font-size:11px;opacity:.85;margin-top:4px;}
+  .pol{background:#C00000;color:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;}
+  .pol .t{font-size:15px;font-weight:800;margin-bottom:4px;} .pol .b{font-size:12.5px;line-height:1.5;}
+  .tiles{display:flex;gap:8px;margin-bottom:10px;}
+  .tile{flex:1;border:1px solid #e5e7eb;border-radius:8px;padding:8px 6px;text-align:center;}
+  .tile .n{font-size:22px;font-weight:900;} .tile .l{font-size:9px;text-transform:uppercase;letter-spacing:.4px;color:#666;font-weight:700;margin-top:2px;}
+  .warn{background:#fff5f5;border-left:4px solid #b00020;border-radius:6px;padding:9px 12px;margin-bottom:10px;font-size:12px;line-height:1.6;color:#7f1d1d;}
+  .warn .t{font-weight:800;text-transform:uppercase;letter-spacing:.4px;color:#b00020;font-size:11px;margin-bottom:3px;}
+  .sec{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#666;margin:12px 0 6px;}
+  .card{border:1px solid #e5e7eb;border-radius:8px;padding:10px 12px;margin-bottom:10px;}
+  .ch{display:flex;justify-content:space-between;font-weight:800;color:#1F3864;font-size:12.5px;margin-bottom:6px;}
+  .g{color:#16a34a;} .r{color:#b00020;} .red{color:#991b1b;font-weight:700;} .amber{color:#92400e;}
+  table{width:100%;border-collapse:collapse;}
+  th{font-size:9.5px;text-transform:uppercase;letter-spacing:.4px;color:#666;text-align:left;padding:3px 6px;}
+  td{padding:5px 6px;border-top:1px solid #eef0f3;vertical-align:top;} td.u{font-weight:900;color:#1F3864;} td.s{font-size:11px;}
+  tr.ok td{background:#f0fdf4;} tr.sub td{background:#fffbeb;} tr.no td{background:#fff5f5;}
+  .c{display:inline-block;border-radius:99px;padding:2px 8px;font-size:9.5px;font-weight:800;white-space:nowrap;}
+  .c.ok{background:#dcfce7;color:#166534;} .c.sub{background:#fef3c7;color:#92400e;} .c.no{background:#fee2e2;color:#991b1b;}
+  .pill{display:inline-block;background:#fee2e2;color:#991b1b;border-radius:6px;padding:2px 7px;font-size:10.5px;font-weight:700;margin-bottom:4px;}
+  ol{margin:4px 0 0 18px;padding:0;line-height:1.5;} li{margin-bottom:4px;}
+  .steps div{margin-bottom:5px;line-height:1.5;} .steps b{color:#C00000;}
+  .foot{margin-top:12px;font-size:10px;color:#777;text-align:center;}
+  </style></head><body>
+  <div class="hdr"><h1>Truck Inspections &mdash; Weekly Policy &amp; Status</h1>
+  <div class="sub">Canon Safety &middot; week of Mon ${F(cur.start)} &ndash; Sun ${F(cur.end)} &middot; as of ${stamp}</div></div>
+  <div class="pol"><div class="t">&#128666; Weekly Truck Inspection &mdash; Policy</div><div class="b">${E(tk.policy)}</div></div>
+  <div class="tiles">${tiles}</div>
+  ${hold.length ? `<div class="warn"><div class="t">&#9888; ${hold.length} truck${hold.length !== 1 ? 's' : ''} with no inspection on file this week</div>${hold.map(u => `<b>Unit ${u.unit}</b> ${E(u.driver)}`).join(' &nbsp;&middot;&nbsp; ')}<div style="margin-top:4px;font-size:11px;">Inspect, submit the form in the app, then send the confirmation from the hub. The truck is released when leadership replies CLEARED.</div></div>` : '<div class="warn" style="background:#f0fdf4;border-color:#16a34a;color:#166534;font-weight:700;">Every assigned truck has an inspection on file this week.</div>'}
+  <div class="sec">This week &mdash; inspection on file</div>${table('WTX')}${table('ETX')}
+  <div class="sec">Failed items &amp; damage reported &mdash; ${E(m.label || '')}</div>
+  <div class="card">${byitem ? `<div style="margin-bottom:6px;">${byitem}</div>` : ''}<table><thead><tr><th>Inspected</th><th>Driver</th><th>Unit</th><th>Location</th><th>Failed items</th><th>Driver notes</th></tr></thead><tbody>${drows}</tbody></table></div>
+  ${actions ? `<div class="sec">Top actions &mdash; from Matt Croom&rsquo;s ${E(rep.month || '')} report</div><div class="card"><ol>${actions}</ol></div>` : ''}
+  <div class="sec">How to get cleared</div>
+  <div class="card steps">
+    <div><b>1. Inspect &amp; submit.</b> Walk the truck, take the photos, enter mileage, submit the Truck Inspection Form in the app. Once a week, every week.</div>
+    <div><b>2. Confirm to leadership.</b> Open the hub &rarr; Truck Inspections &rarr; &ldquo;Leadership Confirmation&rdquo; form. It emails Mike Lyons and Kyle Williams with the Team Leads copied.</div>
+    <div><b>3. Get CLEARED.</b> Mike or Kyle replies CLEARED &mdash; that is your release for the week. Failed items: call your Team Lead the same day (30-Minute Loop). No form on file = no keys.</div>
+    <div style="margin-top:6px;font-size:11.5px;">Hub: <b>${location.origin + location.pathname}</b> &rarr; Truck Inspections</div>
+  </div>
+  <div class="foot">Canon Safety Owl Hub &middot; Truck Inspections &middot; ${E(tk.source || '')} &middot; generated ${stamp}</div>
+  </body></html>`;
+  sharePdfFromHtml(html);
+}
+
 async function renderTruckInspections() {
   const el = document.getElementById('trucks-content');
   if (!el) return;
@@ -7018,6 +7094,7 @@ async function renderTruckInspections() {
     <div style="font-size:13px;margin-top:6px;line-height:1.55;">${tkEsc(tk.policy)}</div>
     <div style="font-size:12px;margin-top:8px;opacity:.92;"><strong>This week:</strong> Mon ${tkFmtD(cur.start)} &ndash; Sun ${tkFmtD(cur.end)} &middot; weeks run Monday&ndash;Sunday</div>
   </div>
+  <button class="owl-pdf-btn" onclick="shareTruckPdf()" style="display:block; width:100%; background:var(--navy); color:#fff; border:2px solid var(--gold); border-radius:8px; padding:13px; font-weight:700; font-size:14px; cursor:pointer; margin-bottom:14px;">&#128196; Share as PDF &mdash; Text or Email</button>
 
   <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
     ${tile(`${cleared.length}/${units.length}`, 'Submitted this week', cleared.length === units.length ? '#16a34a' : '#b00020')}
