@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-10-26",
-   "forms": 24,
-   "jobs": 13,
-   "flags": 0,
-   "AGT": 13,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-10-27",
    "forms": 25,
@@ -1844,149 +1834,6 @@
    "cm": "Colt Williams",
    "note": "Arrived on location at 7:40 waited on sonic to grease the wing valve and fo",
    "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WILDE B 2",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "James Glass",
-   "note": "Set up exclusion zone around pump Jack killed well and then replaced packin",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17F 6H",
-   "crew": "Bryan Medlin / Dermont Morgan 1099",
-   "cm": "",
-   "note": "Arrived on location at 7:15 MT was on site as well as the working crew",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17E 5H",
-   "crew": "Bryan Medlin / Dermont Morgan 1099",
-   "cm": "Wes Tankersley",
-   "note": "Arrived at 7:15 MT was already on site as well as the working crew",
-   "psms": "Energy Isolation",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17C 3H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "STROUP 48 #2",
-   "crew": "Luis Zarate / Cindy Smith 1099",
-   "cm": "Foreman_East Ops 5",
-   "note": "Crew replaced wellhead parts",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "STIMSON NAIL W17M 13H",
-   "crew": "Jacob Hernandez / Humberto Salazar",
-   "cm": "",
-   "note": "Good communication between my and all crew",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SCHARBAUER RANCH 8B 802H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ROBBIE 17A-8-F 2811H",
-   "crew": "Dawson Drake / Bobby Galindo 1099",
-   "cm": "",
-   "note": "Crew worked in unison open communication was utilized",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "KENNETH 1 B",
-   "crew": "Jerry Gonzales / Joseph Popillion 1099",
-   "cm": "Waco Richards",
-   "note": "Crew change rubbers on well and upgrade valves",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JRS FARMS 13EB 102H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JRS FARMS 13EA 101H",
-   "crew": "Jeremy Norris / Gael \"Antonio\" Avila 1099",
-   "cm": "Brian Murphree",
-   "note": "Same crew understood everything and the job went good and safely",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DONALD L HUTT C 3672",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-26",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CURRIE 55 #1",
-   "crew": "Luis Zarate / Cindy Smith 1099",
-   "cm": "Foreman_East Ops 1",
-   "note": "Crew killed the well then they replaced the tubing rubber",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]
