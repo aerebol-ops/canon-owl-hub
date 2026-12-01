@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-01",
   "policy": "Every assigned company truck gets a Truck Inspection Form submitted every week (Mon–Sun). No inspection on file for the week = the truck does not roll until one is submitted.",
-  "source": "Dropbox · Truck Inspection (22 PDFs, 19 unique forms) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection (32 PDFs, 29 unique forms) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -77,6 +77,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": "2026-10-29",
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        },
         "2026-11-23": {
           "date": "2026-11-25",
           "failed": []
@@ -96,14 +100,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-11-25",
-      "daysSince": 6,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
-      "status": "hold"
+      "inspections30d": 4,
+      "status": "submitted"
     },
     {
       "unit": 4,
@@ -131,15 +135,24 @@
       "plate": "S47 2CG",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
-      "lastFailed": [],
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": [
+            "Tire tread"
+          ]
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
+      "lastFailed": [
+        "Tire tread"
+      ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 13,
@@ -167,15 +180,20 @@
       "plate": "S46 3CG",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 17,
@@ -186,6 +204,12 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": [
+            "Tire tread"
+          ]
+        },
         "2026-11-23": {
           "date": "2026-11-29",
           "failed": [
@@ -204,16 +228,16 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-11-29",
-      "daysSince": 2,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [
         "Tire tread"
       ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 4,
-      "status": "hold"
+      "inspections30d": 5,
+      "status": "submitted"
     },
     {
       "unit": 18,
@@ -224,6 +248,13 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": [
+            "Windshield cracked",
+            "Tire tread"
+          ]
+        },
         "2026-11-23": {
           "date": "2026-11-23",
           "failed": [
@@ -243,18 +274,17 @@
           ]
         }
       },
-      "lastInspected": "2026-11-23",
-      "daysSince": 8,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [
         "Windshield cracked",
-        "Tires under-inflated",
-        "Dashboard warning light on"
+        "Tire tread"
       ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
-      "status": "hold"
+      "inspections30d": 4,
+      "status": "submitted"
     },
     {
       "unit": 19,
@@ -363,15 +393,20 @@
       "plate": "S46 7CG",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 10,
@@ -381,15 +416,24 @@
       "plate": "S46 8CG",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
-      "lastFailed": [],
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": [
+            "Windshield cracked"
+          ]
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
+      "lastFailed": [
+        "Windshield cracked"
+      ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 11,
@@ -399,15 +443,20 @@
       "plate": "S48 3CG",
       "vehicle": "2026 RAM 2500",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 14,
@@ -417,15 +466,20 @@
       "plate": "S10 5CS",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 16,
@@ -490,9 +544,204 @@
       "failed": [
         "Dashboard warning light on"
       ]
+    },
+    {
+      "driver": "Joshua Blassingame",
+      "inspections": 1,
+      "last": "2026-12-01",
+      "failed": []
     }
   ],
   "inspections": [
+    {
+      "driver": "Jimmy White",
+      "key": "JIMMY WHITE",
+      "date": "2026-12-01",
+      "time": "15:32",
+      "submitted": "2026-12-01 15:38",
+      "submitDelayMin": 6,
+      "location": "Mt Pleasant",
+      "address": "595 Co Rd 1153, Mt Pleasant, TX 75455",
+      "mileage": 34324,
+      "failed": [
+        "Windshield cracked"
+      ],
+      "answered": 14,
+      "damageNote": "Rock chip on windshield, fixed with filler at Safelite. Crack is still visible Notes: Driving down the Hwy 176 and rock flew up from passing heavy haul truck and hit windshield.",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_15.37.pdf",
+      "unit": 10,
+      "div": "ETX"
+    },
+    {
+      "driver": "Michael Hutt",
+      "key": "MICHAEL HUTT",
+      "date": "2026-12-01",
+      "time": "14:55",
+      "submitted": "2026-12-01 14:58",
+      "submitDelayMin": 3,
+      "location": "Kilgore yard",
+      "address": "137 Glendale St, Kilgore, TX 75662",
+      "mileage": 23750,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_14.58.pdf",
+      "unit": 11,
+      "div": "ETX"
+    },
+    {
+      "driver": "Brey Rasco",
+      "key": "BREY RASCO",
+      "date": "2026-12-01",
+      "time": "13:52",
+      "submitted": "2026-12-01 13:55",
+      "submitDelayMin": 3,
+      "location": "Oakwood",
+      "address": "740 Fcr 340, Oakwood, TX 75855",
+      "mileage": 23486,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_13.55.pdf",
+      "unit": 14,
+      "div": "ETX"
+    },
+    {
+      "driver": "Caleb Smith",
+      "key": "CALEB SMITH",
+      "date": "2026-12-01",
+      "time": "12:47",
+      "submitted": "2026-12-01 12:56",
+      "submitDelayMin": 9,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 13409,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_12.55.pdf",
+      "unit": 9,
+      "div": "ETX"
+    },
+    {
+      "driver": "Dawson Drake",
+      "key": "DAWSON DRAKE",
+      "date": "2026-12-01",
+      "time": "12:08",
+      "submitted": "2026-12-01 12:14",
+      "submitDelayMin": 6,
+      "location": "Andrews",
+      "address": "Unnamed Road, Andrews, TX 79714",
+      "mileage": 40030,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_12.14.pdf",
+      "unit": 15,
+      "div": "WTX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-12-01",
+      "time": "09:41",
+      "submitted": "2026-12-01 09:47",
+      "submitDelayMin": 6,
+      "location": "Big Lake",
+      "address": "1065, Rocker B Lane, Big Lake, Texas 76932",
+      "mileage": 23715,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_09.47.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
+    {
+      "driver": "Bryan Medlin",
+      "key": "BRYAN MEDLIN",
+      "date": "2026-12-01",
+      "time": "09:34",
+      "submitted": "2026-12-01 12:28",
+      "submitDelayMin": 174,
+      "location": "Unnamed Road, Hobbs, NM 88240",
+      "address": "Unnamed Road, Hobbs, NM 88240",
+      "mileage": 19910,
+      "failed": [
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_12.28.pdf",
+      "unit": 17,
+      "div": "WTX"
+    },
+    {
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "date": "2026-12-01",
+      "time": "08:16",
+      "submitted": "2026-12-01 08:19",
+      "submitDelayMin": 3,
+      "location": "Texon",
+      "address": "Unnamed Road, Texon, TX 76932",
+      "mileage": 32676,
+      "failed": [
+        "Windshield cracked",
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "No new damage",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_08.18.pdf",
+      "unit": 18,
+      "div": "WTX"
+    },
+    {
+      "driver": "Joshua Blassingame",
+      "key": "JOSHUA BLASSINGAME",
+      "date": "2026-12-01",
+      "time": "06:21",
+      "submitted": "2026-12-01 10:39",
+      "submitDelayMin": 258,
+      "location": "Jewett",
+      "address": "FM 39, Jewett, TX 75846",
+      "mileage": 29096,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_10.38.pdf",
+      "unit": null,
+      "div": null
+    },
+    {
+      "driver": "Larry Jaramillo",
+      "key": "LARRY JARAMILLO",
+      "date": "2026-12-01",
+      "time": "05:02",
+      "submitted": "2026-12-01 08:31",
+      "submitDelayMin": 209,
+      "location": "Midkiff",
+      "address": "Unnamed Road, Midkiff, TX 79755",
+      "mileage": 26723,
+      "failed": [
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "Back passenger Notes: Front passenger Notes: Front driver Notes: Rear driver Notes: No Damage, but tailgate does not open, since I was issued the pickup, also back tires are wearing down...",
+      "damagePhotos": 3,
+      "file": "Truck Inspection Form-12.01.2026_08.31.pdf",
+      "unit": 12,
+      "div": "WTX"
+    },
     {
       "driver": "Justin Pack",
       "key": "JUSTIN PACK",
@@ -859,45 +1108,25 @@
     }
   ],
   "month": {
-    "label": "November 2026",
-    "inspections": 18,
-    "drivers": 9,
-    "withFailure": 9,
-    "failedItems": 13,
-    "trucksInspected": 7,
+    "label": "December 2026",
+    "inspections": 10,
+    "drivers": 10,
+    "withFailure": 4,
+    "failedItems": 5,
+    "trucksInspected": 9,
     "trucksAssigned": 17,
-    "fullWeeks": 4,
-    "truckWeeks": 68,
-    "truckWeeksHit": 15,
-    "truckWeeksMissed": 53,
+    "fullWeeks": 0,
+    "truckWeeks": 0,
+    "truckWeeksHit": 0,
+    "truckWeeksMissed": 0,
     "byItem": [
       {
         "item": "Tire tread",
         "n": 3
       },
       {
-        "item": "Body damage",
-        "n": 3
-      },
-      {
         "item": "Windshield cracked",
         "n": 2
-      },
-      {
-        "item": "Dashboard warning light on",
-        "n": 2
-      },
-      {
-        "item": "Tires under-inflated",
-        "n": 1
-      },
-      {
-        "item": "Fluid leak under vehicle",
-        "n": 1
-      },
-      {
-        "item": "Registration/insurance card missing",
-        "n": 1
       }
     ]
   },
