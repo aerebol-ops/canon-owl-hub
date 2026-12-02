@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-02",
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (50 PDFs, 36 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (51 PDFs, 37 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -445,7 +445,7 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "failed": []
         },
         "2026-11-09": {
@@ -453,8 +453,8 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-01",
-      "daysSince": 1,
+      "lastInspected": "2026-12-02",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 06:06",
@@ -469,7 +469,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 2,
+      "inspections30d": 3,
       "status": "cleared"
     },
     {
@@ -760,6 +760,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "date": "2026-12-02",
+      "time": "06:09",
+      "submitted": "2026-12-02 06:12",
+      "submitDelayMin": 3,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 21456,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.02.2026_06.12.pdf",
+      "unit": 20,
+      "div": "WTX"
+    },
     {
       "driver": "Pablo Soto",
       "key": "PABLO SOTO",
@@ -1529,7 +1547,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 17,
+    "inspections": 18,
     "drivers": 16,
     "withFailure": 7,
     "failedItems": 9,
