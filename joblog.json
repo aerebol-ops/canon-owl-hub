@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 65,
-  "weekForms": 127,
-  "weekFlagRate": 17,
-  "weekWells": 62,
-  "weekCrews": 16
+  "weekJobs": 48,
+  "weekForms": 95,
+  "weekFlagRate": 15,
+  "weekWells": 47,
+  "weekCrews": 8
  },
  "days": [
-  {
-   "date": "2026-10-27",
-   "forms": 25,
-   "jobs": 15,
-   "flags": 0,
-   "AGT": 15,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-10-28",
    "forms": 27,
@@ -3758,171 +3748,6 @@
    "cm": "",
    "note": "Set up exclusion zone around wellhead to perform a wellhead reconnect",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 178B 18H",
-   "crew": "Ruben Rojo / Dermont Morgan 1099",
-   "cm": "Bryan Hamilton",
-   "note": "A reconnect on well head, team was thoroughly talked through on all LSRA's",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SPRAYBERRY DRIVER 303H",
-   "crew": "",
-   "cm": "",
-   "note": "They couldn't get the valves to hold",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SPRAYBERRY DRIVER #304H",
-   "crew": "",
-   "cm": "",
-   "note": "Arrived on location at approximately 1300 waited for LoTo and sonic to grea",
-   "psms": "Energy Isolation",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SEMPLE #1",
-   "crew": "Larry Jaramillo / William \"Jimmy\" Cooper 1099",
-   "cm": "Foreman_West Ops 7",
-   "note": "Everyone worked good together",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Robbie 17A-8 2815",
-   "crew": "Luis Zarate / Cindy Smith 1099",
-   "cm": "",
-   "note": "Crew replaced spools on wellhead but they were the wrong ones and had to wa",
-   "psms": "Hot Work",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ROBBIE 17A-8-F 2811H",
-   "crew": "Luis Zarate / Cindy Smith 1099",
-   "cm": "",
-   "note": "Crew replaced a spool on the wellhead that wasn't correct from yesterday",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Parks 2526SH",
-   "crew": "Andrew Bailey / Humberto Salazar",
-   "cm": "Bryan Hamilton",
-   "note": "Job planned , crew working safely to complete task",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Davit Arm",
-   "well": "PRATT VAUGHN 21F 106H",
-   "crew": "Nathan Contreras / Rolando Flores 1099",
-   "cm": "Shelly Thiel",
-   "note": "We observed a reconnect / conversion done on a well",
-   "psms": "Confined Space Entry",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NORTHEAST SCHARBAUER 1220H",
-   "crew": "Michael Jobe / Bobby Galindo 1099",
-   "cm": "Shelly Thiel",
-   "note": "Had a little h2s when checking let it air out went to 0 safe to work",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MCMASTER C 2",
-   "crew": "Jerry Gonzales / Baldemar Bracomontes 1099",
-   "cm": "Waco Richards",
-   "note": "Had pre task meeting, job task involved breaking containment and line of fi",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MASSEY UNIT 4313H",
-   "crew": "Jeremy Norris / Tyrell Sanders",
-   "cm": "Foreman_West Ops 8",
-   "note": "Replacing 2inch piping",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "KYLE 2600 UNIT 2 2625SH",
-   "crew": "Andrew Bailey / Humberto Salazar",
-   "cm": "Andrew Mcfadden",
-   "note": "Good verbal communication, team work",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DONOVAN WILLIS E32A 201H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BEND 45 #1",
-   "crew": "Larry Jaramillo / William \"Jimmy\" Cooper 1099",
-   "cm": "",
-   "note": "H2S minor was on the kill truck operator's hard hat, above the safe zone",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-27",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ALDWELL M R40 101H",
-   "crew": "Bryan Medlin / Barthol \"Bj\" Caesar 1099",
-   "cm": "Colt Williams",
-   "note": "Arrived on location at 7:40 waited on sonic to grease the wing valve and fo",
-   "psms": "Atmospheric Monitoring",
    "flag": false
   }
  ]
