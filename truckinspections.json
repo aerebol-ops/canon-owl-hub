@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-01",
-  "policy": "Every assigned company truck gets a Truck Inspection Form submitted every week (Mon–Sun). No inspection on file for the week = the truck does not roll until one is submitted.",
-  "source": "Dropbox · Truck Inspection (33 PDFs, 30 unique forms) · roster sheet \"Updated 11-17-2026\"",
+  "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (50 PDFs, 36 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -54,19 +54,23 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        },
         "2026-11-02": {
           "date": "2026-11-05",
           "failed": []
         }
       },
-      "lastInspected": "2026-11-05",
-      "daysSince": 26,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
-      "status": "hold"
+      "inspections30d": 2,
+      "status": "submitted"
     },
     {
       "unit": 3,
@@ -171,15 +175,26 @@
       "plate": "S47 3CG",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
-      "lastFailed": [],
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": [
+            "Body damage",
+            "Registration/insurance card missing"
+          ]
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
+      "lastFailed": [
+        "Body damage",
+        "Registration/insurance card missing"
+      ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     },
     {
       "unit": 15,
@@ -304,6 +319,12 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": "2026-11-13",
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": [
+            "Registration/insurance card missing"
+          ]
+        },
         "2026-11-09": {
           "date": "2026-11-13",
           "failed": [
@@ -311,16 +332,16 @@
           ]
         }
       },
-      "lastInspected": "2026-11-13",
-      "daysSince": 18,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [
-        "Body damage"
+        "Registration/insurance card missing"
       ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
-      "status": "hold"
+      "inspections30d": 2,
+      "status": "submitted"
     },
     {
       "unit": 20,
@@ -331,19 +352,23 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        },
         "2026-11-09": {
           "date": "2026-11-13",
           "failed": []
         }
       },
-      "lastInspected": "2026-11-13",
-      "daysSince": 18,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
-      "status": "hold"
+      "inspections30d": 2,
+      "status": "submitted"
     },
     {
       "unit": 6,
@@ -354,6 +379,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        },
         "2026-11-23": {
           "date": "2026-11-29",
           "failed": []
@@ -367,14 +396,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-11-29",
-      "daysSince": 2,
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
-      "status": "hold"
+      "inspections30d": 4,
+      "status": "submitted"
     },
     {
       "unit": 7,
@@ -414,7 +443,7 @@
       "confirmation": null,
       "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
+      "inspections30d": 2,
       "status": "submitted"
     },
     {
@@ -498,15 +527,20 @@
       "plate": "S46 4CG",
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
-      "weeks": {},
-      "lastInspected": null,
-      "daysSince": null,
+      "weeks": {
+        "2026-11-30": {
+          "date": "2026-12-01",
+          "failed": []
+        }
+      },
+      "lastInspected": "2026-12-01",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 0,
-      "status": "hold"
+      "inspections30d": 1,
+      "status": "submitted"
     }
   ],
   "excludedUnits": [
@@ -555,7 +589,7 @@
       ]
     },
     {
-      "driver": "Joshua Blassingame",
+      "driver": "Ralph Forbes",
       "inspections": 1,
       "last": "2026-12-01",
       "failed": []
@@ -600,7 +634,12 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_15.37.pdf",
       "unit": 10,
-      "div": "ETX"
+      "div": "ETX",
+      "review": {
+        "status": "FOLLOW UP",
+        "note": "Rock chip from heavy-haul truck on Hwy 176; filled at Safelite, crack still visible.",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Michael Hutt",
@@ -618,7 +657,12 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_14.58.pdf",
       "unit": 11,
-      "div": "ETX"
+      "div": "ETX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Brey Rasco",
@@ -636,7 +680,12 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_13.55.pdf",
       "unit": 14,
-      "div": "ETX"
+      "div": "ETX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Caleb Smith",
@@ -654,7 +703,12 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_12.55.pdf",
       "unit": 9,
-      "div": "ETX"
+      "div": "ETX",
+      "review": {
+        "status": "OK",
+        "note": "Unit 9",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Dawson Drake",
@@ -672,7 +726,12 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_12.14.pdf",
       "unit": 15,
-      "div": "WTX"
+      "div": "WTX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Humberto Marquez Salazar",
@@ -690,7 +749,12 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_09.47.pdf",
       "unit": 3,
-      "div": "WTX"
+      "div": "WTX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Bryan Medlin",
@@ -710,7 +774,61 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_12.28.pdf",
       "unit": 17,
-      "div": "WTX"
+      "div": "WTX",
+      "review": {
+        "status": "FOLLOW UP",
+        "note": "Tread not acceptable; no notes or photo.",
+        "by": "Kristin Croom"
+      }
+    },
+    {
+      "driver": "Caleb Smith",
+      "key": "CALEB SMITH",
+      "date": "2026-12-01",
+      "time": "08:44",
+      "submitted": "2026-12-01 09:13",
+      "submitDelayMin": 29,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 21458,
+      "failed": [
+        "Body damage",
+        "Registration/insurance card missing"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 2,
+      "file": "Truck Inspection Form-12.01.2026_09.13.pdf",
+      "unit": 13,
+      "div": "WTX",
+      "review": {
+        "status": "FOLLOW UP",
+        "note": "Post-truck inspection. Photos show front bumper damage (driver side) and rear bumper damage; damage description left blank. Registration/insurance card missing.",
+        "by": "Kristin Croom"
+      }
+    },
+    {
+      "driver": "Raymundo Solis",
+      "key": "RAY SOLIS",
+      "date": "2026-12-01",
+      "time": "08:33",
+      "submitted": "2026-12-01 09:23",
+      "submitDelayMin": 50,
+      "location": "Midland",
+      "address": "Unnamed Road, Midland, TX 79706",
+      "mileage": 36198,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_09.23.pdf",
+      "unit": 2,
+      "div": "WTX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Stefanie Kirschke",
@@ -731,11 +849,64 @@
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_08.18.pdf",
       "unit": 18,
-      "div": "WTX"
+      "div": "WTX",
+      "review": {
+        "status": "FOLLOW UP",
+        "note": "Windshield cracked and tread not acceptable; reported as no new damage.",
+        "by": "Kristin Croom"
+      }
+    },
+    {
+      "driver": "Tyrell Sanders",
+      "key": "TYRELL SANDERS",
+      "date": "2026-12-01",
+      "time": "07:53",
+      "submitted": "2026-12-01 07:58",
+      "submitDelayMin": 5,
+      "location": "Unnamed Road, Jal, NM 88252",
+      "address": "Unnamed Road, Jal, NM 88252",
+      "mileage": 36075,
+      "failed": [
+        "Registration/insurance card missing"
+      ],
+      "answered": 14,
+      "damageNote": "From the the driver that had truck 19 before me ! Notes: No , it will never be new damage with me sir",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_07.57.pdf",
+      "unit": 19,
+      "div": "WTX",
+      "review": {
+        "status": "FOLLOW UP",
+        "note": "Registration/insurance card missing. Photo of existing damage attributed to the previous driver of Truck 19; damage not described.",
+        "by": "Kristin Croom"
+      }
+    },
+    {
+      "driver": "Ralph Forbes",
+      "key": "RALPH FORBES",
+      "date": "2026-12-01",
+      "time": "07:26",
+      "submitted": "2026-12-01 07:33",
+      "submitDelayMin": 7,
+      "location": "Best",
+      "address": "Unnamed Road, Best, TX 76932",
+      "mileage": 13061,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "na",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_07.32.pdf",
+      "unit": null,
+      "div": null,
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Joshua Blassingame",
-      "key": "JOSHUA BLASSINGAME",
+      "key": "JOSH BLASSINGAME",
       "date": "2026-12-01",
       "time": "06:21",
       "submitted": "2026-12-01 10:39",
@@ -748,8 +919,59 @@
       "damageNote": "",
       "damagePhotos": 0,
       "file": "Truck Inspection Form-12.01.2026_10.38.pdf",
-      "unit": null,
-      "div": null
+      "unit": 16,
+      "div": "ETX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
+    },
+    {
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "date": "2026-12-01",
+      "time": "06:04",
+      "submitted": "2026-12-01 06:06",
+      "submitDelayMin": 2,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 21193,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_06.06.pdf",
+      "unit": 20,
+      "div": "WTX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
+    },
+    {
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "date": "2026-12-01",
+      "time": "05:58",
+      "submitted": "2026-12-01 06:00",
+      "submitDelayMin": 2,
+      "location": "Fairfield",
+      "address": "CSRHI FAIRFIELD OFFICE | 915, West Commerce Street, Fairfield, Texas 75840",
+      "mileage": 14715,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.01.2026_05.59.pdf",
+      "unit": 6,
+      "div": "ETX",
+      "review": {
+        "status": "OK",
+        "note": "",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Larry Jaramillo",
@@ -769,7 +991,12 @@
       "damagePhotos": 3,
       "file": "Truck Inspection Form-12.01.2026_08.31.pdf",
       "unit": 12,
-      "div": "WTX"
+      "div": "WTX",
+      "review": {
+        "status": "FOLLOW UP",
+        "note": "Back tires wearing down; tailgate does not open (since issued). Tire photos attached.",
+        "by": "Kristin Croom"
+      }
     },
     {
       "driver": "Justin Pack",
@@ -1138,11 +1365,11 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 11,
-    "drivers": 11,
-    "withFailure": 5,
-    "failedItems": 6,
-    "trucksInspected": 10,
+    "inspections": 17,
+    "drivers": 16,
+    "withFailure": 7,
+    "failedItems": 9,
+    "trucksInspected": 16,
     "trucksAssigned": 17,
     "fullWeeks": 0,
     "truckWeeks": 0,
@@ -1156,6 +1383,14 @@
       {
         "item": "Tire tread",
         "n": 3
+      },
+      {
+        "item": "Registration/insurance card missing",
+        "n": 2
+      },
+      {
+        "item": "Body damage",
+        "n": 1
       }
     ]
   },
