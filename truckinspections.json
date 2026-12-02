@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-02",
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (56 PDFs, 42 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (63 PDFs, 43 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -92,7 +92,7 @@
       "since": "2026-10-29",
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "failed": []
         },
         "2026-11-23": {
@@ -114,8 +114,8 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-01",
-      "daysSince": 1,
+      "lastInspected": "2026-12-02",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 09:47",
@@ -130,7 +130,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 4,
+      "inspections30d": 5,
       "status": "cleared"
     },
     {
@@ -760,6 +760,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-12-02",
+      "time": "09:08",
+      "submitted": "2026-12-02 11:06",
+      "submitDelayMin": 118,
+      "location": "Form Information",
+      "address": "Form Information",
+      "mileage": 24009,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.02.2026_11.05.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
     {
       "driver": "Larry Jaramillo",
       "key": "LARRY JARAMILLO",
@@ -1647,7 +1665,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 23,
+    "inspections": 24,
     "drivers": 16,
     "withFailure": 11,
     "failedItems": 15,
