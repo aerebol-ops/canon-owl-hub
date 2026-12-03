@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 48,
-  "weekForms": 95,
-  "weekFlagRate": 15,
-  "weekWells": 47,
-  "weekCrews": 8
+  "weekJobs": 32,
+  "weekForms": 63,
+  "weekFlagRate": 16,
+  "weekWells": 32,
+  "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-10-28",
-   "forms": 27,
-   "jobs": 14,
-   "flags": 2,
-   "AGT": 14,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-10-29",
    "forms": 24,
@@ -3593,160 +3583,6 @@
    "crew": "Ruben Rojo / Gage Gonzales 1099",
    "cm": "Foreman_West Ops 4",
    "note": "Packing replacement on wellhead",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 1-32 20H",
-   "crew": "Michael Jobe / Dermont Morgan 1099",
-   "cm": "Bryan Hamilton",
-   "note": "Working at heights / Crane operations",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 33 UNIT 2 4018AH",
-   "crew": "Larry Jaramillo / Humberto Salazar",
-   "cm": "Bjorn Baal",
-   "note": "Job planned , everyone working safely to complete task",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "RAYBURN BAUMANN W16N 14H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Preston Freeman 15A 101H",
-   "crew": "Andrew Bailey / Tyrell Sanders",
-   "cm": "",
-   "note": "We took atmospheric readings while crew replaced a esd valve",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MEEK LINDSAY 6R 18H",
-   "crew": "Jeremy Norris / Gael \"Antonio\" Avila 1099",
-   "cm": "Shelly Thiel",
-   "note": "Pretty quick meeting and essay disconnect",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MEEK LINDSAY 6L 12H",
-   "crew": "Jeremy Norris / Gael \"Antonio\" Avila 1099",
-   "cm": "Shelly Thiel",
-   "note": "Essay peace, job and everyone was happy with our job",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MASHBURN 45 #1",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JRS FARMS 13-25B 2H",
-   "crew": "Bryan Medlin / Barthol \"Bj\" Caesar 1099",
-   "cm": "Brian Murphree",
-   "note": "We arrived at 7:20 this morning the MT decided to go to another location ca",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "FISCHER-ERWIN 10L #112H",
-   "crew": "Larry Jaramillo / Humberto Salazar",
-   "cm": "",
-   "note": "Location was extremely muddy and several people were slipping as they worke",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "EILAND #1",
-   "crew": "Nathan Contreras / Rolando Flores 1099",
-   "cm": "Foreman_West Ops 7",
-   "note": "We observed valve replacement and rod hanger installed on a pump jack",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DRIVER B37 10-15H 308H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DICKENSON JACKSON 19P 16H",
-   "crew": "Jerry Gonzales / Joseph Popillion 1099",
-   "cm": "Shelly Thiel",
-   "note": "Crew disconnect flow line and injection line",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BRADEN 1",
-   "crew": "Ruben Rojo / Baldemar Bracomontes 1099",
-   "cm": "Waco Richards",
-   "note": "Had pre task meeting and went over the LSRA's associated with the job, we a",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-10-28",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ADAMS WEST E 23-26 4205H",
-   "crew": "Ralph Forbes / Bobby Galindo 1099",
-   "cm": "",
-   "note": "Set up exclusion zone around wellhead to perform a wellhead reconnect",
    "psms": "Operational Discipline",
    "flag": false
   }
