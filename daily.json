@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "week": 25,
-  "day": 3,
+  "day": 4,
   "topicWeek": 2,
   "displayWeek": 16,
   "cycle": 3,
@@ -11,11 +11,11 @@
     "topic": "Breaking Containment · Atmospheric",
     "marker": "Cycle 3 begins Mon 11/30 · December peak (42-45 day techs projected) · scoreboard resets"
   },
-  "openingMessage": "I don't hire good coaches. I hire good people. If they turn out to be good coaches too, that's a plus.",
+  "openingMessage": "You win championships when you demand more of yourself than anyone else demands of you — and then you deliver it.",
   "openingAttribution": "Geno Auriemma",
-  "openingWhy": "You can teach a man to run a 4-gas in a week. You can't teach him to tell the truth about a reading that inconveniences the schedule. Character first — the skills follow. It's the same reason the best crews in this Basin aren't always the most experienced ones.",
+  "openingWhy": "The client requires a form — you can require the form to be true. The permit requires a test before entry — you can own testing during, too. Every crew that gets requested by name in this Basin set their own bar above the audit's and then held it.",
   "formCounts": [],
-  "leadershipThought": "Vague words create confusion. Precision builds trust and leadership. Say what is true, as clearly as possible. Not emotional. Not exaggerated. Not passive aggressive.",
+  "leadershipThought": "Observation → Impact → Request. That is the structure. Use it before the job starts, not after something goes wrong.",
   "yesterdaysJobs": {
     "date": "2026-11-30",
     "label": "Monday, November 30",
@@ -159,7 +159,7 @@
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
-  "exxonMoments": "<strong>Job scope was disconnect wellhead from production</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Alexander Clubb / Tyrell Sanders]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span><br><br><strong>Life saving rules - talked about standing up and crosswind when breaking co</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Raymundo Solis / Gael \"Antonio\" Avila 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Make sure we show the JSA to whoever shows up to the location that wasn't part of our pre task meeting.</span><br><br><strong>Blew down the well and tested got some benzene so let it air out and got 0s</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Jordan Lemmons / Kedrick Mccarter 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Talked with mt and found out it was just a well bleed down and that was jt.</span><br><br><strong>All went well minimal of benzene detected no other gases detected</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Michael Jobe / Bobby Galindo 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Safely meeting was held communication was clear and understood.</span><br><br><strong>Disconnect and flange connection</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Gage Gonzales 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>No high benzene or other gasses present on work zone before and after break.</span>",
+  "exxonMoments": "<strong>Job was completed safely with no accident, great communication between all</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Great communication between all crews to ensure both wells were disconnected safely and simultaneously.</span><br><br><strong>Really windy conditions but little to no gas from well</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Successful disconnect, no bodily harm or dangerous amounts of gas.</span><br><br><strong>Maintained effective line of communication between safety technicians and s</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Nathan Contreras / Tyrell Sanders]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Active monitoring was maintained for atmospheric hazards (including HS checks).</span><br><br><strong>Atmospheric Monitoring — Dawson Drake / Robbie Henigan 1099</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Dawson Drake / Robbie Henigan 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span><br><br><strong>All bleeders were open prior to first break, had meeting and discussed who</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Pablo Soto / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Had strong communication all around, worked alongside rig and roustabout crew to get well disconnected.</span>",
   "fieldNews": [
     {
       "type": "good",
@@ -223,48 +223,27 @@
       "psms": "OWL Program"
     }
   ],
-  "todaysChallenge": "Ask for the truth today: have a senior hand watch one thing you do and tell you straight what they'd do better. Then return the favor for someone newer.",
-  "todaysChallengeSubtext": "“Average players want to be left alone. Good players want to be coached. Great players want to be told the truth.” — Doc Rivers",
+  "todaysChallenge": "Run your monitor check the full way today — pump, tubing, cal date, mode — not the short way. How you do it every day is how you'll do it the day it matters.",
+  "todaysChallengeSubtext": "“Practice does not make perfect. Only perfect practice makes perfect.” — Vince Lombardi",
   "compliance": {
     "weekOf": "Week of November 30, 2026",
     "metrics": [
       {
         "label": "Daily H2S Forms (D/N)",
-        "done": 94,
-        "total": 98
+        "done": 100,
+        "total": 104
       },
       {
         "label": "Trailer Inspections",
-        "done": 25,
-        "total": 27
+        "done": 27,
+        "total": 29
       },
       {
         "label": "Trailer Readiness Forms",
-        "done": 24,
-        "total": 26
+        "done": 26,
+        "total": 28
       }
     ],
     "footerNote": "Live from Daily Internal Compliance — Mon through Tue 12/01"
-  },
-  "specialFocus": {
-    "week": 25,
-    "until": "2026-12-02",
-    "title": "You Came Through: Trucks One More Time, Then Check the Ball",
-    "why": "<div style='margin:0 0 10px;padding:8px 12px;background:#f3f6fa;border-left:4px solid #1f3a5f;border-radius:0 6px 6px 0;font-size:14px;line-height:1.5;'>&ldquo;You came through and got them all in. We'll do them all again today, and if everyone does, we go back to once a week, every Sunday. I appreciate the effort, but this is not negotiable for anyone in a company truck. We had an excellent day. Remember we're blessed, we've improved a lot this year, and I'm proud of this team.&rdquo;<div style='font-size:12px;color:#5b6670;margin-top:4px;'>&mdash; Mike Lyons</div></div><p style='margin:0 0 8px;'><b>Alex, short one, and keep it high energy.</b> Say thank you first. Then two things: the trucks one more time, and the inch where the truck meets the trailer.</p><div style='display:flex;flex-wrap:wrap;gap:10px;'><div style='flex:1 1 300px;border:1px solid #b7d8bb;border-top:5px solid #2e7d32;border-radius:8px;padding:10px 12px;background:#f5fbf5;'><div style='font-weight:800;color:#2e7d32;margin-bottom:6px;'>&#9312; TRUCK INSPECTIONS: you came through</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Yesterday: 17 forms, 16 of 17 trucks, in one day.</b> All of November: 16 of 17. That's the turnaround.</li><li style='margin:0 0 4px;'><b>They found real things:</b> 3 cracked windshields, 3 worn tires, 2 missing registration cards. Written down, now getting fixed. That's the point.</li><li style='margin:0 0 4px;'><b>Today: every truck, one more time.</b> Everyone in today means we go back to once a week, every Sunday.</li><li style='margin:0 0 4px;'><b>&#128241; Right now, before you leave the room:</b> set a phone reminder for Sunday, repeating every week.</li></ul></div><div style='flex:1 1 300px;border:1px solid #b9c8da;border-top:5px solid #1f3a5f;border-radius:8px;padding:10px 12px;background:#f5f8fc;'><div style='font-weight:800;color:#1f3a5f;margin-bottom:6px;'>&#9313; CHECK THE BALL: read it, don't guess it</div><div style='font-size:13px;line-height:1.5;margin-bottom:6px;color:#334155;'>One of our trailers came off a 2-inch ball on a bump. The coupler needed 2-5/16. It latched, it felt locked, and it let go on the first good bump. The driver pulled over, called it in the same morning and owned it. That's the right call.</div><ol style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Read the coupler.</b> The size is stamped on top.</li><li style='margin:0 0 4px;'><b>Read the ball.</b> The size is stamped on top. <b>The numbers have to match.</b></li><li style='margin:0 0 4px;'><b>Latch closed, pin in, jack lift test:</b> the truck rises, the coupler stays on.</li><li style='margin:0 0 4px;'><b>Chains crossed under the tongue</b>, lights plugged in, jack all the way up.</li></ol><div style='font-size:12.5px;color:#334155;margin-top:6px;'>The two sizes are a pencil-width apart. <b>Crew, you call it:</b> what ball is on your truck right now?</div></div></div><div style='margin-top:8px;padding:8px 12px;background:#fff7f7;border:1px solid #e6b8bf;border-radius:6px;font-size:13.5px;line-height:1.45;'><b style='color:#b00020;'>&#128666; Still on, every day:</b> 2 minutes apart leaving, 1 mile apart on the road.</div><div style='margin-top:8px;font-size:12.5px;color:#5b6670;line-height:1.45;'><b>Five minutes:</b> thank you and the numbers (1) &middot; phones out, Sunday reminder (1) &middot; the ball check (2) &middot; send-off (1).</div>",
-    "standardLabel": "Truck and Hitch: Every Week, Every Tow",
-    "standard": [
-      "<b>Truck inspection every week, every Sunday.</b> Not negotiable in a company truck: no form, no keys.",
-      "<b>Found something on your truck? Write it down and say who you told.</b> Windshields, tires and cards get fixed because somebody wrote them down.",
-      "<b>Match the numbers:</b> the size stamped on the ball = the size stamped on the coupler. No match, no tow.",
-      "<b>Latch closed and pinned</b>, then the jack lift test: the truck rises, the coupler stays on.",
-      "<b>Chains crossed under the tongue and hooked</b>, lights plugged in, jack fully up.",
-      "<b>Swapped trucks or trailers?</b> Start the check over. A different truck can mean a different ball."
-    ],
-    "questions": [
-      "Is your Sunday reminder set? Show the person next to you.",
-      "What size ball is on your truck today, and how do you know?",
-      "What's one thing on your truck that yesterday's inspection made you notice?"
-    ],
-    "nonNegotiable": "Every truck, every Sunday. Read the stamp before every tow. You came through yesterday, so keep it going. Proud of this team. We all go home."
   }
 }
