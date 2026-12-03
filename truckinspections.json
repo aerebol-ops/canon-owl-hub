@@ -76,7 +76,8 @@
         {
           "unit": 2,
           "driver": "Ray Solis",
-          "div": "WTX"
+          "div": "WTX",
+          "late": "2026-12-03"
         },
         {
           "unit": 13,
@@ -133,7 +134,7 @@
     }
   ],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (83 PDFs, 53 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (84 PDFs, 54 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -187,17 +188,21 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-01",
-          "failed": []
+          "date": "2026-12-03",
+          "failed": [
+            "Body damage"
+          ]
         },
         "2026-11-02": {
           "date": "2026-11-05",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-01",
-      "daysSince": 2,
-      "lastFailed": [],
+      "lastInspected": "2026-12-03",
+      "daysSince": 0,
+      "lastFailed": [
+        "Body damage"
+      ],
       "confirmation": {
         "received": "2026-12-01 09:23",
         "result": "pass",
@@ -211,7 +216,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 2,
+      "inspections30d": 3,
       "status": "cleared"
     },
     {
@@ -894,6 +899,26 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Raymundo Solis",
+      "key": "RAY SOLIS",
+      "date": "2026-12-03",
+      "time": "17:07",
+      "submitted": "2026-12-03 17:13",
+      "submitDelayMin": 6,
+      "location": "Form Information",
+      "address": "Form Information",
+      "mileage": 21565,
+      "failed": [
+        "Body damage"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.03.2026_17.13.pdf",
+      "unit": 2,
+      "div": "WTX"
+    },
     {
       "driver": "Humberto Marquez Salazar",
       "key": "HUMBERTO MARQUEZ SALAZAR",
@@ -1994,10 +2019,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 34,
+    "inspections": 35,
     "drivers": 16,
-    "withFailure": 17,
-    "failedItems": 24,
+    "withFailure": 18,
+    "failedItems": 25,
     "trucksInspected": 16,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -2014,12 +2039,12 @@
         "n": 7
       },
       {
-        "item": "Registration/insurance card missing",
+        "item": "Body damage",
         "n": 4
       },
       {
-        "item": "Body damage",
-        "n": 3
+        "item": "Registration/insurance card missing",
+        "n": 4
       },
       {
         "item": "Tires under-inflated",
