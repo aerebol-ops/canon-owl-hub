@@ -133,7 +133,7 @@
     }
   ],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (70 PDFs, 49 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (81 PDFs, 52 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -275,21 +275,21 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "failed": [
             "Windshield cracked"
           ]
         }
       },
-      "lastInspected": "2026-12-02",
-      "daysSince": 1,
+      "lastInspected": "2026-12-03",
+      "daysSince": 0,
       "lastFailed": [
         "Windshield cracked"
       ],
       "confirmation": null,
       "thisWeek": true,
       "cleared": false,
-      "inspections30d": 2,
+      "inspections30d": 3,
       "status": "submitted"
     },
     {
@@ -302,12 +302,12 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-02",
-      "daysSince": 1,
+      "lastInspected": "2026-12-03",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 08:31",
@@ -324,7 +324,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 2,
+      "inspections30d": 3,
       "status": "cleared"
     },
     {
@@ -468,7 +468,7 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "failed": [
             "Windshield cracked",
             "Tire tread"
@@ -493,8 +493,8 @@
           ]
         }
       },
-      "lastInspected": "2026-12-02",
-      "daysSince": 1,
+      "lastInspected": "2026-12-03",
+      "daysSince": 0,
       "lastFailed": [
         "Windshield cracked",
         "Tire tread"
@@ -515,7 +515,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 5,
+      "inspections30d": 6,
       "status": "cleared"
     },
     {
@@ -894,6 +894,65 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "date": "2026-12-03",
+      "time": "09:17",
+      "submitted": "2026-12-03 09:19",
+      "submitDelayMin": 2,
+      "location": "Texon",
+      "address": "867X+2C, Texon, TX",
+      "mileage": 33045,
+      "failed": [
+        "Windshield cracked",
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.03.2026_09.18.pdf",
+      "unit": 18,
+      "div": "WTX"
+    },
+    {
+      "driver": "Pablo Soto",
+      "key": "PABLO SOTO",
+      "date": "2026-12-03",
+      "time": "08:41",
+      "submitted": "2026-12-03 08:45",
+      "submitDelayMin": 4,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 30997,
+      "failed": [
+        "Windshield cracked"
+      ],
+      "answered": 14,
+      "damageNote": "Small chip on top windshield you can barely see it",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.03.2026_08.45.pdf",
+      "unit": 4,
+      "div": "WTX"
+    },
+    {
+      "driver": "Larry Jaramillo",
+      "key": "LARRY JARAMILLO",
+      "date": "2026-12-03",
+      "time": "07:41",
+      "submitted": "2026-12-03 08:35",
+      "submitDelayMin": 54,
+      "location": "Midland",
+      "address": "3209 S County Rd 1150, Midland, TX 79706",
+      "mileage": 27086,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "Tailgate does not open, since I was issued the vehicle...",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.03.2026_08.35.pdf",
+      "unit": 12,
+      "div": "WTX"
+    },
     {
       "driver": "Ralph Forbes",
       "key": "RALPH FORBES",
@@ -1917,10 +1976,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 30,
+    "inspections": 33,
     "drivers": 16,
-    "withFailure": 15,
-    "failedItems": 21,
+    "withFailure": 17,
+    "failedItems": 24,
     "trucksInspected": 16,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -1930,11 +1989,11 @@
     "byItem": [
       {
         "item": "Tire tread",
-        "n": 8
+        "n": 9
       },
       {
         "item": "Windshield cracked",
-        "n": 5
+        "n": 7
       },
       {
         "item": "Registration/insurance card missing",
