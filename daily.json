@@ -17,116 +17,108 @@
   "formCounts": [],
   "leadershipThought": "Observation → Impact → Request. That is the structure. Use it before the job starts, not after something goes wrong.",
   "yesterdaysJobs": {
-    "date": "2026-11-30",
-    "label": "Monday, November 30",
-    "count": 13,
-    "flags": 3,
+    "date": "2026-12-01",
+    "label": "Tuesday, December 1",
+    "count": 12,
+    "flags": 1,
     "groups": [
       {
         "category": "AGT",
         "jobs": [
           {
-            "well": "UNIVERSITY 10-10H",
+            "well": "ORSON BILLY 139F 6H",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "A great safety briefing with the new MT on site reviewing all the relevant",
+            "crew": "Jeremy Norris / Robbie Henigan 1099",
+            "cm": "Shelly Thiel",
+            "note": "A great safety briefing with the MT on site reviewing all the relevant LSRA",
             "flag": false
           },
           {
-            "well": "UNIVERSITY 1-32 20H",
+            "well": "PEMBROOK UNIT E93",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "All operations performed accordingly",
-            "flag": false
-          },
-          {
-            "well": "TIPPETT-BROOK SPBY E 3205H",
-            "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Crew disconnecting wellhead tree, using WAME, breaking cont",
-            "flag": false
-          },
-          {
-            "well": "BUCHANAN W17B 2H",
-            "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Crew kept going under the load",
-            "flag": false
-          },
-          {
-            "well": "PRESTON-SHACKELFORD 15K 11H",
-            "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Crew reconnecting wellhead tree",
+            "crew": "Pablo Soto / Cindy Smith 1099",
+            "cm": "Jeff Jones",
+            "note": "Crew killed the well and replaced the rod on the pump jack",
             "flag": true
           },
           {
-            "well": "NOBLES 3123SH",
+            "well": "ROCKER B N 1-119H",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Did a job scope of the area, a reconnect on a OFP",
+            "crew": "Humberto Salazar / Bobby Galindo 1099",
+            "cm": "Foreman_South Ops 3",
+            "note": "Crew worked together to complete task safely and used the right tools for t",
             "flag": false
           },
           {
-            "well": "COWDEN 39-03 WEST UNIT 0302BH",
+            "well": "ROCKER B 1-160H",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Disconnected the well for the workover",
+            "crew": "Humberto Salazar / Bobby Galindo 1099",
+            "cm": "Foreman_South Ops 3",
+            "note": "Crew workers worked safely to complete task",
             "flag": false
           },
           {
-            "well": "TXL 33-27 ALLOC 4009BH",
+            "well": "OWENS-CRAVENS E31B 2H",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Good communication through out job",
+            "crew": "Larry Jaramillo / Baldemar Bracomontes 1099",
+            "cm": "Rick Parks",
+            "note": "Discussed all LSRAs that were associated with the task and discussed potent",
             "flag": false
           },
           {
-            "well": "OWENS ELLA 01-01",
+            "well": "WOODFIN-DOLLIE W16B 2H",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Great work ethic and energy from the crew",
+            "crew": "Larry Jaramillo / Baldemar Bracomontes 1099",
+            "cm": "Jeff Jones",
+            "note": "Everything went smooth during the job",
             "flag": false
           },
           {
-            "well": "SCARLET UNIT 2 2907BH",
+            "well": "TXL 11 UNIT 4 1446SH",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Job canceled Leaking valve",
-            "flag": true
-          },
-          {
-            "well": "STIMSON NAIL W17O 15H",
-            "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Job got canceled due to workover being delayed",
+            "crew": "Raymundo Solis / William \"Jimmy\" Cooper 1099",
+            "cm": "Baldo Sanchez",
+            "note": "Good communication on task",
             "flag": false
           },
           {
-            "well": "PEGASUS FIELD UNIT #3 2004",
+            "well": "BROOK B 14AH",
             "jobType": "Air Job",
-            "crew": "",
-            "cm": "",
-            "note": "Made sure exclusion zones implemented",
-            "flag": true
+            "crew": "Jordan Lemmons / Gael \"Antonio\" Avila 1099",
+            "cm": "Foreman_South Ops 7",
+            "note": "Good communication, great crew today and everyone at the location made the",
+            "flag": false
           },
           {
-            "well": "UNIVERSITY 10-11H 12H",
+            "well": "TXL 9 UNIT 2 0405BH",
             "jobType": "Air Job",
-            "crew": "",
+            "crew": "Raymundo Solis / William \"Jimmy\" Cooper 1099",
+            "cm": "Bjorn Baal",
+            "note": "Issue with PIC- a valve wasn't hold so we were on standby until they came a",
+            "flag": false
+          },
+          {
+            "well": "SHACKELFORD 39-27A 101H",
+            "jobType": "Air Job",
+            "crew": "Jerry Gonzales / Barthol \"Bj\" Caesar 1099",
             "cm": "",
-            "note": "Same crew and almost same job was essay",
+            "note": "Job cancled due to job not being ready for rig",
+            "flag": false
+          },
+          {
+            "well": "BROOK N-13WH 208H",
+            "jobType": "Air Job",
+            "crew": "Pablo Soto / Cindy Smith 1099",
+            "cm": "Jeff Jones",
+            "note": "The crew replaced the well head and flow line",
+            "flag": false
+          },
+          {
+            "well": "DAVIS FORTUNE 44I 309H",
+            "jobType": "Air Job",
+            "crew": "Luis Zarate / Kedrick Mccarter 1099",
+            "cm": "Foreman_East Ops 3",
+            "note": "We discussed all potential LSRAs beforehand",
             "flag": false
           }
         ]
@@ -159,7 +151,7 @@
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
-  "exxonMoments": "<strong>Job was completed safely with no accident, great communication between all</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Great communication between all crews to ensure both wells were disconnected safely and simultaneously.</span><br><br><strong>Really windy conditions but little to no gas from well</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Successful disconnect, no bodily harm or dangerous amounts of gas.</span><br><br><strong>Maintained effective line of communication between safety technicians and s</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Nathan Contreras / Tyrell Sanders]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Active monitoring was maintained for atmospheric hazards (including HS checks).</span><br><br><strong>Atmospheric Monitoring — Dawson Drake / Robbie Henigan 1099</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Dawson Drake / Robbie Henigan 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span><br><br><strong>All bleeders were open prior to first break, had meeting and discussed who</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Pablo Soto / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Had strong communication all around, worked alongside rig and roustabout crew to get well disconnected.</span>",
+  "exxonMoments": "<strong>Watched the crew and mt lock out the vessel and talked with him if they had</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Jordan Lemmons / Gael \"Antonio\" Avila 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Always be testing and monitoring because the atmosphere can change.</span><br><br><strong>On 11/24/2026, I technician Bryan Medlin was assigned to the Windham 7#6</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Bryan Medlin / Michael Jobe]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>The stuffing box packing and the tubing seals were replaced without any incident.</span><br><br><strong>On 11/13/2026, I technician Bryan Medlin, was assigned to the XBC Giddings</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Bryan Medlin / Joseph Popillion 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>The flow line was successfully removed from the well and the well was secured.</span><br><br><strong>On 11/12/2026, I Bryan Medlin was assigned to the shackelford Srayberry</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Bryan Medlin / Joseph Popillion 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>We did not have any cones for our exclusion zone so we improvised with muster signs and caution tape.</span><br><br><strong>On 11/04/2026 I Bryan Medlin was assigned to the well site listed above we</strong> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Double check the straps on the SCBA to make sure they are fully extended for the next person.</span>",
   "fieldNews": [
     {
       "type": "good",

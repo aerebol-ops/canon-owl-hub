@@ -3,11 +3,11 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 32,
-  "weekForms": 63,
-  "weekFlagRate": 16,
-  "weekWells": 32,
-  "weekCrews": 0
+  "weekJobs": 47,
+  "weekForms": 96,
+  "weekFlagRate": 15,
+  "weekWells": 46,
+  "weekCrews": 8
  },
  "days": [
   {
@@ -309,6 +309,16 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-01",
+   "forms": 33,
+   "jobs": 15,
+   "flags": 2,
+   "AGT": 15,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [
@@ -330,6 +340,171 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "Willis Berman NW33E #5H",
+   "crew": "",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "WOODFIN-DOLLIE W16B 2H",
+   "crew": "Larry Jaramillo / Baldemar Bracomontes 1099",
+   "cm": "Jeff Jones",
+   "note": "Job scope was covered in the pretask prior to work starting, all steps and",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "TXL 9 UNIT 2 0405BH",
+   "crew": "Raymundo Solis / William \"Jimmy\" Cooper 1099",
+   "cm": "Bjorn Baal",
+   "note": "Teamwork safe and efficient",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "TXL 11 UNIT 4 1446SH",
+   "crew": "Raymundo Solis / William \"Jimmy\" Cooper 1099",
+   "cm": "Baldo Sanchez",
+   "note": "Job completion-task was done with proper PPE and all the right tools",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "SHACKELFORD 39-27A 101H",
+   "crew": "Jerry Gonzales / Barthol \"Bj\" Caesar 1099",
+   "cm": "",
+   "note": "Job cancled due to job not being ready for rig",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "ROCKER B N 1-119H",
+   "crew": "Humberto Salazar / Bobby Galindo 1099",
+   "cm": "Foreman_South Ops 3",
+   "note": "exclusion zones implemented, safely meeting conducted, and rigged up",
+   "psms": "Operational Discipline",
+   "flag": true
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "ROCKER B 1-160H",
+   "crew": "Humberto Salazar / Bobby Galindo 1099",
+   "cm": "Foreman_South Ops 3",
+   "note": "Crew workers worked safely to complete task",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "PEMBROOK UNIT E93",
+   "crew": "Pablo Soto / Cindy Smith 1099",
+   "cm": "Jeff Jones",
+   "note": "Crew killed the well and replaced the rod on the pump jack",
+   "psms": "Operational Discipline",
+   "flag": true
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "OWENS-CRAVENS E31B 2H",
+   "crew": "Larry Jaramillo / Baldemar Bracomontes 1099",
+   "cm": "Rick Parks",
+   "note": "Tested initial and first break under air, crew member had to shave before d",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "ORSON BILLY 139F 6H",
+   "crew": "Jeremy Norris / Robbie Henigan 1099",
+   "cm": "Shelly Thiel",
+   "note": "A great safety briefing with the MT on site reviewing all the relevant LSRA",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "MASSEY UNIT 4313H",
+   "crew": "",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "DAVIS FORTUNE 44I 309H",
+   "crew": "Luis Zarate / Kedrick Mccarter 1099",
+   "cm": "Foreman_East Ops 3",
+   "note": "We discussed all potential LSRAs beforehand",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "BROOK N-13WH 208H",
+   "crew": "Pablo Soto / Cindy Smith 1099",
+   "cm": "Jeff Jones",
+   "note": "The crew replaced the well head and flow line",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "BROOK D-W23I 9H",
+   "crew": "",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-01",
+   "category": "AGT",
+   "jobType": "Air Job",
+   "well": "BROOK B 14AH",
+   "crew": "Jordan Lemmons / Gael \"Antonio\" Avila 1099",
+   "cm": "Foreman_South Ops 7",
+   "note": "Good communication, great crew today and everyone at the location made the",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
   {
    "date": "2026-11-30",
    "category": "AGT",
