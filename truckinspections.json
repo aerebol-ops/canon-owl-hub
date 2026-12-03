@@ -1,5 +1,137 @@
 {
   "generated": "2026-12-03",
+  "rechecks": [
+    {
+      "date": "2026-12-02",
+      "label": "Wednesday 12/2 re-check: every truck again",
+      "done": [
+        {
+          "unit": 3,
+          "driver": "Humberto Marquez Salazar",
+          "div": "WTX",
+          "time": "09:08",
+          "failed": []
+        },
+        {
+          "unit": 4,
+          "driver": "Pablo Soto",
+          "div": "WTX",
+          "time": "17:52",
+          "failed": [
+            "Windshield cracked"
+          ]
+        },
+        {
+          "unit": 12,
+          "driver": "Larry Jarmillo",
+          "div": "WTX",
+          "time": "08:17",
+          "failed": []
+        },
+        {
+          "unit": 15,
+          "driver": "Dawson Drake",
+          "div": "WTX",
+          "time": "21:00",
+          "failed": []
+        },
+        {
+          "unit": 17,
+          "driver": "Bryan Medlin",
+          "div": "WTX",
+          "time": "06:45",
+          "failed": [
+            "Tire tread"
+          ]
+        },
+        {
+          "unit": 18,
+          "driver": "Stefanie Kirschke",
+          "div": "WTX",
+          "time": "07:56",
+          "failed": [
+            "Windshield cracked",
+            "Tire tread"
+          ]
+        },
+        {
+          "unit": 19,
+          "driver": "Tyrell Sanders",
+          "div": "WTX",
+          "time": "06:47",
+          "failed": [
+            "Tire tread",
+            "Registration/insurance card missing"
+          ]
+        },
+        {
+          "unit": 20,
+          "driver": "Jerry Gonzales",
+          "div": "WTX",
+          "time": "06:09",
+          "failed": []
+        }
+      ],
+      "missing": [
+        {
+          "unit": 2,
+          "driver": "Ray Solis",
+          "div": "WTX"
+        },
+        {
+          "unit": 13,
+          "driver": "Ruben Rojo",
+          "div": "WTX"
+        },
+        {
+          "unit": 6,
+          "driver": "Justin Pack",
+          "div": "ETX"
+        },
+        {
+          "unit": 7,
+          "driver": "Daniel Medrano",
+          "div": "ETX"
+        },
+        {
+          "unit": 9,
+          "driver": "Caleb Smith",
+          "div": "ETX"
+        },
+        {
+          "unit": 10,
+          "driver": "Jimmy White",
+          "div": "ETX"
+        },
+        {
+          "unit": 11,
+          "driver": "Michael Hutt",
+          "div": "ETX"
+        },
+        {
+          "unit": 14,
+          "driver": "Brey Rasco",
+          "div": "ETX"
+        },
+        {
+          "unit": 16,
+          "driver": "Josh Blassingame",
+          "div": "ETX"
+        }
+      ],
+      "extra": [
+        {
+          "driver": "Ralph Forbes",
+          "time": "08:02",
+          "failed": [
+            "Body damage"
+          ]
+        }
+      ],
+      "forms": 9,
+      "assigned": 17
+    }
+  ],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
   "source": "Dropbox · Truck Inspection + Truck Inspection Forms (70 PDFs, 49 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {

@@ -7128,6 +7128,25 @@ async function renderTruckInspections() {
   </div>` : `
   <div style="background:#f0fdf4;border-left:4px solid #16a34a;border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:13px;color:#166534;font-weight:700;">Every assigned truck has an inspection on file this week.</div>`}
 
+  ${(tk.rechecks || []).map(rc => {
+    const all = rc.done.length === rc.assigned;
+    const chip = (u, ok) => `<span style="display:inline-block;margin:0 6px 6px 0;padding:4px 9px;border-radius:6px;font-size:12px;font-weight:700;${ok ? (u.failed && u.failed.length ? 'background:#fef3c7;color:#92400e;' : 'background:#dcfce7;color:#166534;') : 'background:#fee2e2;color:#991b1b;'}" title="${ok && u.failed && u.failed.length ? tkEsc(u.failed.join('; ')) : ''}">Unit ${u.unit} &middot; ${tkEsc(u.driver)}${ok ? ` &middot; ${u.time}` : (u.late ? ` &middot; filed ${tkFmtD(u.late)}` : '')}</span>`;
+    return `
+  <div class="section-label">${tkEsc(rc.label)}</div>
+  <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;margin-bottom:14px;border-top:5px solid ${all ? '#16a34a' : '#b00020'};">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+      <div style="font-size:15px;font-weight:900;color:var(--navy);">${rc.done.length} of ${rc.assigned} trucks re-inspected ${tkFmtD(rc.date)}</div>
+      <div style="font-size:12px;color:var(--muted);">${rc.forms} form${rc.forms === 1 ? '' : 's'} that day${all ? ' &middot; <b style="color:#16a34a;">everyone in: back to Sundays</b>' : ''}</div>
+    </div>
+    <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#166534;margin-bottom:6px;">&#10003; In (${rc.done.length})</div>
+    <div>${rc.done.map(u => chip(u, true)).join('') || '<span style="font-size:12px;color:var(--muted);">none yet</span>'}</div>
+    ${rc.missing.length ? `<div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#b00020;margin:8px 0 6px;">No form that day (${rc.missing.length})</div>
+    <div>${rc.missing.map(u => chip(u, false)).join('')}</div>` : ''}
+    ${rc.extra.length ? `<div style="font-size:11.5px;color:#374151;margin-top:6px;">Also inspected (truck not on the roster): ${rc.extra.map(x => `${tkEsc(x.driver)} ${x.time}`).join(', ')}.</div>` : ''}
+    <div style="font-size:11px;color:var(--muted);margin-top:8px;">Yellow = form filed with a failed item (hover for detail). Their earlier forms this week still count for the weekly status above.</div>
+  </div>`;
+  }).join('')}
+
   <div class="section-label">Confirmations Received (hub form &rarr; Mike &amp; Kyle)</div>
   <div class="tk-conf" style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 16px;margin-bottom:14px;">
     ${confs.length ? confs.map(c => {
