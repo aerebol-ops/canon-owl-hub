@@ -102,7 +102,8 @@
         {
           "unit": 10,
           "driver": "Jimmy White",
-          "div": "ETX"
+          "div": "ETX",
+          "late": "2026-12-04"
         },
         {
           "unit": 11,
@@ -134,7 +135,7 @@
     }
   ],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (88 PDFs, 56 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (95 PDFs, 63 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -188,9 +189,10 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "failed": [
-            "Body damage"
+            "Body damage",
+            "Tire tread"
           ]
         },
         "2026-11-02": {
@@ -198,10 +200,11 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-03",
-      "daysSince": 1,
+      "lastInspected": "2026-12-04",
+      "daysSince": 0,
       "lastFailed": [
-        "Body damage"
+        "Body damage",
+        "Tire tread"
       ],
       "confirmation": {
         "received": "2026-12-01 09:23",
@@ -216,7 +219,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 3,
+      "inspections30d": 4,
       "status": "cleared"
     },
     {
@@ -229,7 +232,7 @@
       "since": "2026-10-29",
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "failed": []
         },
         "2026-11-23": {
@@ -251,8 +254,8 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-03",
-      "daysSince": 1,
+      "lastInspected": "2026-12-04",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 09:47",
@@ -267,7 +270,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 6,
+      "inspections30d": 7,
       "status": "cleared"
     },
     {
@@ -307,12 +310,12 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-03",
-      "daysSince": 1,
+      "lastInspected": "2026-12-04",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 08:31",
@@ -329,7 +332,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 3,
+      "inspections30d": 4,
       "status": "cleared"
     },
     {
@@ -473,7 +476,7 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "failed": [
             "Windshield cracked",
             "Tire tread"
@@ -498,8 +501,8 @@
           ]
         }
       },
-      "lastInspected": "2026-12-03",
-      "daysSince": 1,
+      "lastInspected": "2026-12-04",
+      "daysSince": 0,
       "lastFailed": [
         "Windshield cracked",
         "Tire tread"
@@ -520,7 +523,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 6,
+      "inspections30d": 7,
       "status": "cleared"
     },
     {
@@ -533,7 +536,7 @@
       "since": "2026-11-13",
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "failed": [
             "Tires under-inflated",
             "Tire tread",
@@ -547,8 +550,8 @@
           ]
         }
       },
-      "lastInspected": "2026-12-03",
-      "daysSince": 1,
+      "lastInspected": "2026-12-04",
+      "daysSince": 0,
       "lastFailed": [
         "Tires under-inflated",
         "Tire tread",
@@ -569,7 +572,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 4,
+      "inspections30d": 5,
       "status": "cleared"
     },
     {
@@ -715,17 +718,13 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-01",
-          "failed": [
-            "Windshield cracked"
-          ]
+          "date": "2026-12-04",
+          "failed": []
         }
       },
-      "lastInspected": "2026-12-01",
-      "daysSince": 3,
-      "lastFailed": [
-        "Windshield cracked"
-      ],
+      "lastInspected": "2026-12-04",
+      "daysSince": 0,
+      "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 15:38",
         "result": "follow-up",
@@ -741,7 +740,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 1,
+      "inspections30d": 2,
       "status": "cleared"
     },
     {
@@ -891,14 +890,152 @@
     },
     {
       "driver": "Ralph Forbes",
-      "inspections": 3,
-      "last": "2026-12-03",
+      "inspections": 4,
+      "last": "2026-12-04",
       "failed": [
         "Body damage"
       ]
     }
   ],
   "inspections": [
+    {
+      "driver": "Raymundo Solis",
+      "key": "RAY SOLIS",
+      "date": "2026-12-04",
+      "time": "15:32",
+      "submitted": "2026-12-04 16:01",
+      "submitDelayMin": 29,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Southeast 5501, Andrews, Texas 79714",
+      "mileage": 21656,
+      "failed": [
+        "Body damage",
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "This dent was done on 10/23/26 Notes: This dent was done at the beginning of this week Notes: Tire tread are low and damages done by driver",
+      "damagePhotos": 2,
+      "file": "Truck Inspection Form-12.04.2026_16.01.pdf",
+      "unit": 2,
+      "div": "WTX"
+    },
+    {
+      "driver": "Jimmy White",
+      "key": "JIMMY WHITE",
+      "date": "2026-12-04",
+      "time": "12:40",
+      "submitted": "2026-12-04 12:49",
+      "submitDelayMin": 9,
+      "location": "Kilgore yard",
+      "address": "CSRHI KILGORE | 1800 Cox Dr, Kilgore, TX 75662",
+      "mileage": 23718,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.04.2026_12.48.pdf",
+      "unit": 10,
+      "div": "ETX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-12-04",
+      "time": "11:48",
+      "submitted": "2026-12-04 11:51",
+      "submitDelayMin": 3,
+      "location": "Midland",
+      "address": "Unnamed Road, Midland, TX 79706",
+      "mileage": 24613,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.04.2026_11.50.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
+    {
+      "driver": "Larry Jaramillo",
+      "key": "LARRY JARAMILLO",
+      "date": "2026-12-04",
+      "time": "10:14",
+      "submitted": "2026-12-04 10:17",
+      "submitDelayMin": 3,
+      "location": "Midland",
+      "address": "Unnamed Road, Midland, TX 79706",
+      "mileage": 27243,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.04.2026_10.17.pdf",
+      "unit": 12,
+      "div": "WTX"
+    },
+    {
+      "driver": "Stefanie Kirschke",
+      "key": "STEFANIE KIRSCHKE",
+      "date": "2026-12-04",
+      "time": "08:01",
+      "submitted": "2026-12-04 08:03",
+      "submitDelayMin": 2,
+      "location": "Texon",
+      "address": "867X+2C, Texon, TX",
+      "mileage": 33512,
+      "failed": [
+        "Windshield cracked",
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.04.2026_08.03.pdf",
+      "unit": 18,
+      "div": "WTX"
+    },
+    {
+      "driver": "Tyrell Sanders",
+      "key": "TYRELL SANDERS",
+      "date": "2026-12-04",
+      "time": "07:37",
+      "submitted": "2026-12-04 07:40",
+      "submitDelayMin": 3,
+      "location": "1082 NM-128, Jal, NM 88252",
+      "address": "1082 NM-128, Jal, NM 88252",
+      "mileage": 36561,
+      "failed": [
+        "Tires under-inflated",
+        "Tire tread",
+        "Registration/insurance card missing"
+      ],
+      "answered": 14,
+      "damageNote": "Happen when last person who had this truck",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.04.2026_07.40.pdf",
+      "unit": 19,
+      "div": "WTX"
+    },
+    {
+      "driver": "Ralph Forbes",
+      "key": "RALPH FORBES",
+      "date": "2026-12-04",
+      "time": "06:58",
+      "submitted": "2026-12-04 07:03",
+      "submitDelayMin": 5,
+      "location": "Big Lake",
+      "address": "Unnamed Road, Big Lake, TX 76932",
+      "mileage": 13667,
+      "failed": [
+        "Body damage"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.04.2026_07.03.pdf",
+      "unit": null,
+      "div": null
+    },
     {
       "driver": "Jerry Gonzales",
       "key": "JERRY GONZALES",
@@ -2057,10 +2194,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 37,
+    "inspections": 44,
     "drivers": 16,
-    "withFailure": 19,
-    "failedItems": 26,
+    "withFailure": 23,
+    "failedItems": 34,
     "trucksInspected": 16,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -2070,23 +2207,23 @@
     "byItem": [
       {
         "item": "Tire tread",
-        "n": 10
+        "n": 13
       },
       {
         "item": "Windshield cracked",
-        "n": 7
+        "n": 8
       },
       {
         "item": "Body damage",
-        "n": 4
+        "n": 6
       },
       {
         "item": "Registration/insurance card missing",
-        "n": 4
+        "n": 5
       },
       {
         "item": "Tires under-inflated",
-        "n": 1
+        "n": 2
       }
     ]
   },

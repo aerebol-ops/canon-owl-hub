@@ -1,8 +1,8 @@
 {
   "source": "Monthly Employee Form Compliance Reports \u2014 current month scored live from the daily compliance worksheets",
   "generated": "2026-12-04",
-  "ytdPct": 86.2,
-  "ytdMissed": 2123,
+  "ytdPct": 86.3,
+  "ytdMissed": 2124,
   "months": [
     {
       "month": "January 2026",
@@ -3458,35 +3458,40 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 96.1,
-      "overallPct": 93.8,
-      "overallYesTotal": 75,
-      "overallNoTotal": 5,
-      "trailerInspYes": 14,
-      "trailerReadyYes": 12,
-      "missedTotal": 5,
-      "dailyNo": 2,
+      "compliancePct": 96.7,
+      "overallPct": 95.9,
+      "overallYesTotal": 139,
+      "overallNoTotal": 6,
+      "trailerInspYes": 26,
+      "trailerReadyYes": 24,
+      "missedTotal": 6,
+      "dailyNo": 3,
       "trailerInspNo": 2,
       "trailerReadyNo": 1,
-      "problemRows": 14,
-      "blanks": 0,
-      "employees": 52,
-      "cleanEmployees": 48,
-      "dailyYesTotal": 49,
-      "dailyNoTotal": 2,
-      "rawRows": 63,
-      "daysCovered": 1,
-      "sheetsInMonth": 2,
+      "problemRows": 23,
+      "blanks": 52,
+      "employees": 60,
+      "cleanEmployees": 55,
+      "dailyYesTotal": 89,
+      "dailyNoTotal": 3,
+      "rawRows": 174,
+      "daysCovered": 2,
+      "sheetsInMonth": 4,
       "byDay": [
         {
           "date": "12/1",
           "missed": 5,
           "pct": 96
+        },
+        {
+          "date": "12/3",
+          "missed": 1,
+          "pct": 98
         }
       ],
       "watch": [],
       "live": true,
-      "throughDate": "12/1"
+      "throughDate": "12/3"
     }
   ]
 }
