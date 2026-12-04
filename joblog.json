@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 8
  },
  "days": [
-  {
-   "date": "2026-10-29",
-   "forms": 24,
-   "jobs": 13,
-   "flags": 1,
-   "AGT": 13,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-10-30",
    "forms": 12,
@@ -3615,149 +3605,6 @@
    "crew": "Ruben Rojo / Dermont Morgan 1099",
    "cm": "",
    "note": "Replacement of old flanges on wellhead",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17C 3H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 25-40 UNIT 2 2535SH",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Bjorn Baal",
-   "note": "Set up exclusion zone around well head for a reconnect",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TRINITY 37 #2",
-   "crew": "Jeremy Norris / Gael \"Antonio\" Avila 1099",
-   "cm": "Foreman_East Ops 5",
-   "note": "Got some issues in the morning but everything went good great crew and grea",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SKAGGS 8 6",
-   "crew": "Alexander Clubb / Bobby Galindo 1099",
-   "cm": "Brian Murphree",
-   "note": "Job scope was changing rubber on casing",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NOBLES UNIT 2836SH",
-   "crew": "Nathan Contreras / Joseph Popillion 1099",
-   "cm": "Foreman_West Ops 5",
-   "note": "Good communication with MT roustabout with clear job scope of what is to be",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "King D 37-49HH",
-   "crew": "Jacob Hernandez / Trevor Mckenzie 1099",
-   "cm": "",
-   "note": "Job was communicated and then scope changed",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "KYLE 2600 UNIT 1 2621SH",
-   "crew": "Raymundo Solis / Tyrell Sanders",
-   "cm": "Andrew Mcfadden",
-   "note": "Unsafe conditions was talked about due to the weather",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ELEANOR 2 1D",
-   "crew": "Bryan Medlin / Barthol \"Bj\" Caesar 1099",
-   "cm": "Brian Murphree",
-   "note": "Arrived at 7:30 waited for the permit to go live broke containment at 9:40",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "COLLYER 45 1D",
-   "crew": "Bryan Medlin / Barthol \"Bj\" Caesar 1099",
-   "cm": "",
-   "note": "Arrived on location at 11:00 broke containment at 11:30 waited for the pump",
-   "psms": "Energy Isolation",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOKS CRESPI 30F 6H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK D 17H-HDR",
-   "crew": "",
-   "cm": "",
-   "note": "The vac truck I noticed was not sucking so I told the guy that something is",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BRADEN C 1",
-   "crew": "Luis Zarate / Jerry Gonzales",
-   "cm": "Waco Richards",
-   "note": "Crew killed the well then they laid down polish rod and hanged rods",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-29",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BAUMANN 16 #9",
-   "crew": "Ruben Rojo / Gage Gonzales 1099",
-   "cm": "Foreman_West Ops 4",
-   "note": "Packing replacement on wellhead",
    "psms": "Operational Discipline",
    "flag": false
   }
