@@ -1,222 +1,87 @@
 {
-  "date": "2026-12-04",
-  "week": 25,
-  "day": 5,
-  "topicWeek": 2,
-  "displayWeek": 16,
+  "date": "2026-12-07",
+  "week": 26,
+  "day": 1,
+  "topicWeek": 3,
+  "displayWeek": 17,
   "cycle": 3,
   "rotation": {
-    "week": 16,
-    "host": "ALEX",
-    "topic": "Breaking Containment · Atmospheric",
-    "marker": "Cycle 3 begins Mon 11/30 · December peak (42-45 day techs projected) · scoreboard resets"
+    "week": 17,
+    "host": "RAY",
+    "topic": "Line of Fire",
+    "marker": "Peak in full swing — the line staged deep every night"
   },
-  "openingMessage": "The standard is the standard. It doesn't change based on who's watching.",
-  "openingAttribution": "Geno Auriemma",
-  "openingWhy": "H2S doesn't check who's on location before it leaks. If the job runs one way with the company man watching and another way at 3 AM, that's not a standard — that's a show. And the gas only ever attends the 3 AM performance.",
+  "openingMessage": "Responsibility is the path to meaning.",
+  "openingAttribution": "Jordan Peterson",
+  "openingWhy": "Ask a twenty-year hand why he's still out here — it's never the per diem. It's being the man a crew bets their lives on, and having earned that bet every single day. That weight isn't the cost of this job. It's the pay.",
   "formCounts": [],
-  "leadershipThought": "Assume people are trying to do the right thing. But standards do not move. You can hold both.",
-  "yesterdaysJobs": {
-    "date": "2026-12-01",
-    "label": "Tuesday, December 1",
-    "count": 12,
-    "flags": 1,
-    "groups": [
-      {
-        "category": "AGT",
-        "jobs": [
-          {
-            "well": "ORSON BILLY 139F 6H",
-            "jobType": "Air Job",
-            "crew": "Jeremy Norris / Robbie Henigan 1099",
-            "cm": "Shelly Thiel",
-            "note": "A great safety briefing with the MT on site reviewing all the relevant LSRA",
-            "flag": false
-          },
-          {
-            "well": "PEMBROOK UNIT E93",
-            "jobType": "Air Job",
-            "crew": "Pablo Soto / Cindy Smith 1099",
-            "cm": "Jeff Jones",
-            "note": "Crew killed the well and replaced the rod on the pump jack",
-            "flag": true
-          },
-          {
-            "well": "ROCKER B N 1-119H",
-            "jobType": "Air Job",
-            "crew": "Humberto Salazar / Bobby Galindo 1099",
-            "cm": "Foreman_South Ops 3",
-            "note": "Crew worked together to complete task safely and used the right tools for t",
-            "flag": false
-          },
-          {
-            "well": "ROCKER B 1-160H",
-            "jobType": "Air Job",
-            "crew": "Humberto Salazar / Bobby Galindo 1099",
-            "cm": "Foreman_South Ops 3",
-            "note": "Crew workers worked safely to complete task",
-            "flag": false
-          },
-          {
-            "well": "OWENS-CRAVENS E31B 2H",
-            "jobType": "Air Job",
-            "crew": "Larry Jaramillo / Baldemar Bracomontes 1099",
-            "cm": "Rick Parks",
-            "note": "Discussed all LSRAs that were associated with the task and discussed potent",
-            "flag": false
-          },
-          {
-            "well": "WOODFIN-DOLLIE W16B 2H",
-            "jobType": "Air Job",
-            "crew": "Larry Jaramillo / Baldemar Bracomontes 1099",
-            "cm": "Jeff Jones",
-            "note": "Everything went smooth during the job",
-            "flag": false
-          },
-          {
-            "well": "TXL 11 UNIT 4 1446SH",
-            "jobType": "Air Job",
-            "crew": "Raymundo Solis / William \"Jimmy\" Cooper 1099",
-            "cm": "Baldo Sanchez",
-            "note": "Good communication on task",
-            "flag": false
-          },
-          {
-            "well": "BROOK B 14AH",
-            "jobType": "Air Job",
-            "crew": "Jordan Lemmons / Gael \"Antonio\" Avila 1099",
-            "cm": "Foreman_South Ops 7",
-            "note": "Good communication, great crew today and everyone at the location made the",
-            "flag": false
-          },
-          {
-            "well": "TXL 9 UNIT 2 0405BH",
-            "jobType": "Air Job",
-            "crew": "Raymundo Solis / William \"Jimmy\" Cooper 1099",
-            "cm": "Bjorn Baal",
-            "note": "Issue with PIC- a valve wasn't hold so we were on standby until they came a",
-            "flag": false
-          },
-          {
-            "well": "SHACKELFORD 39-27A 101H",
-            "jobType": "Air Job",
-            "crew": "Jerry Gonzales / Barthol \"Bj\" Caesar 1099",
-            "cm": "",
-            "note": "Job cancled due to job not being ready for rig",
-            "flag": false
-          },
-          {
-            "well": "BROOK N-13WH 208H",
-            "jobType": "Air Job",
-            "crew": "Pablo Soto / Cindy Smith 1099",
-            "cm": "Jeff Jones",
-            "note": "The crew replaced the well head and flow line",
-            "flag": false
-          },
-          {
-            "well": "DAVIS FORTUNE 44I 309H",
-            "jobType": "Air Job",
-            "crew": "Luis Zarate / Kedrick Mccarter 1099",
-            "cm": "Foreman_East Ops 3",
-            "note": "We discussed all potential LSRAs beforehand",
-            "flag": false
-          }
-        ]
-      }
-    ]
-  },
-  "formReview": {
-    "date": "2026-12-03",
-    "label": "Thursday 12/03",
-    "verdict": "",
-    "concerns": [
-      {
-        "title": "1099 Benjamin Boutte — SM Energy, Back Door Slider G 112H, H2S daily filed 10:49 AM",
-        "quote": "Right side. 1800. 1900. 1900. Left side needs checked"
-      },
-      {
-        "title": "Luis Zarate — trailer 501, Talco CTB, Trailer Readiness Form filed 03:01 PM",
-        "quote": "Is anything wrong or missing?"
-      },
-      {
-        "title": "Ralph Forbes — trailer 504, SM Energy UL Boet, Trailer Readiness Form filed 01:44 PM",
-        "quote": "Is anything wrong or missing?"
-      },
-      {
-        "title": "Michael Jobe — trailer 151, SM Energy multiple locations, Trailer Readiness Form filed 02:50 PM",
-        "quote": "Is anything wrong or missing?"
-      }
-    ]
-  },
+  "leadershipThought": "Protect the group. Protect the work. Our jobs, our clients, and our reputation depend on it. If you show up and communicate — you protect the group. If you don't — you expose it.",
+  "yesterdaysJobs": null,
+  "formReview": null,
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
-  "exxonMoments": "<strong>Arrived at 7:30 waited for the permit to go live broke containment at 9:40</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Bryan Medlin / Barthol \"Bj\" Caesar 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Everyone communicated well with each other the job went well.</span><br><br><strong>Arrived on location at 7:40 waited on sonic to grease the wing valve and fo</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Bryan Medlin / Barthol \"Bj\" Caesar 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span><br><br><strong>High benzene levels were at 10 ppm when they broke containment the wind was</strong> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span><br><br><strong>Line disconnect which lead to a pump jack transfer</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Justin Fontenot 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>High benzene at beginning of work but team was out of line of fire and wind direction helped with flow of gas.</span><br><br><strong>The crew followed proper safety procedures, communicated effectively, and c</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Nathan Contreras / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Continue identifying potential hazards, following LSRAs and LMRAs, and performing atmospheric testing before starting work to ensure everyone remains safe.</span>",
+  "exxonMoments": "<strong>Stop Work Authority Exercised — Unsafe Man Basket Operations</strong> <span style='font-size:12px;color:#666;'>(Line of Fire)</span><br><span style='font-size:13px;'>Man basket work is one of the highest-risk lift operations on an oil and gas site — Stop Work Authority before elevation is always the right call when anything about the setup looks wrong.</span><br><br><strong>Exclusion Zone Breach — Third-Party Personnel (Near Miss)</strong> <span style='font-size:12px;color:#666;'>(Line of Fire)</span><br><span style='font-size:13px;'>When SimOps create unplanned traffic near your exclusion zone, proactive interception by all crew members — not just the safety tech — is what prevents a line-of-fire exposure.</span><br><br><strong>exclusion zones implemented, safely meeting conducted, and rigged up</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Humberto Salazar / Bobby Galindo 1099]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>No incidents to report at this time. crew worked safely and efficiently.</span><br><br><strong>exclusion zones implemented, discussed stop work authority, and no incident</strong> <span style='font-size:12px;color:#666;'>(Stop Work Authority)</span><br><span style='font-size:13px;'>Reconnect went well, no gasses detected, and crew worked safely and efficiently.</span><br><br><strong>exclusion zones were implemented, rigged up, and detected no gasses</strong> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>Everyone communicated, conducted a safety meeting, and no incidents to report.</span>",
   "fieldNews": [
     {
       "type": "good",
-      "week": 25,
-      "level": null,
-      "curated": true,
-      "headline": "The weekend crew — worked Saturday and Sunday, and filed",
-      "detail": "Andrew Bailey, Benjamin Boutte, Josh Blassingame, Dawson Drake, Dennis Easley, Michael Ellis, Bobby Fleming, Rolando Flores, Ralph Forbes, Hayden Haugh, Stefanie Kirschke, Jordan Lemmons, Kedrick McCarter, Marcos Morales, Justin Pack, Brey Rasco, Pablo Soto and Larry Taylor. The clients asked for the weekend, and you were there. Thank you.",
-      "psms": "Operational Discipline"
+      "headline": "Hayden Haugh 1099 / Kedrick Mccarter 1099 — Nipple change out on the 90",
+      "detail": "Crew worked great with good communication.",
+      "psms": "Operational Discipline",
+      "level": null
     },
     {
       "type": "good",
-      "week": 25,
-      "level": null,
-      "curated": true,
-      "headline": "Hayden Haugh — clean Saturday and clean Sunday",
-      "detail": "Two trailer inspections each day with every photo taken that day, and every air job closed out with the full OWL review, Learn section included.",
-      "psms": "OWL Program"
+      "headline": "Humberto Salazar / Raymundo Solis — Communication with MT about some of the valves weren't bled off",
+      "detail": "Just to make sure that everyone is ready and capable of doing their part.",
+      "psms": "Operational Discipline",
+      "level": null
     },
     {
       "type": "good",
-      "week": 25,
-      "level": null,
-      "curated": true,
-      "headline": "Andrew Bailey and Benjamin Boutte — nothing to fix Saturday",
-      "detail": "Bailey: two inspections on trailer 602, every photo from the day, and a complete OWL review at Stone Robb. Boutte: a full daily at St Elmo with every photo captured that day, then back for the Sunday night shift.",
-      "psms": "OWL Program"
+      "headline": "Hayden Haugh 1099 / Trevor Mckenzie 1099 — Crew worked great together while changing out the rubbers and placing new l",
+      "detail": "Crew worked great together while changing out the rubbers and placing new lines on the wellhead.",
+      "psms": "Operational Discipline",
+      "level": null
     },
     {
       "type": "good",
-      "week": 25,
-      "level": null,
-      "curated": true,
-      "headline": "Rolando Flores — journey plan filed, pre-trip done",
-      "detail": "Sunday: a complete commuting journey plan with the vehicle inspection done before the drive. That's this morning's topic, already in practice.",
-      "psms": "Operational Discipline"
+      "headline": "Tyrell Sanders / Bobby Galindo 1099 — No gases detected and crew worked safely",
+      "detail": "Picked up tools and trash.",
+      "psms": "Operational Discipline",
+      "level": null
     },
     {
       "type": "good",
-      "week": 25,
-      "level": null,
-      "curated": true,
-      "headline": "Ruben Rojo's crew — tested the air, then found a crack in the wellhead threading",
-      "detail": "Tarzan Unit 1, Wednesday: good communication across the crew turned up a crack nobody would have seen otherwise. The job stopped right there.",
-      "psms": "Breaking Containment"
+      "headline": "Jordan Lemmons / Joseph Popillion 1099 — Crew moving safely and swiftly",
+      "detail": "Job safety meeting aware of dangers and changes.",
+      "psms": "Operational Discipline",
+      "level": null
     },
     {
-      "type": "good",
-      "week": 25,
-      "level": null,
-      "curated": true,
-      "headline": "Dawson Drake — found the loud alarm unplugged, fixed it, and wrote it down",
-      "detail": "UL Cathedral 36, Friday: the alarm at the mud mixing tank was back in service and tested before work went on.",
+      "type": "flag",
+      "week": 26,
+      "headline": "Crew killed the well and replaced the rod on the pump jack",
+      "detail": "The job qas completed as planned with no incidents or near misses.",
       "psms": "Operational Discipline"
     },
     {
       "type": "flag",
-      "week": 25,
-      "headline": "Clean board — no open watch items this week",
-      "detail": "Nothing carried in from last week. See a hazard? Flag it on your OWL form and it lands here the same evening.",
-      "psms": "OWL Program"
+      "week": 26,
+      "headline": "On 11/30/2026, I technician Bryan Medlin was assigned to the Pegasus Field",
+      "detail": "They were replacing a ball valve that was leaking ,.",
+      "psms": "Atmospheric Monitoring"
+    },
+    {
+      "type": "flag",
+      "week": 26,
+      "headline": "Job canceled Leaking valve",
+      "detail": "L - Learn: One thing we'll do better next time.",
+      "psms": "Operational Discipline"
     }
   ],
-  "todaysChallenge": "Guts today means the unpopular call: pausing the job, questioning the plan, telling a senior hand his monitor's on his belt instead of his collar. Make the gutsy call.",
-  "todaysChallengeSubtext": "“Gold medals aren't really made of gold. They're made of sweat, determination, and a hard-to-find alloy called guts.” — Dan Gable",
+  "todaysChallenge": "Act like the crew every operator asks for by name — today, on this job, before anyone's handed you the credit. That's how you become it.",
+  "todaysChallengeSubtext": "“Champions behave like champions before they're champions.” — Bill Walsh",
   "compliance": {
     "weekOf": "Week of November 30, 2026",
     "metrics": [
@@ -237,25 +102,5 @@
       }
     ],
     "footerNote": "Live from Daily Internal Compliance — Mon through Thu 12/03"
-  },
-  "specialFocus": {
-    "week": 25,
-    "until": "2026-12-04",
-    "title": "Finish Strong: The Week Back, and Fatigue This Time of Year",
-    "why": "<div style='margin:0 0 10px;padding:8px 12px;background:#f3f6fa;border-left:4px solid #1f3a5f;border-radius:0 6px 6px 0;font-size:14px;line-height:1.5;'>&ldquo;Finishing strong on a Friday. It's been a successful week back from the Thanksgiving holiday. Fatigue management and awareness are key, especially this time of year!&rdquo;<div style='font-size:12px;color:#5b6670;margin-top:4px;'>&mdash; Mike Lyons</div></div><p style='margin:0 0 8px;'><b>Alex, finish the week on a high.</b> Read the numbers, thank the crew, then one thing to take into the weekend: fatigue.</p><div style='display:flex;flex-wrap:wrap;gap:10px;'><div style='flex:1 1 300px;border:1px solid #b7d8bb;border-top:5px solid #2e7d32;border-radius:8px;padding:10px 12px;background:#f5fbf5;'><div style='font-weight:800;color:#2e7d32;margin-bottom:6px;'>&#9312; THE WEEK BACK: you finished strong</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Misses cut almost in half:</b> 25 the week before, 14 this week.</li><li style='margin:0 0 4px;'><b>Trailer readiness up 10 points</b>, 84% to 95%. Biggest gain on the board.</li><li style='margin:0 0 4px;'><b>All four checks: 94%.</b> Day forms 97%.</li><li style='margin:0 0 4px;'><b>Trucks: 16 of 17 inspected this week.</b> All of November: 7 of 17.</li><li style='margin:0 0 4px;'><b>Perfect weeks and turnarounds</b> from Matt's review: Humberto Salazar, Trevor McKenzie, Robbie Henigan, Gage Gonzales, Allen White, Pablo Soto, Jimmy Cooper, Bryan Medlin and Dennis Easley.</li></ul><div style='font-size:11.5px;color:#5b6670;margin-top:6px;'>Matt Croom&rsquo;s weekly compliance review, Nov 26 to Dec 2 (Thanksgiving week), plus this week&rsquo;s truck inspection forms.</div></div><div style='flex:1 1 300px;border:1px solid #b9c8da;border-top:5px solid #1f3a5f;border-radius:8px;padding:10px 12px;background:#f5f8fc;'><div style='font-weight:800;color:#1f3a5f;margin-bottom:6px;'>&#9313; FATIGUE: this time of year</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Dark on both ends.</b> Sunrise is after 7:30 and it's dark before 6. Most of our drive time is in the dark now.</li><li style='margin:0 0 4px;'><b>Holiday sleep debt is real.</b> Late nights, travel, family. 4 to 5 hours of sleep = about 4x the crash risk of 7+.</li><li style='margin:0 0 4px;'><b>Friday is the most tired drive of the week.</b> The sleep you lost Monday through Thursday rides home with you.</li><li style='margin:0 0 4px;'><b>Know the low points:</b> 12 to 6 AM and 1 to 3 PM. 20 hours awake drives like a 0.10 blood alcohol.</li><li style='margin:0 0 4px;'><b>Signs:</b> heavy eyes, yawning, drifting, missed turn, can't remember the last few miles. Window down and radio up don't fix it. <b>Pull over, 15 to 20 minute nap.</b> Nobody gets in trouble for that.</li></ul><div style='font-size:12.5px;color:#334155;margin-top:6px;'><b>Our own data says it too:</b> night forms are our toughest check (74%, up from 68%). The check that slips is the one done at the end of a long night. <b>Crew, you call it:</b> what's your tell that you're getting tired?</div></div></div><div style='margin-top:8px;padding:8px 12px;background:#fff7f7;border:1px solid #e6b8bf;border-radius:6px;font-size:13.5px;line-height:1.45;'><b style='color:#b00020;'>&#128666; Into the weekend:</b> truck inspection Sunday (reminder set?) &middot; lights on, signal early, double tap the brakes. Another truck got hit from behind this week, so be seen &middot; 2 minutes apart, 1 mile apart.</div><div style='margin-top:8px;font-size:12.5px;color:#5b6670;line-height:1.45;'><b>Five minutes:</b> the week back and thank you (1&frac12;) &middot; fatigue and your tell (2&frac12;) &middot; weekend send-off (1).</div><div style='margin-top:6px;font-size:11.5px;color:#5b6670;'>Sources: Energy Safety Canada, <i>Fatigue Risk Management Guideline</i> (2024); CDC/NIOSH; AAA Foundation for Traffic Safety; Sleep Foundation.</div>",
-    "standardLabel": "Rested, Seen, Ready",
-    "standard": [
-      "<b>Tired is a stop condition.</b> Pull over for 15 to 20 minutes. Call your lead. Nobody gets in trouble for resting.",
-      "<b>Plan your sleep like you plan the job:</b> 7+ hours, especially before an early start or a night shift.",
-      "<b>Night shift: do the checks early,</b> before the low point between 12 and 6 AM.",
-      "<b>Be seen in the dark:</b> all lights working, signal early, double tap the brakes, 2 minutes and 1 mile apart.",
-      "<b>Truck inspection every Sunday.</b> Not negotiable in a company truck."
-    ],
-    "questions": [
-      "What's your tell that you're getting tired, and what do you do about it?",
-      "Who's driving the longest today, and when is their break?",
-      "What's one thing you'll do this weekend to come back rested Monday?"
-    ],
-    "nonNegotiable": "Finish the week the way we started it: rested, seen and ready. Proud of this team. We all go home."
   }
 }
