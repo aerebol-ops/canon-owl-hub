@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "rechecks": [
     {
       "date": "2026-12-02",
@@ -135,7 +135,7 @@
     }
   ],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (97 PDFs, 65 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (110 PDFs, 67 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-11-30",
     "end": "2026-12-06"
@@ -201,7 +201,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [
         "Body damage",
         "Tire tread"
@@ -255,7 +255,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 09:47",
@@ -270,7 +270,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 7,
+      "inspections30d": 6,
       "status": "cleared"
     },
     {
@@ -290,7 +290,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [
         "Windshield cracked"
       ],
@@ -310,12 +310,12 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-04",
+          "date": "2026-12-06",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "lastInspected": "2026-12-06",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 08:31",
@@ -332,7 +332,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 4,
+      "inspections30d": 5,
       "status": "cleared"
     },
     {
@@ -353,7 +353,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [
         "Body damage",
         "Registration/insurance card missing"
@@ -392,7 +392,7 @@
         }
       },
       "lastInspected": "2026-12-05",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 12:14",
@@ -444,7 +444,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [
         "Tire tread"
       ],
@@ -502,7 +502,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [
         "Windshield cracked",
         "Tire tread"
@@ -551,7 +551,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [
         "Tires under-inflated",
         "Tire tread",
@@ -585,17 +585,21 @@
       "since": null,
       "weeks": {
         "2026-11-30": {
-          "date": "2026-12-04",
-          "failed": []
+          "date": "2026-12-06",
+          "failed": [
+            "Tires under-inflated"
+          ]
         },
         "2026-11-09": {
           "date": "2026-11-13",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-04",
-      "daysSince": 1,
-      "lastFailed": [],
+      "lastInspected": "2026-12-06",
+      "daysSince": 0,
+      "lastFailed": [
+        "Tires under-inflated"
+      ],
       "confirmation": {
         "received": "2026-12-01 06:06",
         "result": "pass",
@@ -609,7 +613,7 @@
       },
       "thisWeek": true,
       "cleared": true,
-      "inspections30d": 5,
+      "inspections30d": 6,
       "status": "cleared"
     },
     {
@@ -639,7 +643,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 06:00",
@@ -690,7 +694,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 12:56",
@@ -723,7 +727,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 15:38",
@@ -758,7 +762,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 14:58",
@@ -791,7 +795,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 13:55",
@@ -824,7 +828,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [],
       "confirmation": {
         "received": "2026-12-01 10:39",
@@ -898,6 +902,44 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "date": "2026-12-06",
+      "time": "14:28",
+      "submitted": "2026-12-06 14:30",
+      "submitDelayMin": 2,
+      "location": "Midland",
+      "address": "1213 Moran St, Midland, TX 79701",
+      "mileage": 22207,
+      "failed": [
+        "Tires under-inflated"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.06.2026_14.29.pdf",
+      "unit": 20,
+      "div": "WTX"
+    },
+    {
+      "driver": "Larry Jaramillo",
+      "key": "LARRY JARAMILLO",
+      "date": "2026-12-06",
+      "time": "13:26",
+      "submitted": "2026-12-06 13:29",
+      "submitDelayMin": 3,
+      "location": "McKinney Acres",
+      "address": "145, Southeast 1700, McKinney Acres, Texas 79714",
+      "mileage": 27364,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.06.2026_13.29.pdf",
+      "unit": 12,
+      "div": "WTX"
+    },
     {
       "driver": "Dawson Drake",
       "key": "DAWSON DRAKE",
@@ -2232,10 +2274,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 46,
+    "inspections": 48,
     "drivers": 16,
-    "withFailure": 24,
-    "failedItems": 35,
+    "withFailure": 25,
+    "failedItems": 36,
     "trucksInspected": 16,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -2261,7 +2303,7 @@
       },
       {
         "item": "Tires under-inflated",
-        "n": 2
+        "n": 3
       }
     ]
   },
