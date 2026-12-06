@@ -17,7 +17,25 @@
   "formCounts": [],
   "leadershipThought": "Protect the group. Protect the work. Our jobs, our clients, and our reputation depend on it. If you show up and communicate — you protect the group. If you don't — you expose it.",
   "yesterdaysJobs": null,
-  "formReview": null,
+  "formReview": {
+    "date": "2026-12-05",
+    "label": "Saturday 12/05",
+    "verdict": "",
+    "concerns": [
+      {
+        "title": "1099 Trevor McKenzie — Ovintiv, H&P 395 / St Elmo — form time 06:02 PM, submitted 06:07 PM — supervision row, ticket 103515 — insufficient mask bags. The form answers No ",
+        "quote": "Do you have sufficient mask bags?"
+      },
+      {
+        "title": "1099 Benjamin Boutte — SM Energy, Backdoor Slider G 112H — form time 07:36 AM, submitted 03:18 PM — supervision row, ticket 103450A, board AT# 118 — sensors out of servic",
+        "quote": "Read as written: two sensors were not working and were repaired on site by"
+      },
+      {
+        "title": "JORDAN LEMMONS — XTO Energy, JRS Farms 13EB 102H — form time 08:47 AM, job ID 37724_1, ticket 103536 — benzene reading above zero. The job narrative records, verbatim",
+        "quote": "When we got here the well was already disconnected so we went in and tested got 0.23 benzene so let it air out for 5 min and retested 0s so they took the piece away and put the blind flanges on"
+      }
+    ]
+  },
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
@@ -25,36 +43,36 @@
   "fieldNews": [
     {
       "type": "good",
-      "headline": "Hayden Haugh 1099 / Kedrick Mccarter 1099 — Nipple change out on the 90",
-      "detail": "Crew worked great with good communication.",
+      "headline": "Pablo Soto / Cindy Smith 1099 — Crew killed the well and replaced the rod on the pump jack",
+      "detail": "The job qas completed as planned with no incidents or near misses.",
+      "psms": "Operational Discipline",
+      "level": "duck"
+    },
+    {
+      "type": "good",
+      "headline": "Jordan Lemmons / Gael \"Antonio\" Avila 1099 — Watched the crew and mt lock out the vessel and talked with him if they had",
+      "detail": "Always be testing and monitoring because the atmosphere can change.",
+      "psms": "Atmospheric Monitoring",
+      "level": null
+    },
+    {
+      "type": "good",
+      "headline": "Raymundo Solis / William \"Jimmy\" Cooper 1099 — Job completion-task was done with proper PPE and all the right tools",
+      "detail": "Nothing to report here,because everything went well.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Humberto Salazar / Raymundo Solis — Communication with MT about some of the valves weren't bled off",
-      "detail": "Just to make sure that everyone is ready and capable of doing their part.",
+      "headline": "Pablo Soto / Gage Gonzales 1099 — Crew replacing spool, using WAME, breaking cont, Mechanical lifting",
+      "detail": "Job completed without miscommunication.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Hayden Haugh 1099 / Trevor Mckenzie 1099 — Crew worked great together while changing out the rubbers and placing new l",
-      "detail": "Crew worked great together while changing out the rubbers and placing new lines on the wellhead.",
-      "psms": "Operational Discipline",
-      "level": null
-    },
-    {
-      "type": "good",
-      "headline": "Tyrell Sanders / Bobby Galindo 1099 — No gases detected and crew worked safely",
-      "detail": "Picked up tools and trash.",
-      "psms": "Operational Discipline",
-      "level": null
-    },
-    {
-      "type": "good",
-      "headline": "Jordan Lemmons / Joseph Popillion 1099 — Crew moving safely and swiftly",
-      "detail": "Job safety meeting aware of dangers and changes.",
+      "headline": "Ruben Rojo / Justin Fontenot 1099 — Reconnect of pipes back onto wellhead",
+      "detail": "Bring another charger.",
       "psms": "Operational Discipline",
       "level": null
     },

@@ -1,35 +1,15 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-06",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 47,
-  "weekForms": 96,
-  "weekFlagRate": 15,
-  "weekWells": 46,
+  "weekJobs": 38,
+  "weekForms": 79,
+  "weekFlagRate": 13,
+  "weekWells": 38,
   "weekCrews": 8
  },
  "days": [
-  {
-   "date": "2026-10-30",
-   "forms": 12,
-   "jobs": 7,
-   "flags": 0,
-   "AGT": 7,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
-  {
-   "date": "2026-10-31",
-   "forms": 10,
-   "jobs": 5,
-   "flags": 0,
-   "AGT": 5,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-02",
    "forms": 27,
@@ -3474,138 +3454,6 @@
    "cm": "",
    "note": "",
    "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-31",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WOODFIN-DOLLIE W16C 3H",
-   "crew": "Jordan Lemmons / Cindy Smith 1099",
-   "cm": "Jeff Jones",
-   "note": "Work went well according to plan crew understood the job stop and the steps",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-31",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17F 6H",
-   "crew": "Stefanie Kirschke / Rolando Flores 1099",
-   "cm": "Wes Tankersley",
-   "note": "Crew stayed mindful of footing and hand placement during the reconnect",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-31",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17E 5H",
-   "crew": "Stefanie Kirschke / Rolando Flores 1099",
-   "cm": "Wes Tankersley",
-   "note": "Crew maintained awareness of changing conditions and equipment movement dur",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-31",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17C 3H",
-   "crew": "Stefanie Kirschke / Rolando Flores 1099",
-   "cm": "",
-   "note": "Crew coordinated the reconnect while remaining aware of pinch points, line-",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-31",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CURRIE 44H 8H",
-   "crew": "Andrew Bailey / Joseph Popillion 1099",
-   "cm": "Foreman_East Ops 8",
-   "note": "Not very good communication pushed up the chain about job scope",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "XBC GIDDINGS ESTATE 1048",
-   "crew": "Jerry Gonzales / Raymundo Solis",
-   "cm": "Rick Parks",
-   "note": "Crew upgrade turn valve on well",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WILLIS BERMAN NW33A 1H",
-   "crew": "Bryan Medlin / Bobby Galindo 1099",
-   "cm": "Shelly Thiel",
-   "note": "Arrived on location at 7:20 waited for MT and crew to arrive",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "RINGO-BIRD 7B 2H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PECAN ACRES 23 PSA 2 09SH",
-   "crew": "Jeremy Norris / Joseph Popillion 1099",
-   "cm": "",
-   "note": "Good communication amongst crew and mt",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MEEK LINDSAY 6J 10H",
-   "crew": "Bryan Medlin / Bobby Galindo 1099",
-   "cm": "Shelly Thiel",
-   "note": "All breaks and valves were clear from any gases",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DONOVAN-WILLIS W32F 106H",
-   "crew": "",
-   "cm": "",
-   "note": "Held safety meeting established exclusion zone initial AGT conducted",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-10-30",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Brook B-3A #1H",
-   "crew": "Ruben Rojo / Dermont Morgan 1099",
-   "cm": "",
-   "note": "Replacement of old flanges on wellhead",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]
