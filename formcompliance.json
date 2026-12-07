@@ -3458,25 +3458,25 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 95.7,
-      "overallPct": 95.2,
-      "overallYesTotal": 140,
+      "compliancePct": 96.7,
+      "overallPct": 96.1,
+      "overallYesTotal": 174,
       "overallNoTotal": 7,
-      "trailerInspYes": 26,
-      "trailerReadyYes": 24,
+      "trailerInspYes": 30,
+      "trailerReadyYes": 26,
       "missedTotal": 7,
       "dailyNo": 4,
       "trailerInspNo": 2,
       "trailerReadyNo": 1,
-      "problemRows": 24,
-      "blanks": 48,
-      "employees": 60,
-      "cleanEmployees": 54,
-      "dailyYesTotal": 90,
+      "problemRows": 26,
+      "blanks": 127,
+      "employees": 67,
+      "cleanEmployees": 61,
+      "dailyYesTotal": 118,
       "dailyNoTotal": 4,
-      "rawRows": 174,
-      "daysCovered": 3,
-      "sheetsInMonth": 4,
+      "rawRows": 295,
+      "daysCovered": 5,
+      "sheetsInMonth": 7,
       "byDay": [
         {
           "date": "12/1",
@@ -3492,11 +3492,64 @@
           "date": "12/3",
           "missed": 1,
           "pct": 98
+        },
+        {
+          "date": "12/5",
+          "missed": 0,
+          "pct": 100
+        },
+        {
+          "date": "12/6",
+          "missed": 0,
+          "pct": 100
         }
       ],
-      "watch": [],
+      "watch": [
+        {
+          "name": "Jordan Lemmons",
+          "totalMissed": 0,
+          "dailyMissed": 0,
+          "trailerMissed": 0,
+          "dailyYes": 4,
+          "dailyNo": 0,
+          "pct": 100,
+          "overallYes": 10,
+          "overallNo": 0,
+          "overallPct": 100.0,
+          "trailerInspMissed": 0,
+          "trailerReadyMissed": 0
+        },
+        {
+          "name": "Humberto Salazar",
+          "totalMissed": 0,
+          "dailyMissed": 0,
+          "trailerMissed": 0,
+          "dailyYes": 7,
+          "dailyNo": 0,
+          "pct": 100,
+          "overallYes": 11,
+          "overallNo": 0,
+          "overallPct": 100.0,
+          "trailerInspMissed": 0,
+          "trailerReadyMissed": 0
+        },
+        {
+          "name": "Jerry Gonzales",
+          "totalMissed": 0,
+          "dailyMissed": 0,
+          "trailerMissed": 0,
+          "dailyYes": 5,
+          "dailyNo": 0,
+          "pct": 100,
+          "overallYes": 10,
+          "overallNo": 0,
+          "overallPct": 100.0,
+          "trailerInspMissed": 0,
+          "trailerReadyMissed": 0
+        }
+      ],
       "live": true,
-      "throughDate": "12/3"
+      "throughDate": "12/6"
     }
   ]
 }
