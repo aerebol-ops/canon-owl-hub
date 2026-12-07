@@ -1,153 +1,13 @@
 {
-  "generated": "2026-12-06",
-  "rechecks": [
-    {
-      "date": "2026-12-02",
-      "label": "Wednesday 12/2 re-check: every truck again",
-      "done": [
-        {
-          "unit": 3,
-          "driver": "Humberto Marquez Salazar",
-          "div": "WTX",
-          "time": "09:08",
-          "failed": []
-        },
-        {
-          "unit": 4,
-          "driver": "Pablo Soto",
-          "div": "WTX",
-          "time": "17:52",
-          "failed": [
-            "Windshield cracked"
-          ]
-        },
-        {
-          "unit": 12,
-          "driver": "Larry Jarmillo",
-          "div": "WTX",
-          "time": "08:17",
-          "failed": []
-        },
-        {
-          "unit": 15,
-          "driver": "Dawson Drake",
-          "div": "WTX",
-          "time": "21:00",
-          "failed": []
-        },
-        {
-          "unit": 17,
-          "driver": "Bryan Medlin",
-          "div": "WTX",
-          "time": "06:45",
-          "failed": [
-            "Tire tread"
-          ]
-        },
-        {
-          "unit": 18,
-          "driver": "Stefanie Kirschke",
-          "div": "WTX",
-          "time": "07:56",
-          "failed": [
-            "Windshield cracked",
-            "Tire tread"
-          ]
-        },
-        {
-          "unit": 19,
-          "driver": "Tyrell Sanders",
-          "div": "WTX",
-          "time": "06:47",
-          "failed": [
-            "Tire tread",
-            "Registration/insurance card missing"
-          ]
-        },
-        {
-          "unit": 20,
-          "driver": "Jerry Gonzales",
-          "div": "WTX",
-          "time": "06:09",
-          "failed": []
-        }
-      ],
-      "missing": [
-        {
-          "unit": 2,
-          "driver": "Ray Solis",
-          "div": "WTX",
-          "late": "2026-12-03"
-        },
-        {
-          "unit": 13,
-          "driver": "Ruben Rojo",
-          "div": "WTX"
-        },
-        {
-          "unit": 6,
-          "driver": "Justin Pack",
-          "div": "ETX"
-        },
-        {
-          "unit": 7,
-          "driver": "Daniel Medrano",
-          "div": "ETX"
-        },
-        {
-          "unit": 9,
-          "driver": "Caleb Smith",
-          "div": "ETX",
-          "late": "2026-12-06"
-        },
-        {
-          "unit": 10,
-          "driver": "Jimmy White",
-          "div": "ETX",
-          "late": "2026-12-04"
-        },
-        {
-          "unit": 11,
-          "driver": "Michael Hutt",
-          "div": "ETX"
-        },
-        {
-          "unit": 14,
-          "driver": "Brey Rasco",
-          "div": "ETX"
-        },
-        {
-          "unit": 16,
-          "driver": "Josh Blassingame",
-          "div": "ETX"
-        }
-      ],
-      "extra": [
-        {
-          "driver": "Ralph Forbes",
-          "time": "08:02",
-          "failed": [
-            "Body damage"
-          ]
-        }
-      ],
-      "forms": 9,
-      "assigned": 17
-    }
-  ],
+  "generated": "2026-12-07",
+  "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (114 PDFs, 68 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (115 PDFs, 69 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "weeks": [
-    {
-      "start": "2026-10-26",
-      "end": "2026-11-01",
-      "label": "10/26–11/1",
-      "current": false
-    },
     {
       "start": "2026-11-02",
       "end": "2026-11-08",
@@ -176,6 +36,12 @@
       "start": "2026-11-30",
       "end": "2026-12-06",
       "label": "11/30–12/6",
+      "current": false
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "label": "12/7–12/13",
       "current": true
     }
   ],
@@ -202,26 +68,16 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [
         "Body damage",
         "Tire tread"
       ],
-      "confirmation": {
-        "received": "2026-12-01 09:23",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 3,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 3,
@@ -249,30 +105,16 @@
         "2026-11-02": {
           "date": "2026-11-06",
           "failed": []
-        },
-        "2026-10-26": {
-          "date": "2026-10-29",
-          "failed": []
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 09:47",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 6,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 4,
@@ -291,15 +133,15 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [
         "Windshield cracked"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 4,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 12,
@@ -316,25 +158,13 @@
         }
       },
       "lastInspected": "2026-12-06",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 08:31",
-        "result": "follow-up",
-        "failed": [
-          "Tire tread"
-        ],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review) · follow-up open",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 5,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 13,
@@ -354,29 +184,16 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [
         "Body damage",
         "Registration/insurance card missing"
       ],
-      "confirmation": {
-        "received": "2026-12-01 09:13",
-        "result": "follow-up",
-        "failed": [
-          "Body damage",
-          "Registration/insurance card missing"
-        ],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review) · follow-up open",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 15,
@@ -393,23 +210,13 @@
         }
       },
       "lastInspected": "2026-12-05",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 12:14",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 3,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 17,
@@ -445,27 +252,15 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [
         "Tire tread"
       ],
-      "confirmation": {
-        "received": "2026-12-01 12:28",
-        "result": "follow-up",
-        "failed": [
-          "Tire tread"
-        ],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review) · follow-up open",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 8,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 18,
@@ -503,29 +298,16 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [
         "Windshield cracked",
         "Tire tread"
       ],
-      "confirmation": {
-        "received": "2026-12-01 08:19",
-        "result": "follow-up",
-        "failed": [
-          "Windshield cracked",
-          "Tire tread"
-        ],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review) · follow-up open",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 7,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 19,
@@ -552,29 +334,17 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [
         "Tires under-inflated",
         "Tire tread",
         "Registration/insurance card missing"
       ],
-      "confirmation": {
-        "received": "2026-12-01 07:58",
-        "result": "follow-up",
-        "failed": [
-          "Registration/insurance card missing"
-        ],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review) · follow-up open",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 5,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 20,
@@ -597,25 +367,15 @@
         }
       },
       "lastInspected": "2026-12-06",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [
         "Tires under-inflated"
       ],
-      "confirmation": {
-        "received": "2026-12-01 06:06",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 6,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 6,
@@ -644,23 +404,13 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 06:00",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 4,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 7,
@@ -695,23 +445,13 @@
         }
       },
       "lastInspected": "2026-12-06",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 12:56",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 3,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 10,
@@ -728,25 +468,13 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 15:38",
-        "result": "follow-up",
-        "failed": [
-          "Windshield cracked"
-        ],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review) · follow-up open",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 2,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 11,
@@ -763,23 +491,13 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 14:58",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 14,
@@ -796,23 +514,13 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 13:55",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
-      "status": "cleared"
+      "status": "hold"
     },
     {
       "unit": 16,
@@ -829,23 +537,13 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [],
-      "confirmation": {
-        "received": "2026-12-01 10:39",
-        "result": "pass",
-        "failed": [],
-        "lead": null,
-        "cleared": {
-          "verdict": "cleared",
-          "by": "Kristin Croom (review)",
-          "at": "2026-12-01"
-        }
-      },
-      "thisWeek": true,
-      "cleared": true,
+      "confirmation": null,
+      "thisWeek": false,
+      "cleared": false,
       "inspections30d": 1,
-      "status": "cleared"
+      "status": "hold"
     }
   ],
   "excludedUnits": [
@@ -895,14 +593,34 @@
     },
     {
       "driver": "Ralph Forbes",
-      "inspections": 4,
-      "last": "2026-12-04",
+      "inspections": 5,
+      "last": "2026-12-06",
       "failed": [
         "Body damage"
       ]
     }
   ],
   "inspections": [
+    {
+      "driver": "Ralph Forbes",
+      "key": "RALPH FORBES",
+      "date": "2026-12-06",
+      "time": "17:50",
+      "submitted": "2026-12-06 17:53",
+      "submitDelayMin": 3,
+      "location": "Odessa",
+      "address": "105 W 42nd St, Odessa, TX 79764",
+      "mileage": 13825,
+      "failed": [
+        "Body damage"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.06.2026_17.53.pdf",
+      "unit": null,
+      "div": null
+    },
     {
       "driver": "Caleb Smith",
       "key": "CALEB SMITH",
@@ -2293,10 +2011,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 49,
+    "inspections": 50,
     "drivers": 16,
-    "withFailure": 25,
-    "failedItems": 36,
+    "withFailure": 26,
+    "failedItems": 37,
     "trucksInspected": 16,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -2314,7 +2032,7 @@
       },
       {
         "item": "Body damage",
-        "n": 6
+        "n": 7
       },
       {
         "item": "Registration/insurance card missing",
