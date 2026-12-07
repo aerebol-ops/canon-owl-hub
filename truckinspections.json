@@ -2,7 +2,7 @@
   "generated": "2026-12-07",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (120 PDFs, 73 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (129 PDFs, 76 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-07",
     "end": "2026-12-13"
@@ -88,6 +88,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": "2026-10-29",
       "weeks": {
+        "2026-12-07": {
+          "date": "2026-12-07",
+          "failed": []
+        },
         "2026-11-30": {
           "date": "2026-12-04",
           "failed": []
@@ -107,14 +111,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-04",
-      "daysSince": 3,
+      "lastInspected": "2026-12-07",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 6,
-      "status": "hold"
+      "inspections30d": 7,
+      "status": "submitted"
     },
     {
       "unit": 4,
@@ -507,19 +511,23 @@
       "vehicle": "2026 RAM 2500",
       "since": null,
       "weeks": {
+        "2026-12-07": {
+          "date": "2026-12-07",
+          "failed": []
+        },
         "2026-11-30": {
           "date": "2026-12-01",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-01",
-      "daysSince": 6,
+      "lastInspected": "2026-12-07",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
-      "status": "hold"
+      "inspections30d": 2,
+      "status": "submitted"
     },
     {
       "unit": 14,
@@ -614,6 +622,12 @@
       ]
     },
     {
+      "driver": "Kelby Hammer Training",
+      "inspections": 1,
+      "last": "2026-12-07",
+      "failed": []
+    },
+    {
       "driver": "Ralph Forbes",
       "inspections": 5,
       "last": "2026-12-06",
@@ -623,6 +637,60 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-12-07",
+      "time": "11:20",
+      "submitted": "2026-12-07 11:23",
+      "submitDelayMin": 3,
+      "location": "Andrews",
+      "address": "Unnamed Road, Andrews, TX 79714",
+      "mileage": 25237,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "Truck needs oil change soon",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.07.2026_11.22.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
+    {
+      "driver": "Michael Hutt",
+      "key": "MICHAEL HUTT",
+      "date": "2026-12-07",
+      "time": "10:14",
+      "submitted": "2026-12-07 10:18",
+      "submitDelayMin": 4,
+      "location": "New Boston",
+      "address": "Unnamed Road, New Boston, TX 75570",
+      "mileage": 24230,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.07.2026_10.17.pdf",
+      "unit": 11,
+      "div": "ETX"
+    },
+    {
+      "driver": "Kelby Hammer Training",
+      "key": "KELBY HAMMER TRAINING",
+      "date": "2026-12-07",
+      "time": "09:15",
+      "submitted": "2026-12-07 09:22",
+      "submitDelayMin": 7,
+      "location": "Kilgore yard",
+      "address": "CSRHI KILGORE | 1800 Cox Dr, Kilgore, TX 75662",
+      "mileage": 24,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.07.2026_09.21.pdf",
+      "unit": null,
+      "div": null
+    },
     {
       "driver": "Justin Pack",
       "key": "JUSTIN PACK",
@@ -2111,8 +2179,8 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 54,
-    "drivers": 17,
+    "inspections": 57,
+    "drivers": 18,
     "withFailure": 28,
     "failedItems": 41,
     "trucksInspected": 17,
