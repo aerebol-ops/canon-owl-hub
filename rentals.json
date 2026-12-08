@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "source": "Permian Basin Rental Board December 2026.xlsx",
   "boardsScanned": [
     "Permian Basin Rental Board September 2024.xlsx",
@@ -49,7 +49,7 @@
       "onRentSince": "2024-09-01",
       "currentStart": "2026-12-01",
       "lastCheck": "2026-01-17",
-      "daysSinceCheck": 324,
+      "daysSinceCheck": 325,
       "checkState": "overdue"
     },
     {
@@ -64,14 +64,14 @@
       "onRentSince": "2024-09-01",
       "currentStart": "2026-12-01",
       "lastCheck": "2026-06-10",
-      "daysSinceCheck": 180,
+      "daysSinceCheck": 181,
       "checkState": "overdue"
     },
     {
       "rig": "FRAC",
       "company": "SM ENERGY",
       "location": "JUNIOR MINT E2",
-      "status": "RUNNING",
+      "status": "READY TO INVOICE",
       "active": true,
       "equipment": "H2S SENSOR PACKAGE/SPLITTING TRAILER",
       "ticket": "103075",
@@ -79,7 +79,7 @@
       "onRentSince": "2022-10-02",
       "currentStart": "2026-11-23",
       "lastCheck": "2026-06-10",
-      "daysSinceCheck": 180,
+      "daysSinceCheck": 181,
       "checkState": "overdue"
     },
     {
@@ -94,7 +94,7 @@
       "onRentSince": "2024-08-30",
       "currentStart": "2026-12-01",
       "lastCheck": "2026-06-21",
-      "daysSinceCheck": 169,
+      "daysSinceCheck": 170,
       "checkState": "overdue"
     },
     {
@@ -109,7 +109,7 @@
       "onRentSince": "2024-08-30",
       "currentStart": "2026-12-01",
       "lastCheck": "2026-06-21",
-      "daysSinceCheck": 169,
+      "daysSinceCheck": 170,
       "checkState": "overdue"
     },
     {
@@ -124,7 +124,7 @@
       "onRentSince": "2024-08-27",
       "currentStart": "2026-12-01",
       "lastCheck": "2026-08-28",
-      "daysSinceCheck": 101,
+      "daysSinceCheck": 102,
       "checkState": "overdue"
     },
     {
@@ -139,7 +139,7 @@
       "onRentSince": "2025-10-31",
       "currentStart": "2026-12-01",
       "lastCheck": "2026-09-19",
-      "daysSinceCheck": 79,
+      "daysSinceCheck": 80,
       "checkState": "overdue"
     }
   ]

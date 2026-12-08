@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 33,
-  "weekForms": 69,
-  "weekFlagRate": 15,
-  "weekWells": 33,
+  "weekJobs": 15,
+  "weekForms": 33,
+  "weekFlagRate": 13,
+  "weekWells": 15,
   "weekCrews": 8
  },
  "days": [
-  {
-   "date": "2026-11-02",
-   "forms": 27,
-   "jobs": 13,
-   "flags": 0,
-   "AGT": 13,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-03",
    "forms": 17,
@@ -3311,149 +3301,6 @@
    "cm": "",
    "note": "Did a good meeting, great communication with all the personnel in location",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 7-43 76H",
-   "crew": "Humberto Salazar / Luis Zarate",
-   "cm": "Foreman_West Ops 3",
-   "note": "Crew disconnected wellhead, flowline and injection stack",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 27 4 BTA 1077 1077JH",
-   "crew": "Jerry Gonzales / Dermont Morgan 1099",
-   "cm": "",
-   "note": "Reconnect to well head",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TEXAS TEN MILES 37O 15H",
-   "crew": "Larry Jaramillo / Joseph Popillion 1099",
-   "cm": "Foreman_West Ops 4",
-   "note": "Communication was strong due to the fact that everyone on location spoke an",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON 5 23H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK 4 2H",
-   "crew": "Jerry Gonzales / Dermont Morgan 1099",
-   "cm": "Clay Mateo",
-   "note": "Everyone was on the same page the job task",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "OWENS ELLA 01-01",
-   "crew": "Bryan Medlin / Barthol \"Bj\" Caesar 1099",
-   "cm": "",
-   "note": "Arrived on location at 8:00",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NAIL TILLMAN E1G 507H",
-   "crew": "Andrew Bailey / Bobby Galindo 1099",
-   "cm": "Shelly Thiel",
-   "note": "Observed well being reconnected after atmospheric testing was completed",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MEEK LINDSAY 6R 18H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Glass J 2D SWD",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "",
-   "note": "Change out rods in packing on pump for SWD",
-   "psms": "Energy Isolation",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DICKENSON JACKSON 19P 16H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Brook B-3E 5H",
-   "crew": "Caleb Smith / Marcos Morales 1099",
-   "cm": "",
-   "note": "Crew completed job safely and effectively",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Brook B-3C 3H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-02",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BIGBY B 3",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]
