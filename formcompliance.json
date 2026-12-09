@@ -1,7 +1,7 @@
 {
   "source": "Monthly Employee Form Compliance Reports \u2014 current month scored live from the daily compliance worksheets",
   "generated": "2026-12-09",
-  "ytdPct": 86.4,
+  "ytdPct": 86.5,
   "ytdMissed": 2128,
   "months": [
     {
@@ -3458,24 +3458,24 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 97.7,
-      "overallPct": 97.0,
-      "overallYesTotal": 319,
+      "compliancePct": 98.0,
+      "overallPct": 97.4,
+      "overallYesTotal": 371,
       "overallNoTotal": 10,
-      "trailerInspYes": 57,
-      "trailerReadyYes": 50,
+      "trailerInspYes": 66,
+      "trailerReadyYes": 58,
       "missedTotal": 10,
       "dailyNo": 5,
       "trailerInspNo": 2,
       "trailerReadyNo": 3,
-      "problemRows": 38,
-      "blanks": 135,
+      "problemRows": 42,
+      "blanks": 97,
       "employees": 73,
       "cleanEmployees": 65,
-      "dailyYesTotal": 212,
+      "dailyYesTotal": 247,
       "dailyNoTotal": 5,
       "rawRows": 417,
-      "daysCovered": 6,
+      "daysCovered": 7,
       "sheetsInMonth": 8,
       "byDay": [
         {
@@ -3507,6 +3507,11 @@
           "date": "12/6",
           "missed": 0,
           "pct": 100
+        },
+        {
+          "date": "12/7",
+          "missed": 0,
+          "pct": 100
         }
       ],
       "watch": [
@@ -3522,6 +3527,20 @@
           "overallNo": 2,
           "overallPct": 81.8,
           "trailerInspMissed": 0,
+          "trailerReadyMissed": 1
+        },
+        {
+          "name": "Alexander Clubb",
+          "totalMissed": 2,
+          "dailyMissed": 0,
+          "trailerMissed": 2,
+          "dailyYes": 4,
+          "dailyNo": 0,
+          "pct": 100,
+          "overallYes": 9,
+          "overallNo": 2,
+          "overallPct": 81.8,
+          "trailerInspMissed": 1,
           "trailerReadyMissed": 1
         },
         {
@@ -3557,10 +3576,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 8,
+          "dailyYes": 10,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 14,
+          "overallYes": 17,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3585,10 +3604,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 7,
+          "dailyYes": 8,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 14,
+          "overallYes": 17,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3599,10 +3618,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 12,
+          "dailyYes": 13,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 19,
+          "overallYes": 21,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3613,10 +3632,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 9,
+          "dailyYes": 12,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 12,
+          "overallYes": 15,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3627,24 +3646,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 7,
+          "dailyYes": 9,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 13,
-          "overallNo": 0,
-          "overallPct": 100.0,
-          "trailerInspMissed": 0,
-          "trailerReadyMissed": 0
-        },
-        {
-          "name": "Jeremy Norris",
-          "totalMissed": 0,
-          "dailyMissed": 0,
-          "trailerMissed": 0,
-          "dailyYes": 8,
-          "dailyNo": 0,
-          "pct": 100,
-          "overallYes": 13,
+          "overallYes": 17,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3652,7 +3657,7 @@
         }
       ],
       "live": true,
-      "throughDate": "12/6"
+      "throughDate": "12/7"
     }
   ]
 }
