@@ -2,7 +2,7 @@
   "generated": "2026-12-09",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (134 PDFs, 78 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (136 PDFs, 79 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-07",
     "end": "2026-12-13"
@@ -561,19 +561,43 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-07": {
+          "date": "2026-12-09",
+          "failed": [
+            "Body damage",
+            "Windshield cracked",
+            "Mirrors",
+            "Headlights out",
+            "Brake lights out",
+            "Turn signals out",
+            "Tires under-inflated",
+            "Tire tread",
+            "Fluid leak under vehicle"
+          ]
+        },
         "2026-11-30": {
           "date": "2026-12-01",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-01",
-      "daysSince": 8,
-      "lastFailed": [],
+      "lastInspected": "2026-12-09",
+      "daysSince": 0,
+      "lastFailed": [
+        "Body damage",
+        "Windshield cracked",
+        "Mirrors",
+        "Headlights out",
+        "Brake lights out",
+        "Turn signals out",
+        "Tires under-inflated",
+        "Tire tread",
+        "Fluid leak under vehicle"
+      ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
-      "status": "hold"
+      "inspections30d": 2,
+      "status": "submitted"
     }
   ],
   "excludedUnits": [
@@ -637,6 +661,34 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Joshua Blassingame",
+      "key": "JOSH BLASSINGAME",
+      "date": "2026-12-09",
+      "time": "15:17",
+      "submitted": "2026-12-09 15:23",
+      "submitDelayMin": 6,
+      "location": "Point",
+      "address": "529, Smith Circle, Point, Texas 75472",
+      "mileage": 29891,
+      "failed": [
+        "Body damage",
+        "Windshield cracked",
+        "Mirrors",
+        "Headlights out",
+        "Brake lights out",
+        "Turn signals out",
+        "Tires under-inflated",
+        "Tire tread",
+        "Fluid leak under vehicle"
+      ],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.09.2026_15.22.pdf",
+      "unit": 16,
+      "div": "ETX"
+    },
     {
       "driver": "Tyrell Sanders",
       "key": "TYRELL SANDERS",
@@ -2221,10 +2273,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 59,
+    "inspections": 60,
     "drivers": 18,
-    "withFailure": 30,
-    "failedItems": 45,
+    "withFailure": 31,
+    "failedItems": 54,
     "trucksInspected": 17,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -2234,23 +2286,43 @@
     "byItem": [
       {
         "item": "Tire tread",
-        "n": 17
+        "n": 18
       },
       {
         "item": "Windshield cracked",
-        "n": 10
+        "n": 11
       },
       {
         "item": "Body damage",
-        "n": 7
+        "n": 8
       },
       {
         "item": "Tires under-inflated",
-        "n": 6
+        "n": 7
       },
       {
         "item": "Registration/insurance card missing",
         "n": 5
+      },
+      {
+        "item": "Mirrors",
+        "n": 1
+      },
+      {
+        "item": "Headlights out",
+        "n": 1
+      },
+      {
+        "item": "Brake lights out",
+        "n": 1
+      },
+      {
+        "item": "Turn signals out",
+        "n": 1
+      },
+      {
+        "item": "Fluid leak under vehicle",
+        "n": 1
       }
     ]
   },

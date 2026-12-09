@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 15,
-  "weekForms": 33,
-  "weekFlagRate": 13,
-  "weekWells": 15,
-  "weekCrews": 8
+  "weekJobs": 0,
+  "weekForms": 0,
+  "weekFlagRate": 0,
+  "weekWells": 0,
+  "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-03",
-   "forms": 17,
-   "jobs": 9,
-   "flags": 1,
-   "AGT": 9,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-04",
    "forms": 22,
@@ -3202,105 +3192,6 @@
    "cm": "",
    "note": "",
    "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "RATLIFF 28 8",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "Chad Farr",
-   "note": "Arrived at 7:22 met with customer and we are waiting on the pump truck to k",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MEEK LINDSAY 6R 18H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "HOELSCHER 34-46-B 4303H",
-   "crew": "Humberto Salazar / Barthol \"Bj\" Caesar 1099",
-   "cm": "James Glass",
-   "note": "Job planned, no near misses ,crew was using the right tools for the job,usi",
-   "psms": "Mobile Equipment",
-   "flag": true
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DOVE SCHARBAUER E9J 10H",
-   "crew": "Andrew Bailey / Robbie Henigan 1099",
-   "cm": "Shelly Thiel",
-   "note": "Job rescheduled for tomorrow",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CRESPI E30E 5H",
-   "crew": "Larry Jaramillo / Tyrell Sanders",
-   "cm": "Shelly Thiel",
-   "note": "Only need one spotter",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Bates 43-42 #4412H",
-   "crew": "",
-   "cm": "",
-   "note": "Held safety meeting talked about job scope set up exclusion zone",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BUTTERS 5L 212H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BUTTERS 4K 211H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-03",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK O 1AH-TK503",
-   "crew": "",
-   "cm": "",
-   "note": "Did a good meeting, great communication with all the personnel in location",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]

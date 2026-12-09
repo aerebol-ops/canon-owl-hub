@@ -1,112 +1,117 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "source": "StreetSmart Form Review \u2014 Matt Croom's daily audit of every submitted form (full packet corpus)",
  "latest": {
-  "date": "2026-12-07",
-  "received": "2026-12-08T06:02:20Z",
-  "summary": "105 submissions reviewed for the Central calendar day of Monday 12/07/2026: 26 Trailer Inspection Forms, 13 Trailer Readiness Forms, 8 H2S Safety Supervision Daily Inspection Forms, 32 air job / OWL forms, 15 supervision, field service and training job close-outs, 7 Truck Inspection Forms, 2 Account Management Field Vi",
+  "date": "2026-12-08",
+  "received": "2026-12-09T06:10:47Z",
+  "summary": "105 submissions reviewed for the Central calendar day of Tuesday 12/08/2026: 36 air job / OWL forms, 31 Trailer Inspection Forms, 16 Trailer Readiness Forms, 8 H2S Safety Supervision Daily Inspection Forms, 4 multi-day supervision job forms, 3 rig checks, 3 field service forms, 3 training and fit-test forms, and 1 truc",
   "verdict": "",
   "concerns": [
    {
-    "title": "1099 Bobby Galindo \u2014 XTO, Bigby-TXL / Tippett-Brook, trailer 607, 10:49 AM, Trailer Inspection Form",
-    "text": "Answered No to the Canon Safety issued FR uniform question and left the reason field blank. \"No Are you wearing you Canon Safety issued FR uniform? If not, why?\" (no value recorded) Follow-up: confirm with Galindo whether he had FR available that morning, and why the same question came back Yes on his 1:32 PM inspection of the same trailer.",
-    "quote": "No Are you wearing you Canon Safety issued FR uniform? If not, why?"
+    "title": "Tyrell Sanders \u2014 Truck Inspection Form, 12/08/2026 07:19 AM, NM-128, Jal, NM. Two exterior checks were answered No on the same vehicle (mileage 37103).",
+    "text": "\"No Tires properly inflated\" / \"No Tire tread acceptable\" A separate new-damage section was completed but does not describe the damage. The Notes field reads \"From the last person who had truck 19\" and the \"Description of new damage and how it happened\" field reads \"That person no longer work here\". Follow-up: the tires need checking before this truck runs again, and someone should ask Tyrell what the damage actually is.",
+    "quote": "No Tires properly inflated"
    },
    {
-    "title": "1099 Alfredo Vaquera \u2014 Diamondback, UV #1, 10:21 AM, H2S Safety Supervision Daily Inspection Form",
-    "text": "Answered No to the FR coveralls question. The reason given points at issue, not at the technician. \"None assigned\" Follow-up: confirm whether FR coveralls have been issued to Vaquera and arrange issue if not. This is the same answer and the same reason recorded for him on 11/11/2026.",
-    "quote": ""
+    "title": "1099 Baldemar Bracamontes \u2014 H2S Safety Supervision Daily Inspection Form, Ovintiv, H&P 264, 12/08/2026 06:34 PM. Two separate No answers on one form.",
+    "text": "\"No Are you wearing your Canon Safety issued FR coveralls\" \u2014 \"If not, why?\" left blank. \"No Do you have sufficient mask bags?\" Follow-up: mask bag stock at that location needs confirming, and the uniform question needs an answer.",
+    "quote": "No Are you wearing your Canon Safety issued FR coveralls"
    },
    {
-    "title": "1099 Bobby Galindo \u2014 XTO, Midkiff, trailer 607, 1:32 PM, Trailer Inspection Form",
-    "text": "A trailer safety chain is missing the hook that attaches it to the hitch, reported while the trailer was in field use. \"One of the chains is missing a hook that latches onto the hitch. Notified lead shop (Ray).\" Follow-up: a notified party is named, which is correct. Confirm with Ray whether the trailer was repaired, and whether it should have continued to tow with one chain unusable.",
-    "quote": "One of the chains is missing a hook that latches onto the hitch. Notified lead shop (Ray)."
+    "title": "1099 Trevor McKenzie \u2014 H2S Safety Supervision Daily Inspection Form, Ovintiv, H&P 395, 12/08/2026 05:22 PM.",
+    "text": "\"No Are you wearing your Canon Safety issued FR coveralls\" \u2014 reason completed: \"In the washer , miscommunication on time for job upcoming .\" Follow-up: a reason was given, which is the right behaviour. Worth confirming he has a second set.",
+    "quote": "No Are you wearing your Canon Safety issued FR coveralls"
    },
    {
-    "title": "Ralph Forbes \u2014 SM Energy, Alexis Rae TB, trailer 504, 4:49 AM, Trailer Inspection Form",
-    "text": "A lighting defect was recorded in the photo notes against the rear trailer-lights photo, but \"Comments or Concerns for Management\" was answered N/A, so the defect was not escalated anywhere on the form. \"One top marker light out\" Follow-up: confirm whether the marker light was repaired and who was told. Ask that defects found during inspection also go in the management comments field.",
-    "quote": "Comments or Concerns for Management"
+    "title": "Andrew Bailey \u2014 Rig Check, XTO Energy, Bickham 2H, job 37771, 12/08/2026 11:02 AM.",
+    "text": "\"Loud Alarms and Lights Tested?: No\" This is the rig check question, not the shift-change question on the H2S daily, so Kelby's routine exemption does not cover it. Note Bailey's other rig check the same day (Burnett #1) answered Yes, so this looks specific to Bickham rather than a habit. Follow-up: confirm whether the alarms were tested and simply recorded wrong, or not tested.",
+    "quote": "Loud Alarms and Lights Tested?: No"
    },
    {
-    "title": "Luis Zarate \u2014 XTO, trailer 601, 3:35 PM, Trailer Readiness Form",
-    "text": "A missing alarm is reported with no notified party recorded, although the field asks for both. \"Low alarm missing\" Follow-up: confirm what \"low alarm\" refers to on trailer 601, whether it is the cascade low-pressure alarm, and who was notified.",
-    "quote": "Follow-up: confirm what"
+    "title": "Jordan Lemmons \u2014 Air Job 37779, XTO, Rocker B 175H, 12/08/2026, ended 12:47 PM. A leaking valve, with lockout/tagout locks moved to continue work.",
+    "text": "\"Disconnected well we did have a leaking valve so we moved the locks so we could go ahead and disconnect the well from the formans permission agt logs were all 0s\" The narrative records that readings were zero and that the Foreman authorised the lock removal. Follow-up: this needs confirming with Jordan as a LOTO question \u2014 who authorised it and whether the sequence was correct. See also the stop-work section below; he did not select \"Unsafe conditions\" on this form.",
+    "quote": "Disconnected well we did have a leaking valve so we moved the locks so we could go ahead and disconnect the well from the formans permission agt logs were all 0s"
    },
    {
-    "title": "Ralph Forbes \u2014 SM Energy, Big Lake, trailer 504, 3:23 PM, Trailer Readiness Form",
-    "text": "Missing equipment reported with no notified party recorded. \"Cones missing\" Follow-up: the supporting photo for this entry carries a capture date of 03/12/2023, which suggests either a reused image or a condition that has been carried forward unresolved. Worth confirming which.",
-    "quote": ""
+    "title": "1099 Cindy Smith \u2014 Air Job 37784, XTO, LHS Ranch 1615AH, 12/08/2026, ended 10:40 AM. A gas reading above zero.",
+    "text": "\"MT was Joel Mendoza Work area and bleeder valves tested prior to crew beginning work. A small amount of benzene was detected but dissipated quickly. Tested at every break and no gases were detected. The Caddo crew replaced the lubricator on this well.\" No numeric value was recorded. Follow-up: confirm the reading with Cindy so it can be logged properly.",
+    "quote": "MT was Joel Mendoza Work area and bleeder valves tested prior to crew beginning work. A small amount of benzene was detected but dissipated quickly. Tested at every break and no gases were detected. The Caddo crew replaced the lubricator on this well."
    },
    {
-    "title": "Michael Jobe \u2014 SM Energy, Coonskin CTB, trailer 151, Trailer Readiness Form",
-    "text": "Missing equipment reported with no notified party recorded. \"No tape\"",
-    "quote": ""
+    "title": "Brianda Sandoval \u2014 Air Job 37803, SM Energy, UL Hutton CTB, 12/08/2026, ended 05:51 PM. Gas picked up, no reading recorded.",
+    "text": "\"arrived on location, waited on crew. started safety meeting, rigged up our equipment, started the job. masked up to break containment. some gas was picked up.\" Follow-up: confirm what was detected and at what level. The form shows the crew masked up, which is the right response.",
+    "quote": "arrived on location, waited on crew. started safety meeting, rigged up our equipment, started the job. masked up to break containment. some gas was picked up."
+   },
+   {
+    "title": "Raymundo Solis \u2014 Trailer Readiness Form, trailer 605, 12/08/2026 12:31 PM. A cascade low-pressure alarm is not fitted, and this appears to affect a fleet of trailers rath",
+    "text": "\"Low alarm will be installed soon, talked to Kelby about it.\" Notes on the alarm photo: \"All 600 trailers didn't come with low alarms\"",
+    "quote": "Low alarm will be installed soon, talked to Kelby about it."
    }
   ],
   "confirm": [
    {
     "t": "p",
-    "text": "Follow-up: confirm whether this is the manifold caution tape and whether it has been replaced. Note this form carries a form date of 04-Dec-2026 and photos captured 12/04 in Jal, NM, but was submitted 12/07 \u2014 see the records section below."
+    "text": "Kelby is already aware. Flagging it here because it would explain a pattern seen elsewhere in today's forms: six Trailer Readiness Forms carry a cascade low-pressure alarm photo from an earlier month (see Documentation issues). Follow-up: confirm which trailers are affected and when the alarms are due."
    },
    {
     "t": "p",
-    "text": "8. Joshua Blassingame \u2014 Hilcorp Energy, Teague Plant, 2:52 PM, ETX Cascade Inspection Form Two inspection items were answered No on a cascade system."
+    "text": "9. Humberto Marquez-Salazar \u2014 Trailer Inspection Form, trailer 128, 12/08/2026 10:48 AM. Damage recorded against the back-of-trailer photo."
    },
    {
     "t": "p",
-    "text": "\"Low Alarm Inspected: No\" with \"Low Alarm Comments: No low alarm\" \u2014 and \"SCBAs Inspected: No\" with \"SCBA Comments if any: SCBA's and SABA's inspections in separate forms\", with SCBA Hydro Date and SCBA's Checklist both left blank."
+    "text": "Notes: \"Back door trailer needs to be fixed\""
    },
    {
     "t": "p",
-    "text": "Follow-up: confirm whether the Teague Plant cascade is meant to have a low-pressure alarm fitted, and whether the separate SCBA inspection forms referred to were in fact filed."
+    "text": "No notified party is named, and the \"Comments or Concerns for Management\" field on the same form reads \"N/A\", so a comments-only review would have missed this. Follow-up: confirm the door has been reported to the shop."
    },
    {
     "t": "p",
-    "text": "9. Larry Taylor \u2014 Comstock, CircleM frac, 2:28 PM, H2S Safety Supervision Daily Inspection Form Sensors at an active frac could not be verified, and a condition flag was lost."
+    "text": "10. Tyrell Sanders \u2014 Trailer Readiness Form, trailer 145, 12/08/2026 04:08 PM."
    },
    {
     "t": "p",
-    "text": "\"Was unable to check sensors due to pressure. Green flag flew off as well and I will be replacing the flag. Frac should finish up within next few days.\""
+    "text": "\"Things starting to fall apart\""
    },
    {
     "t": "p",
-    "text": "Follow-up: confirm when the sensors were verified and the flag replaced. Seven required photo fields on this form carry no image at all \u2014 Loud Alarm Position, all four air trailer exteriors, trailer interior and both fire extinguisher tags."
+    "text": "No notified party named and no specifics given. Follow-up: Tyrell needs to say what is failing on 145."
    },
    {
     "t": "p",
-    "text": "10. Tyrell Sanders \u2014 Jal, NM, 6:51 AM, Truck Inspection Form Two tire items were answered No on a vehicle that then towed trailer 145 for the day."
+    "text": "11. 1099 Robert Henigan \u2014 Trailer Readiness Form, trailer 141, 12/08/2026 03:02 PM. Missing location equipment."
    },
    {
     "t": "p",
-    "text": "\"Tires properly inflated: No\" and \"Tire tread acceptable: No\", with no explanation entered anywhere on the form."
+    "text": "\"No cones no caution tape\""
    },
    {
     "t": "p",
-    "text": "Follow-up: confirm the condition of the tires and whether the truck should have been driven. The new-damage note reads \"From last person that had truck 19\" and does not address the tires."
+    "text": "No notified party named. Follow-up: 141 needs restocking."
    },
    {
     "t": "p",
-    "text": "11. Stefanie Kirschke \u2014 Andrews, 7:50 AM, Truck Inspection Form Two items answered No with no explanation and no photograph."
+    "text": "12. Ralph Forbes \u2014 Trailer Readiness Form, trailer 504, 12/08/2026 02:04 PM. Missing equipment."
    },
    {
     "t": "p",
-    "text": "\"Windshield/windows free of cracks: No\" and \"Tire tread acceptable: No\", with the damage description field left blank."
+    "text": "\"Missing cones\" (and, on the Safety Cones photo, Notes: \"Missing\")"
    },
    {
     "t": "p",
-    "text": "Follow-up: confirm the condition of the windshield and tires. The board shows Kirschke on a doctor's appointment for 12/07, so this may be a pre-appointment check on a parked vehicle rather than a truck going to work \u2014 worth confirming before anyone is dispatched in it."
+    "text": "No notified party named. The photo in that slot carries a capture date of 03/12/2023. Follow-up: 504 needs cones."
    },
    {
     "t": "p",
-    "text": "12. Alexander Clubb \u2014 XTO, Ellie 20C-29-G 4413H, job 37758_1, air job A gas reading above zero was recorded in the job narrative."
+    "text": "13. Brianda Sandoval \u2014 Trailer Readiness Form, trailer 507, 12/08/2026 06:18 PM. Missing equipment, correctly escalated."
    },
    {
     "t": "p",
-    "text": "\"Job scope was conversion, highest reading obtained with AGT was 0.08 ppm.\""
+    "text": "\"I couldn't find the yellow tape. notified Caleb.\""
    },
    {
     "t": "p",
-    "text": "Follow-up: 0.08 ppm is low and the technician recorded it openly, which is the behaviour we want. Noting it here only because any reading above zero belongs in this section; no action is implied beyond confirming it was within expectation for a conversion."
+    "text": "This is the only one of today's trailer equipment reports that names who was told. Listing it so 507 gets restocked, not as a criticism of the entry."
    },
    {
     "t": "p",
@@ -114,59 +119,55 @@
    },
    {
     "t": "p",
-    "text": "These are selections made on the air job OWL forms. Kelby confirmed on 09/23 that flagging them is correct and that this is a training point rather than a record of events \u2014 technicians should select stop-work authority only where it was actually exercised. Nothing below is being reported as a confirmed stop-work event unless it is called out separately."
+    "text": "Sixteen air job forms carry a stop-work or unsafe-conditions selection. Per Kelby's guidance from 09/23, these are reported as items needing the technician's confirmation rather than as confirmed events, because technicians may be selecting \"Unsafe conditions\" as a description of wellhead work generally rather than because a specific condition arose. Worth noting up front: no technician selected \"Stop work authority utilized\" today. Every stop-work selection below is \"Stop work authority was discussed\", which is a routine pre-job item."
    },
    {
     "t": "p",
-    "text": "Selected \"Stop work authority was discussed\" \u2014 the routine pre-job item, not a stop-work event. Fifteen forms, all with ordinary close-out narratives:"
+    "text": "Selected \"Unsafe conditions\" and \"Stop work authority was discussed\" (6 forms) \u2014 none of these forms contains any narrative describing an actual unsafe condition:"
    },
    {
     "t": "li",
-    "text": "1099 Bobby Galindo \u2014 Tippett-Brook SPBY E 3205H (37678), Bigby-TXL E15 E 105H (37629), Bigby-TXL E15 F 106H (37631)"
+    "text": "Jeremy Norris \u2014 37789, University 10-11H/12H, and 37777, University 10-19 7H. Both forms carry the identical multi-select and the identical narrative text (\"A great safety briefing with the MT Larry on site reviewing all the relevant LSRAs...\"), which indicates a selection carried forward between jobs rather than made fresh on each."
    },
    {
     "t": "li",
-    "text": "Jerry Gonzales \u2014 Tippett-Brook SPBY E 3205H (37677), Bigby-TXL E15 E 105H (37628), Bigby-TXL E15 F 106H (37630)"
+    "text": "1099 Kedrick McCarter \u2014 37790, University 10-11H/12H, and 37778, University 10-19 7H. Same two jobs as Norris, same pattern."
    },
    {
     "t": "li",
-    "text": "Brianda Sandoval \u2014 University 10-19 #5D HW SWD (37647) and P704 (37649)"
+    "text": "1099 William \"Jimmy\" Cooper \u2014 37780, Rocker B 175H. Narrative reads only \"Team work\"."
    },
    {
     "t": "li",
-    "text": "1099 William Jimmy Cooper \u2014 University 10-19 #5D HW SWD (37648) and P704 (37650)"
-   },
-   {
-    "t": "li",
-    "text": "Bryan Medlin \u2014 Sally E26A 101H (37698); 1099 Cindy Smith \u2014 Sally E26A 101H (37699)"
-   },
-   {
-    "t": "li",
-    "text": "1099 Gage Gonzales \u2014 University 7-20A 1H (37701)"
-   },
-   {
-    "t": "li",
-    "text": "Alexander Clubb \u2014 Ellie 20C-29-G 4413H (37758_1)"
-   },
-   {
-    "t": "li",
-    "text": "Dawson Drake \u2014 Morgan 33H V301 (37653)"
+    "text": "Alexander Clubb \u2014 37679, Poe A #2. All ten items in the multi-select were selected, which is itself a sign of a blanket selection; narrative reads \"Job scope was blow down well\" and \"No issues occurred during the operation of blowing down well.\""
    },
    {
     "t": "p",
-    "text": "Selected \"Unsafe conditions\" with no supporting narrative \u2014 the two forms where the selection and the written record do not agree:"
+    "text": "Selected \"Unsafe conditions\" with no stop-work item (1 form):"
    },
    {
     "t": "li",
-    "text": "1099 William Jimmy Cooper \u2014 University 10-19 #5D HW SWD (37648) and P704 (37650). Both carry \"Unsafe conditions\" in the multi-select, both have \"What Did We Observe? Continued\" filled in as \"Team work\", and both have \"Details if Any\" blank. There is no narrative on either form describing an actual unsafe condition. Both also answer No to \"Did we leave the location better than we found it?\". These need Cooper's confirmation of what, if anything, he was recording."
+    "text": "Ruben Rojo \u2014 37810_1, The Bar GG 30-19 2897H. Narrative describes reconnecting pipes and flanges. One line is worth a question: \"No hazardous materials other than high LEL, no benzene or H2S\". A high LEL reading would be a real condition; no figure is recorded. Worth asking Ruben what was read."
    },
    {
     "t": "p",
-    "text": "Five forms are not the mis-selection pattern and should be read as real. Luis Zarate, Everglades 5F 306H (37743): \"During job we had a personnel enter our exclusion zone and we made sure to stop what we were doing and ask them what they were doing before we continued job back up.\" That is an unauthorised entry into an active exclusion zone and a work stoppage, recorded only in the \"what went well\" box, with neither stop-work item selected. Dawson Drake, Morgan 33H (37651) and 1099 Robert Henigan, Morgan 33H V301 (37654) independently describe the same pressure-washer incident at that location \u2014 Henigan: \"Crew was using the pressure washer without a facemask. We stopped them and asked them to put on a face shield for protect protection.\" Drake records the same stoppage; Henigan's \"What did we observe?\" multi-select is entirely empty and Drake selected only \"discussed\", so a job that was a"
+    "text": "Selected \"Stop work authority was discussed\" only (9 forms) \u2014 routine pre-job item, listed for completeness:"
+   },
+   {
+    "t": "li",
+    "text": "Raymundo Solis 37775 (Orson Billy 139F 6H), Bryan Medlin 37783 and 1099 Cindy Smith 37784 (LHS Ranch 1615AH), Jacob Hernandez 37773 (University 7-14FF 206H), Dawson Drake 37797 and 1099 Robert Henigan 37798 (Ellie 20C-29-G 4214H), Jerry Gonzales 37706 (University 4-19 #2D), Stefanie Kirschke 37810_2 (The Bar GG 30-19 2897H), 1099 Bobby Galindo 37796 (Wilde Garner 14EA 101H)."
    },
    {
     "t": "p",
-    "text": "Of the technicians on this list, Pablo Soto and Michael Jobe have appeared on it on previous days. Michael Jobe is clear of it today. 1099 William Jimmy Cooper is new to this list."
+    "text": "Two forms today are not the mis-selection pattern and should be treated as real. Both concern the same job, XTO Wilde Garner 14EA 101H on 12/08. Pablo Soto's form 37795 selected neither stop-work item, yet his narrative describes authority actually being exercised: \"We stopped work authority on the spotter he didn't a a flag or a tag line person when moving a flow line . We corrected the problem and proceeded with the job they were using a winch instead of a forklift.\" His partner 1099 Bobby Galindo, on form 37796 for the same well, selected only \"Stop work authority was discussed\" but wrote: \"Your partner is your second set of eyes and hears. While I was talking to the welder. Pablo utilized stop worked authority to discuss having a spotter when backing up with heavy suspended load. We handed a shorter flag and made sure spotter was utilized at all times. All went well throughout the da"
+   },
+   {
+    "t": "p",
+    "text": "The inverse case also appeared today. Jordan Lemmons, form 37779 at Rocker B 175H, reported a leaking valve and the movement of LOTO locks (quoted in full at item 5 above) while selecting only \"Safety control measures were utilized\" \u2014 he did not select \"Unsafe conditions\". This is the same pattern seen from Jordan on 09/26, when he reported two leaking valves on a wellhead disconnect without selecting it."
+   },
+   {
+    "t": "p",
+    "text": "Previously on this list: Michael Jobe appeared on 09/26 selecting \"Unsafe conditions\" with no supporting narrative, and was clear on 11/11; his two forms today carry no multi-select at all, so he is clear again. 1099 William \"Jimmy\" Cooper appears again today. Nathan Contreras and Jose Campos are not on today's board."
    },
    {
     "t": "p",
@@ -174,55 +175,87 @@
    },
    {
     "t": "p",
-    "text": "Air jobs \u2014 trailer forms. Each air-job trailer needs two Trailer Inspection Form submissions and one Trailer Readiness Form, counted across the crew assigned to that trailer."
+    "text": "Air jobs \u2014 trailer forms. Sixteen trailers were assigned to air job rows today. Twelve met the full requirement of two Trailer Inspection Forms and one Trailer Readiness Form. Four did not:"
    },
    {
     "t": "li",
-    "text": "SM Energy, Alexis Rae TB, air job, Ralph Forbes, board AT# 504: one Trailer Inspection Form received (Forbes, 4:49 AM); second Trailer Inspection Form not received; Trailer Readiness Form received (Forbes, 3:23 PM)."
+    "text": "Trailer 504 \u2014 SM Energy, Alexis Rae TB, air job, ticket 103523, Ralph Forbes. The Trailer Readiness Form was received (Forbes, 02:04 PM). Neither Trailer Inspection Form was received."
    },
    {
     "t": "li",
-    "text": "SM Energy, UL Hutton CTB, air job, Jordan Lemmons and 1099 Marcos Morales, board AT# 507: no Trailer Inspection Form of either kind received from either technician; Trailer Readiness Form received (Lemmons, 2:49 PM)."
+    "text": "Trailer 507 \u2014 SM Energy, UL Hutton CTB, air job, ticket 103549, Brianda Sandoval and 1099 Marcos Morales. The Trailer Readiness Form was received (Sandoval, 06:18 PM). Neither Trailer Inspection Form was received."
    },
    {
     "t": "li",
-    "text": "XTO, Brook N-13WC 203H and Woodfin-Dollie W16B 2H, air jobs, Pablo Soto and 1099 Joseph Popillion, board AT# 603: no Trailer Inspection Forms received for 603. A Trailer Readiness Form was filed by Soto at 3:53 PM, but it carries trailer number 683, not the 603 shown on the board. Either the trailer number was mistyped or a different trailer was documented; on the form as written, trailer 603 has no readiness form either."
+    "text": "Trailer 602 \u2014 XTO, University 10-19 7H and University 10-11H/12H, tickets 103558 and 103570, Jeremy Norris and 1099 Kedrick McCarter. One Trailer Inspection Form received (Norris, 05:21 AM) and the Trailer Readiness Form received (McCarter, 01:58 PM). The second Trailer Inspection Form was not received."
+   },
+   {
+    "t": "li",
+    "text": "Trailer 152 \u2014 XTO, Wilde Garner 14EA 101H, ticket 103568, Pablo Soto and 1099 Bobby Galindo. One Trailer Inspection Form received (Soto, 02:37 PM) and the Trailer Readiness Form received (Galindo, 02:22 PM). The second Trailer Inspection Form was not received."
    },
    {
     "t": "p",
-    "text": "Air jobs \u2014 job submissions. Every assigned technician completes their own job in StreetSmart. Four assignments have no job submission:"
-   },
-   {
-    "t": "li",
-    "text": "Ralph Forbes \u2014 SM Energy, Alexis Rae TB, ticket 103523. The Account Management Field Visit records Caleb Smith visiting Forbes at \"UL Boet CTB\", which is not the location the board shows for him; worth confirming where he worked."
-   },
-   {
-    "t": "li",
-    "text": "1099 Marcos Morales \u2014 SM Energy, UL Hutton CTB, ticket 103549. His only submission today was the 12/06 Ovintiv supervision close-out."
-   },
-   {
-    "t": "li",
-    "text": "Michael Jobe \u2014 SM Energy, Coonskin CTB, ticket 103547. He filed two Trailer Inspection Forms and a Trailer Readiness Form but no air job."
-   },
-   {
-    "t": "li",
-    "text": "Tyrell Sanders \u2014 SM Energy, Maintenance, Multiple Locations, ticket 103550. He filed a truck inspection, two Trailer Inspection Forms and a Trailer Readiness Form but no air job."
+    "text": "So nobody chases them: on trailers 151, 606, 603, 141, 501, 128, 607, 608 and 604 all three forms were filed by a single technician, which satisfies the requirement \u2014 the three submissions count across the crew and do not have to be one each. Trailer 605 was covered by two technicians, Raymundo Solis filing the readiness form and one inspection and 1099 BJ Caesar the second inspection, which also satisfies it. Trailer 145 was covered entirely by Tyrell Sanders."
    },
    {
     "t": "p",
-    "text": "Satisfied in ways that may look wrong at a glance \u2014 no action needed on any of these. Trailer 151 had all three forms filed by one technician, Michael Jobe, which meets the requirement. Trailer 605's two inspections came from two different technicians, Bryan Medlin at 4:59 AM and 1099 Cindy Smith at 1:28 PM, which also meets it. Trailer 607 has three Trailer Inspection Forms, one more than required. Trailers 128, 145, 151, 501, 601, 602, 604, 605, 606, 607 and 608 all met the full requirement."
+    "text": "Air jobs \u2014 job submissions. Every assigned technician on every air job row filed their own job submission except one: Tyrell Sanders, SM Energy, Multiple Locations, ticket 103550, AT# 145. No air job form was received for that assignment. He did file two Trailer Inspection Forms, a Trailer Readiness Form and a Truck Inspection Form today, so he was working."
    },
    {
     "t": "p",
-    "text": "Confined space. No confined space rows on either board for 12/07."
+    "text": "Confined space. No confined space rows on today's board in either region."
    },
    {
     "t": "p",
-    "text": "Supervision. Every full-time employee assigned to a supervision shift filed their H2S Safety Supervision Daily Inspection Form: Justin Pack (Hilcorp Kindron GU 1-18), Michael Hutt (Machin & Associates Elliot #1), Allen White (Mitsui Lipsey 1H nights) and Bobby Fleming (SM Energy Man Hands Fed Com 135H). Seven assigned shifts have no daily inspection form, and all seven belong to 1099 contractors: 1099 Kedrick McCarter (Ovintiv H&P 264 UL Cathedral 36 \u2014 he filed a supervision job close-out but not the daily), 1099 Rolando Flores (Ovintiv H&P 395 St Elmo nights), 1099 Brynn Taylor (SM Energy Talco Fed Com 152), 1099 Benjamin Boutte (SM Energy Gutterballs \u2014 no submission of any kind), 1099 Don Quisenberry and 1099 Steve Henson (Comstock Kern PB 1H days and nights), and 1099 Randy Nelson (Mitsui Lipsey 1H days). It is still not established whether every 1099 contractor is set up to file in S"
+    "text": "Supervision \u2014 full-time employees first."
+   },
+   {
+    "t": "li",
+    "text": "Michael Ellis \u2014 Mitsui E&P, Lipsey 1H, supervision days, ticket 101743, AT# 140. No H2S Safety Supervision Daily Inspection Form was received for his shift. Allen White filed one for the nights shift on the same row at 06:29 PM."
    },
    {
     "t": "p",
-    "text": "Field service. Both field service jobs have their work described. Joshua Blassingame, Comstock Alford Pad, board AT# 153: \"Picked up trailer and brought to Fairfield\" \u2014 and he filed a Trailer Inspection Form for 153 at 5:15 AM before moving it, which is the requirement met. Jacob Hernandez, XTO Sally E26A 101H: \"Dropped off Davit arm\"; the board AT# for that row is N/A, so no trailer inspection was required."
+    "text": "Justin Pack and Michael Hutt both filed for their shifts on Mitsui Whitaker 1H, Bobby Fleming filed for SM Energy Blue Marlin Federal Com #201H, Larry Taylor filed for Comstock, and Allen White filed for the Lipsey 1H nights shift. Those are covered."
+   },
+   {
+    "t": "p",
+    "text": "Supervision \u2014 1099 contractors. The following assigned shifts have no daily inspection form. It is not yet established whether every 1099 contractor is set up to file in StreetSmart at all, so a form that was never expected is not a form that is missing \u2014 these are listed so the question can be settled, not as findings against individuals."
+   },
+   {
+    "t": "li",
+    "text": "SM Energy, Talco Fed Com 152, ticket 103540, AT# 134 \u2014 Brynn Taylor. No form of any kind received today."
+   },
+   {
+    "t": "li",
+    "text": "SM Energy, Gutterballs, ticket 103546, AT# N/A \u2014 Benjamin Boutte. No form of any kind received today."
+   },
+   {
+    "t": "li",
+    "text": "SM Energy, Junior Mint E2, ticket 103556, AT# 272 \u2014 Hayden Haugh days, Joseph Popillion nights. Neither filed a daily. Haugh filed a Trailer Inspection Form; Popillion filed an air job form for a different row."
+   },
+   {
+    "t": "li",
+    "text": "SM Energy, Junior Mint E2, ticket 103557, AT# 125 \u2014 Gage Gonzales days, BJ Caesar nights. Neither filed a daily for this row. No form of any kind from Gage Gonzales."
+   },
+   {
+    "t": "li",
+    "text": "Diamondback, UV #1, ticket 103452, AT# 127 \u2014 Alfredo Vaquera. He closed out a multi-day supervision job form at 08:35 AM, but that is a job form, not a daily inspection form."
+   },
+   {
+    "t": "li",
+    "text": "Comstock, Kern PB 1H, ticket 104207, AT# 103 \u2014 Don Quisenberry days, Steve Henson nights. Neither filed."
+   },
+   {
+    "t": "li",
+    "text": "Ovintiv, ST Elmo (103515) and UL Cathedral 36 (103573) \u2014 Trevor McKenzie. He filed one daily today, naming the location \"H&P 295\"; the board shows him on H&P 395 and H&P 264. See Records that do not match the work below."
+   },
+   {
+    "t": "li",
+    "text": "The seven ETX gate guard, traffic control and HSE/safety rows for Sabine Energy and Southwest Operating are all 1099 and carry no AT#; no forms were received from any of them."
+   },
+   {
+    "t": "p",
+    "text": "Field service. Both board field service rows are complete. Caleb Smith's Diamondback UV #1 job 37811 records \"Picked up air trailer from Workover rig\" and he filed a Trailer Inspection Form for AT# 127 at 10:47 AM, two minutes before the pickup closed, which satisfies the pre-delivery inspection requirement. Larry Taylor's Mitsui Whitaker 1H job 37807 records \"Delivery of dual redline equipment\"; AT# on that row is N/A so no trailer form was required. No field service job was closed with the details field blank."
    }
   ],
   "doc": [
@@ -232,31 +265,27 @@
    },
    {
     "t": "li",
-    "text": "Michael Hutt, H2S daily, Machin & Associates Elliot #1, board AT# 142: \"Pressure on Cascade System\" recorded as 2400 but \"Bottle Hydro Dates\" left blank. A trailer is named on the board, so this is a valid finding. Hutt has recorded this field as \"N\" on previous days; today it is empty."
+    "text": "Trailer 151, Michael Jobe, Trailer Readiness Form 04:03 PM \u2014 six of the ten cascade entries carry a hydro date and no pressure: \"8-22\", \"8-22\", \"3-23\", \"8-22\", \"7-22\", \"8-22\", with positions 7 to 10 reading \"Na\". A date without a pressure is an incomplete entry."
    },
    {
     "t": "li",
-    "text": "Bobby Fleming, H2S daily, SM Energy Man Hands Fed Com 135H, board AT# 148: \"Pressure on Cascade System: 4@2000 1@?\" \u2014 one of five bottles has no pressure recorded. Hydro dates \"5/28x5\" are complete."
+    "text": "Trailer 601, 1099 Baldemar Bracamontes, Trailer Readiness Form 11:40 AM \u2014 positions 5 to 10 each hold a single letter \"N\". That is not \"N/A\" and cannot be read as an empty bottle position; it needs re-entering. Positions 1 to 4 are complete: \"1/25-4100\", \"1/25-4100\", \"2/23-3300\", \"5/24-3500\". The \"Does your trailer have a AV-3000 box?\" question on the same form was left unanswered. This is the same defect pattern previously tracked against Michael Hutt, now appearing under a different name \u2014 worth raising as a training point rather than an individual one."
    },
    {
     "t": "li",
-    "text": "Pablo Soto, Trailer Readiness Form, trailer recorded as 683: bottles 1 to 4 read \"3800 7/25\", \"3800 7/25\", \"4200 7/25\" and \"4000 7/25\" and are complete. Bottles 5 to 10 each read the single character \"O\". That is not \"N/A\" and should be re-entered rather than assumed to mean empty \u2014 reporting it as unreadable."
+    "text": "Michael Hutt, H2S daily, Mitsui Whitaker 1H \u2014 \"Pressure on Cascade System\" reads \"8@2200\" but \"Bottle Hydro Dates\" is blank. The board AT# for that row is 138, so a trailer is on location and the field is required. Michael has now filed this field incorrectly on consecutive reviews; it was entered as \"N\" on 11/11 and is blank today."
    },
    {
     "t": "li",
-    "text": "Michael Jobe, Trailer Readiness Form, trailer 151: all six charged bottles carry a hydro date with no pressure at all \u2014 \"3-23\", \"8-22\", \"8-22\", \"8-22\", \"7-22\", \"8-22\", then \"Na\" on bottles 7 to 10. A date without a pressure does not meet the field."
+    "text": "Bobby Fleming, H2S daily, SM Energy Blue Marlin Federal Com #201H \u2014 \"Pressure on Cascade System\" reads \"4@2000 1@?\", with one bottle's pressure recorded as a question mark. Hydro reads \"5/28x5\" and is complete. Board AT# 148."
    },
    {
     "t": "li",
-    "text": "Clean on the H2S dailies: Allen White (8@2300 / 8@3-23), Justin Pack (8@2300 / 5@1/23,1/22,3/23,5/23), Michael Ellis (2400 / 03/24) and 1099 Alfredo Vaquera (2200 / 12/23--------)."
+    "text": "Clean and complete on this field: trailers 145, 507, 128, 152, 602, 501, 608, 141, 504, 605, 603, 607, 606 and 604 on the readiness forms, and Allen White (\"8@2300\" / \"8@3-23\") and Justin Pack (\"8@2300\" / \"5@1/23,1/22,3/23,5/23\") on the H2S dailies. Justin's entry cites eight bottles against five hydro dates \u2014 not malformed, but worth a glance."
    },
    {
     "t": "li",
-    "text": "Clean on the Trailer Readiness Forms: trailers 604 (Jeremy Norris), 145 (Tyrell Sanders), 602 (1099 Robert Henigan), 607 (Jerry Gonzales), 605 (Bryan Medlin), 601 (Luis Zarate), 504 (Ralph Forbes), 501 (Alexander Clubb), 507 (Jordan Lemmons), 606 (1099 William Jimmy Cooper) and 608 (1099 Gage Gonzales) \u2014 each carries both a pressure and a hydro date on every charged bottle."
-   },
-   {
-    "t": "li",
-    "text": "Exempt because the board AT# is N/A: Larry Taylor on Comstock multiple-location inspections, and 1099 Trevor McKenzie on Ovintiv H&P 395 St Elmo, whose cascade and hydro fields both read \"NA\". Also exempt on the same basis: Joshua Blassingame on Hilcorp Trend Teague & Farrah Plants, Jacob Hernandez on the Sally E26A field service, 1099 Kedrick McCarter on Ovintiv H&P 264, and 1099 Benjamin Boutte on SM Energy Gutterballs."
+    "text": "Exempt because the board AT# for the row is exactly \"N/A\": 1099 Baldemar Bracamontes (Ovintiv H&P 264), 1099 Trevor McKenzie (Ovintiv ST Elmo) and Larry Taylor (Comstock, Multiple Locations inspections route). Blank or \"NA\" entries on those three forms are expected and are not findings."
    },
    {
     "t": "p",
@@ -264,63 +293,63 @@
    },
    {
     "t": "li",
-    "text": "Bobby Fleming, H2S daily: ELSA Photos, Single Gas/4 Gas Without Pump and Loud Alarm Position Photos all captured 03/11/2025; 4 Gas With Pump captured 09/06/2026. This is the same 03/11/2025 ELSA and Loud Alarm set he used on 09/26 and 11/11 \u2014 three recurrences now."
+    "text": "Bobby Fleming \u2014 H2S daily carries the 03/11/2025 photo set again: Single Gas/4 Gas Without Pump, ELSA Photos and Loud Alarm Position Photos all dated 03/11/2025, plus two gas-monitor photos dated 09/06/2026. This is the same reuse flagged on 09/26 twice, again on 11/11, and again today. It is the single most persistent documentation defect in the review."
    },
    {
     "t": "li",
-    "text": "1099 William Jimmy Cooper, Trailer Readiness Form 606: Cascade Low Pressure Alarm and AV-3000 mask photos both captured 04/22/2020. Cooper carried 04/22/2020 captures on 11/11 as well."
+    "text": "Michael Hutt \u2014 ELSA Photos dated 07/15/2025. Previously flagged for a 07/15/2025 Loud Alarm Position photo; the same vintage set is still in use."
    },
    {
     "t": "li",
-    "text": "Justin Pack: ELSA Photos and Loud Alarm Position Photos on the H2S daily, and the new-damage photo on his Truck Inspection Form, all captured 12/21/2024."
+    "text": "Allen White \u2014 ELSA Photos dated 08/12/2021."
    },
    {
     "t": "li",
-    "text": "Michael Ellis, H2S daily: ELSA Photos and Loud Alarm Position Photos both captured 08/02/2021."
+    "text": "Justin Pack \u2014 ELSA Photos dated 12/21/2024."
    },
    {
     "t": "li",
-    "text": "Allen White, H2S daily: ELSA Photos captured 08/12/2021."
+    "text": "Andrew Bailey \u2014 Bickham 2H rig check: ELSA Placement, ELSA Pressure Gauge and Skid Date photos all dated 03/09/2024. Burnett #1 rig check: the same three plus Condition Sign with Flags, Loud Alarm Placement and Loud Alarm Destination and Source, also 03/09/2024."
    },
    {
     "t": "li",
-    "text": "Joshua Blassingame, ETX Cascade Inspection Form: \"Cascade hose connected to Scott air pack\" captured 08/12/2021."
+    "text": "Josh Blassingame \u2014 Torrans #1H rig check: eight photos dated 08/12/2021, including Monitor Destination and Source, both Repeater photos, both Loud Alarm photos, both ELSA photos and the Skid Date photo."
    },
    {
     "t": "li",
-    "text": "Cascade Low Pressure Alarm photos on Trailer Readiness Forms: trailer 605 (Bryan Medlin) 09/21/2026, trailer 601 (Luis Zarate) 04/28/2026, trailer 501 (Alexander Clubb) 09/14/2026, trailer 507 (Jordan Lemmons) 05/01/2026, trailer 608 (1099 Gage Gonzales) 01/13/2026."
+    "text": "Stefanie Kirschke \u2014 Air Job 37747 (Bradford P 1): five photos dated 10/21/2025, including the 4-Gas Monitor, Location Sign and both JSA uploads. Her Trailer Readiness Form for 606 carries a cascade alarm photo from the same date, 10/21/2025."
    },
    {
     "t": "li",
-    "text": "Ralph Forbes, Trailer Readiness Form 504: two photos captured 03/12/2023, one of them the image evidencing the \"Cones missing\" entry reported as current today."
+    "text": "Ruben Rojo \u2014 Air Job 37748 (Bradford P 1): Benzene Monitor and 4-Gas Monitor photos dated 11/18/2026."
    },
    {
     "t": "li",
-    "text": "1099 Joseph Popillion: permit upload captured 09/05/2024 on both Brook N-13WC (37746) and Woodfin-Dollie (37705)."
+    "text": "1099 Joseph Popillion \u2014 Air Job 37774: permit photo dated 09/05/2024."
    },
    {
     "t": "li",
-    "text": "Ruben Rojo, University 7-14H 108H (37703): Canon Safety JSA, Exxon JSA and Exxon Atmospheric Testing Log all captured 11/18/2026, plus one entry reading \"Image not available: Picture capture file empty\"."
+    "text": "1099 Baldemar Bracamontes \u2014 Condition Sign & Flags photo dated 12/06/2026. Larry Taylor \u2014 four gas-monitor photos dated 12/06/2026."
    },
    {
     "t": "li",
-    "text": "1099 Gage Gonzales, University 7-20A 1H (37701): Exxon JSA captured 01/13/2026, with the note \"View Humberto S. same job for Exxon JSA\"."
+    "text": "Cascade low-pressure alarm photos on Trailer Readiness Forms: six forms carry an alarm photo from an earlier month \u2014 trailer 606 (10/21/2025), 608 (05/01/2026), 501 (04/28/2026), 603 (09/14/2026), 607 (09/21/2026) and 605 (10/04/2026). Raymundo Solis's note that the 600-series trailers did not come with low alarms may explain all six; please read this as a question for Kelby about the fleet rather than six separate technician errors."
    },
    {
     "t": "li",
-    "text": "Jacob Hernandez, Sally E26A field service: the only photo on the form, the JSA upload, captured 04/22/2020."
+    "text": "Ralph Forbes \u2014 Safety Cones photo on the trailer 504 readiness form dated 03/12/2023, on the same form that reports cones missing."
    },
    {
     "t": "li",
-    "text": "Larry Taylor, H2S daily: four 4-gas monitor photos captured 12/06/2026."
+    "text": "Pablo Soto \u2014 trailer 152 Trailer Inspection Form: Trailer Hitch Size photo dated 08/06/2026."
    },
    {
     "t": "li",
-    "text": "Michael Jobe, Trailer Readiness Form 151: form dated 04-Dec-2026 with every photo captured 12/04/2026 in Jal, NM, submitted 12/07 from the Andrews shop \u2014 a three-day gap between inspection and submission."
+    "text": "Photos dated 12/04 and 12/07 on Ralph Forbes's multi-day air job 37697, on Marcos Morales's 37754_2, on Michael Jobe's Coonskin CTB job 37753, on Alfredo Vaquera's 37612, on Trevor McKenzie's 37728_2 and on Rolando Flores's 37728_1 all sit within their own daily entries on genuinely multi-day jobs and are expected. They are not findings."
    },
    {
     "t": "li",
-    "text": "Expected and not findings: Bobby Fleming's and Joshua Blassingame's multi-day supervision close-outs carry JSA photos dated 12/01 through 12/06, matching the days those jobs actually ran, and Michael Ellis's night-shift daily carries 12/06 evening captures consistent with the shift he worked."
+    "text": "William \"Jimmy\" Cooper, previously carrying 04/22/2020 captures across several forms on 11/11, is clear today \u2014 all photos on his 37780 are from 12/08. Caleb Smith, previously reusing a 02/26/2025 photo, is also clear today on both of his inspections."
    },
    {
     "t": "p",
@@ -328,15 +357,31 @@
    },
    {
     "t": "li",
-    "text": "\"One thing we'll do better next time\" left blank: 1099 Gage Gonzales (37701), 1099 Bobby Galindo (37629, 37631), Humberto Marquez-Salazar (37700), Ruben Rojo (37703)."
+    "text": "Ruben Rojo \u2014 37748, Bradford P 1: the entire OWL section is blank. \"What did we observe?\" has no items selected at all, the Win and Learn sections are empty, and the close-out questions are unanswered. The only content is \"Job cancelled\". The job was cancelled before he reached location, which explains most of it, but the form still went in empty."
    },
    {
     "t": "li",
-    "text": "Entered as a non-answer \u2014 \"N/A\", \"Na\" or \"Nothing\": Dawson Drake (37651, 37653), 1099 Robert Henigan (37652, 37654), Bryan Medlin (37698), Jerry Gonzales (37677), Jeremy Norris (37702, recorded as \"job canceled\")."
+    "text": "1099 BJ Caesar \u2014 37776, Orson Billy 139F 6H: one item selected in each multi-select, both continuation fields blank, Learn blank, and both close-out questions blank."
    },
    {
     "t": "li",
-    "text": "\"Did we leave the location better than we found it?\" left blank: Pablo Soto (37745, 37704), Ruben Rojo (37703), Jeremy Norris (37702). Answered No: 1099 William Jimmy Cooper (37648, 37650) and Dawson Drake (37653) \u2014 on Drake's form the explanation field was filled with the well name \"Morgan 33h v 301\" instead of a reason, so the No has no explanation at all."
+    "text": "Stefanie Kirschke \u2014 37747, Bradford P 1: \"Did we leave the location better than we found it?\" blank."
+   },
+   {
+    "t": "li",
+    "text": "1099 William \"Jimmy\" Cooper \u2014 37780: \"Did we leave the location better than we found it?\" blank, while the narrative field below it reads \"Like we found it\"."
+   },
+   {
+    "t": "li",
+    "text": "Pablo Soto \u2014 37795: \"Did we leave the location better than we found it?\" blank."
+   },
+   {
+    "t": "li",
+    "text": "1099 Bobby Galindo \u2014 37796: \"One thing we'll do better next time\" blank."
+   },
+   {
+    "t": "li",
+    "text": "Location Name left blank on the close-out of Jeremy Norris 37777, 1099 Baldemar Bracamontes 37707 and Bryan Medlin 37783."
    },
    {
     "t": "p",
@@ -344,15 +389,23 @@
    },
    {
     "t": "li",
-    "text": "1099 Robert Henigan, Morgan 33H V301 (37654): \"What did we observe?\" submitted with no items chosen, on the job where the pressure-washer stoppage occurred."
+    "text": "Ruben Rojo \u2014 37748: \"What did we observe?\" submitted with no items chosen."
    },
    {
     "t": "li",
-    "text": "Ruben Rojo (37703) and Jeremy Norris (37702), University 7-14H 108H: both \"What did we observe?\" and \"What went well?\" submitted with no items chosen. The board shows the nights column for that row as CANCELLED and both forms state the job was cancelled, so near-empty forms are understandable, but they were still submitted as completed jobs."
+    "text": "1099 BJ Caesar \u2014 37776: one item chosen from ten, with both narrative fields blank."
    },
    {
     "t": "li",
-    "text": "Pablo Soto, Brook N-13WC (37745) and Woodfin-Dollie (37704): two items chosen on each multi-select with the narratives reduced to \"The Job\", \"Same\" and \"Good team work and great communication\". This is the pattern Soto has been flagged for before and it has recurred."
+    "text": "1099 Joseph Popillion \u2014 37774: three items chosen, against nine on Jacob Hernandez's form for the same well, same ticket and same time window."
+   },
+   {
+    "t": "li",
+    "text": "Pablo Soto \u2014 37795: three items chosen, and the one event that mattered went unselected (see the stop-work section)."
+   },
+   {
+    "t": "li",
+    "text": "Alexander Clubb \u2014 37679: all ten items chosen. A blanket selection is as uninformative as an empty one."
    },
    {
     "t": "p",
@@ -360,35 +413,27 @@
    },
    {
     "t": "li",
-    "text": "1099 Bobby Galindo entered \"Rob\" as the H2S Safety Technician Name on both of his Trailer Inspection Forms. He has previously entered \"rob/pablo\" and \"rob/stefanie\" in Employee Name(s); this is the same shorthand habit in a different field."
+    "text": "1099 Joseph Popillion \u2014 37774: the Notes field holds the app placeholder \"Enter Notes...\", and \"How did we leave this location better than we found it?\" is answered \"Yes\"."
    },
    {
     "t": "li",
-    "text": "Joshua Blassingame, Kern PP 1H supervision close-out (37521_2): the app placeholder \"Enter Notes...\" stored as a field value on the 12/05 daily entry."
+    "text": "Andrew Bailey \u2014 Bickham 2H rig check: the Location Name on the photos form reads \"Andrew Bailey\", a person's name in a location field. The checklist later in the same PDF correctly reads \"Bickham2H\"."
    },
    {
     "t": "li",
-    "text": "Dawson Drake, Morgan 33H V301 (37653): the well name \"Morgan 33h v 301\" entered into \"How did we leave this location better than we found it?\", leaving the Location Name field blank."
+    "text": "1099 BJ Caesar \u2014 supervision job 37727: \"Ticket Number if Available\" holds the word \"Office\"."
    },
    {
     "t": "li",
-    "text": "Jeremy Norris, University 7-14H 108H (37702): \"job canceled\" entered into the Location Name field."
+    "text": "Marcos Morales 37754_2, Pablo Soto 37795 and Bobby Galindo 37796: the Customer Name field holds GPS coordinates rather than a customer name."
    },
    {
     "t": "li",
-    "text": "1099 Otibio Jones, Everglades 5F 306H (37744): the entire job-name string \"Everglades 5F 306H: 12072026 Air Job\" entered into Location Name."
+    "text": "Tyrell Sanders \u2014 truck inspection: interior photo Notes read \"Never dirty\" and \"The cleaners\", and the damage Notes and Description fields appear transposed."
    },
    {
     "t": "li",
-    "text": "Kelby Hammer, Commuting Journey Management Plan: the nominated contact's \"Contact information\" field holds \"Kyle\" rather than a phone number or email, so there is no usable contact method recorded."
-   },
-   {
-    "t": "li",
-    "text": "1099 Hayden Haugh, air job 37759: \"Office\" entered in \"Ticket Number if Available\". 1099 Kedrick McCarter: \"Kedrick\" alone in Employee Name(s). 1099 Baldemar Bracamontes: \"Baldemar B\" in Employee Name(s) and \"Oventiv\" as the bill-to company against a customer recorded as Ovintiv."
-   },
-   {
-    "t": "li",
-    "text": "Justin Pack, H2S daily: the \"If not, why?\" field \u2014 which is reserved for an FR non-compliance reason and should be blank after a Yes \u2014 holds \"Why can't just wear them so we don't have to keep answering this question\". The FR answer itself was Yes, so this does not affect the compliance figure, but it is a comment about the question rather than an answer to it."
+    "text": "Partial names in the technician field: \"Pablo\", \"Stefanie\", \"Dawson\", \"Jacob h\", \"Jerry g\", \"Alex clubb\", \"Barthol Caesar\", \"Shelby\", \"Trevor\"."
    },
    {
     "t": "p",
@@ -396,43 +441,59 @@
    },
    {
     "t": "li",
-    "text": "Pablo Soto's Trailer Readiness Form reads trailer 683 against a board AT# of 603 for both his jobs. One of the two is wrong and it matters for coverage."
+    "text": "1099 Baldemar Bracamontes filed the H2S daily for Ovintiv H&P 264. The board assigns H&P 264 to Trevor McKenzie and assigns Bracamontes to the XTO University 4-19 #2D air job, which he also filed. Needs confirmation as to who actually covered H&P 264."
    },
    {
     "t": "li",
-    "text": "Jordan Lemmons, UL Hutton CTB (37754_1): the job was ended at 6:08 PM, yet the work summary reads \"crew called it a day coming back tommrow\". Ending rather than pausing a job that continues tomorrow changes what trailer documentation is required on that location."
+    "text": "1099 Rolando Flores filed the ST Elmo supervision nights job 37728_1. The board shows Flores on the XTO Poe A #2 air job, which he also filed, and assigns ST Elmo to Trevor McKenzie. Needs confirmation."
    },
    {
     "t": "li",
-    "text": "Dawson Drake's Trailer Inspection Form for 602 was submitted from the Andrews shop while every photo on it is geotagged Midkiff, roughly 100 miles away."
+    "text": "Humberto Marquez-Salazar's air job 37802 carries ticket 103571. The board shows ticket 103552 for his SM Energy Multiple Locations row. One of the two is wrong."
    },
    {
     "t": "li",
-    "text": "1099 Gage Gonzales carried out both his Trailer Readiness Form for 608 and the OWL close-out for 37701 at \"Andrews Dog Park, 1221 NW 1st St\" rather than at the well site."
+    "text": "1099 Hayden Haugh filed a Trailer Inspection Form for trailer 125. The board puts him on the Junior Mint E2 row with AT# 272; trailer 125 belongs to the other Junior Mint row, assigned to Gage Gonzales and BJ Caesar. Needs confirmation."
    },
    {
     "t": "li",
-    "text": "Michael Hutt's Elliot #1 job (37696) is filed under a job type of \"H2S Technician Training Class\" with a class type of \"Fit Test\", a bill rate of $125 per person and a total of $625.00, but only one name in Employee Name(s). The board row for Elliot #1 reads Supervision."
+    "text": "Caleb Smith filed a Trailer Inspection Form for trailer 118 at 07:04 AM. No row on either board today carries AT# 118. His later inspection of 127 matches his assignment."
    },
    {
     "t": "li",
-    "text": "Jeremy Norris and Ruben Rojo's Junior Mint CTB jobs (37766_1 and 37766_2) are titled \"Supervision\" in StreetSmart while the board row reads AIR JOB with AT# 604."
+    "text": "Dawson Drake filed a field service form at 10:02 PM for SM Energy Junior Mint E2, ticket 103557 (\"Drop 4 sensors and 1 4ch monitor 1 LAA 1 heat lamp, cord\"). There is no field service row for Drake on the board; his row is the XTO Ellie air job. Ticket 103557 is the Junior Mint supervision row. Needs confirmation."
    },
    {
     "t": "li",
-    "text": "Chris Cochren's Tomorrow Renewables confined space and fall protection class in Melissa, TX has no row on either board; he appears on the ArkLaTex board only as additional support. The class was ended and submitted from a Dallas address about 40 miles from the Melissa job site, and the JSA, route list and permit uploads are all blank for a confined space class."
+    "text": "Michael Jobe's Coonskin CTB air job 37753 was ended while its work summary reads \"Had trouble power washing the flare gasket be back tomorrow to finish\". A job that will be resumed tomorrow would normally be paused rather than ended. Needs confirmation."
    },
    {
     "t": "li",
-    "text": "Three job forms arriving today belong to Sunday 12/06 and are not counted toward today's coverage: Dawson Drake's SM Energy Man Hands Pad rig up (form dated 12/06 03:48 PM), and the Ovintiv UL Cathedral 36 supervision close-outs filed by 1099 Marcos Morales and 1099 Baldemar Bracamontes. Drake's rig up carries \"Loud Alarms and Lights Tested?: No\" \u2014 this was a rig check rather than a shift-change test, so it is a valid finding, but it belongs to Saturday's review, not today's."
+    "text": "Michael Jobe's Blue Marlin CTB air job 37808 was scheduled 09:00 AM to 09:00 PM but records a total job time of one minute, with no work summary and the details field blank. Needs confirmation."
    },
    {
     "t": "li",
-    "text": "Kelby Hammer's journey plan records a 1:00 PM departure but was signed and submitted at 4:06 PM from Weatherford, against a stated departure point of Kilgore, while acknowledging \"I will not commence journey until I receive written approval email from my designated contact person\". The plan appears to have been filed mid-journey."
+    "text": "Bryan Medlin's air job 37783 opens its narrative \"On 12/09/2026, I technician Bryan Medlin was assigned to the LHS Ranch 1615AH\" on a form dated 12/08 \u2014 almost certainly a typing slip, but it is the date that would be read back in an audit."
    },
    {
     "t": "li",
-    "text": "Stefanie Kirschke filed a Truck Inspection Form at 7:50 AM while the board shows her on a doctor's appointment for 12/07."
+    "text": "Andrew Bailey's Bickham 2H rig check records 6 SCBAs in the job description block and 8 in the checklist block of the same PDF. The windsock difference (1 against 2) is explained on the form: \"2nd windsock is taken down for rig move in morning\"."
+   },
+   {
+    "t": "li",
+    "text": "Josh Blassingame's Torrans #1H rig check names the location as \"Torrans #1H\" only; the job title and board row read \"Steinburg #3 / Torrans #1H\"."
+   },
+   {
+    "t": "li",
+    "text": "Keelan Hammer's Fit Test 37848 records a bill rate of $125 and a total of $100.00. His Safeland class 37693 records \"Safeland-$275\" for one student and a total of $1375.00. Both are for the office to reconcile, not safety items."
+   },
+   {
+    "t": "li",
+    "text": "Three rig checks and two supervision jobs carry a total of \"$0.01\", which looks like a placeholder rather than a figure."
+   },
+   {
+    "t": "li",
+    "text": "Four submissions arrived today carrying a 12/07 form date and belong to that day, not this one: two Pablo Soto Trailer Inspection Forms for trailer 603, BJ Caesar's H2S daily for Ovintiv H&P 264, and BJ Caesar's supervision nights job 37727. They are not counted in today's coverage. Both of Pablo's 12/07 inspections are substantially incomplete \u2014 one records \"Image not available:Picture capture file empty\" against the truck ball photo, carries a trailer hitch photo dated 08/06/2026, and has nine required photo slots entirely empty. That is worth raising with him regardless of which day it land"
    },
    {
     "t": "p",
@@ -440,29 +501,17 @@
    },
    {
     "t": "li",
-    "text": "1099 Bobby Galindo, trailer 607: \"One of the chains is missing a hook that latches onto the hitch. Notified lead shop (Ray).\" \u2014 reported above as a real safety concern."
+    "text": "Larry Taylor, H2S daily: \"Calibrated and changed 2 batteries and wiped off sensors a bit.\" Routine maintenance, recorded properly."
    },
    {
     "t": "li",
-    "text": "Larry Taylor, Comstock CircleM frac: \"Was unable to check sensors due to pressure. Green flag flew off as well and I will be replacing the flag. Frac should finish up within next few days.\" \u2014 reported above."
-   },
-   {
-    "t": "li",
-    "text": "Joshua Blassingame, trailer 153: \"Picking up trailer and bring it to Fairfield.\" \u2014 matches the field service job he filed, no action needed."
-   },
-   {
-    "t": "li",
-    "text": "Brianda Sandoval, trailer 606, in the photo notes: \"lights didn't turn on because of the daylight.\" \u2014 an explanation of the photo, not a defect."
-   },
-   {
-    "t": "li",
-    "text": "Every other \"Comments or Concerns for Management\" field on the day's Trailer Inspection Forms and H2S dailies reads N/A."
+    "text": "Every other \"Comments or Concerns for Management\" field today reads \"N/A\" or is blank. The trailer defects at items 9 to 13 above were recorded in photo Notes fields and in the Trailer Readiness Form's \"Is anything wrong or missing?\" field instead, which is why a comments-only review would not surface them."
    }
   ],
   "clean": [
    {
     "t": "p",
-    "text": "Daniel Medrano filed a Truck Inspection Form with no defects. Jeremy Norris filed two Trailer Inspection Forms for trailer 604 and the Trailer Readiness Form for it, all complete. Dawson Drake and Alexander Clubb each filed two complete Trailer Inspection Forms, for 602 and 501. Humberto Marquez-Salazar filed two Trailer Inspection Forms for 608 and a clean Truck Inspection Form, and his University 7-20A air job closed out with no exceptions. 1099 Hayden Haugh filed two Trailer Inspection Forms for 128 and an air job close-out with a full written account of the work at both locations. 1099 Cindy Smith filed a Trailer Inspection Form for 605 and the Sally E26A 101H air job with a complete OWL close-out. Bryan Medlin's Trailer Inspection Form for 605 was clean and his Sally E26A job carried the most detailed narrative of the day. Michael Ellis's H2S daily for Comstock Kern recorded both ca"
+    "text": "Nothing requiring attention from: Luis Zarate (three air jobs at JRS Farms, two Trailer Inspection Forms and a Trailer Readiness Form for trailer 501, all complete and all photos current); 1099 Otibio Jones (three air jobs at JRS Farms with full narratives and OWL sections); Jacob Hernandez (air job 37773, two Trailer Inspection Forms and a Trailer Readiness Form for trailer 604); Dawson Drake (air job 37797 and two Trailer Inspection Forms for trailer 141, though see his late field service submission above); Jerry Gonzales (air job 37706 and two Trailer Inspection Forms for trailer 601); Alexander Clubb (air job 37679, two Trailer Inspection Forms and a Trailer Readiness Form for trailer 603, apart from the blanket multi-select noted above); Raymundo Solis (air job 37775, Trailer Inspection Form and Trailer Readiness Form for trailer 605, and he correctly escalated the missing low alarm"
    },
    {
     "t": "p",
@@ -470,15 +519,20 @@
    },
    {
     "t": "p",
-    "text": "Trailer forms of both kinds, and the equipment sections of the H2S Safety Supervision Daily Inspection Form, are photo-based. A defect visible only in a photograph would not surface in this review. Fire extinguisher inspection and expiration dates, first aid kit dates and 4-gas calibration dates exist only inside the images and not as text, so none of those can be checked here. Benzene and 4-gas readings on the air job forms are likewise photographs of the instruments rather than recorded values, so apart from the 0.08 ppm Alexander Clubb wrote into his narrative, no reading on those forms can be confirmed either way."
+    "text": "Trailer forms of both kinds, and the equipment sections of the H2S Safety Supervision Daily Inspection Form, are photo-based. A defect visible only in a photograph would not surface in this review. In particular, fire extinguisher inspection and expiration dates, first aid kit dates and 4-gas calibration dates exist only inside images and not as text, so this review can confirm that a photo was taken and when it was taken, but not what it shows."
    },
    {
     "t": "p",
-    "text": "105 of 105 submissions read. Both job boards were available \u2014 Blake Walton's 12/7/2026 email, using the 12-7 sheet of the ArkLaTex and Permian Basin boards \u2014 and 59 manned board rows were checked for coverage, 14 on ArkLaTex and 45 on Permian Basin. This run started at 11:06 PM Central, before the Central day closed, so forms submitted after that are not in these counts; the trailer and air job documentation reported as not received above is the finding most often resolved by a late submission, and the four missing air job submissions in particular may still land tonight or tomorrow morning."
+    "text": "105 of 105 submissions read. The job board was available: Blake Walton's 12/8/2026 email arrived at 10:01 AM Central and both the ArkLaTex and Permian Basin boards for 12-8 were used. 61 manned board rows were checked for coverage, 46 in the Permian Basin and 15 in ArkLaTex, with standby, days off, shop and regional support rows excluded. This run started at 11:06 PM Central, before the calendar day closed, so any form submitted after that time is not in these counts \u2014 the two outstanding Trailer Inspection Forms on trailers 602 and 152, and the pair on 504 and 507, are the findings most often resolved by a late submission and should be re-checked against tomorrow morning's mailbox before anyone is asked about them."
    }
   ]
  },
  "history": [
+  {
+   "date": "2026-12-08",
+   "concerns": 8,
+   "docBlocks": 62
+  },
   {
    "date": "2026-12-07",
    "concerns": 7,
