@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (132 PDFs, 77 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (133 PDFs, 78 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-07",
     "end": "2026-12-13"
@@ -68,7 +68,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [
         "Body damage",
         "Tire tread"
@@ -112,7 +112,7 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": true,
@@ -137,7 +137,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [
         "Windshield cracked"
       ],
@@ -162,7 +162,7 @@
         }
       },
       "lastInspected": "2026-12-06",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -188,7 +188,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 7,
+      "daysSince": 8,
       "lastFailed": [
         "Body damage",
         "Registration/insurance card missing"
@@ -214,7 +214,7 @@
         }
       },
       "lastInspected": "2026-12-05",
-      "daysSince": 3,
+      "daysSince": 4,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -256,14 +256,14 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [
         "Tire tread"
       ],
       "confirmation": null,
       "thisWeek": false,
       "cleared": false,
-      "inspections30d": 8,
+      "inspections30d": 7,
       "status": "hold"
     },
     {
@@ -309,7 +309,7 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [
         "Windshield cracked",
         "Tire tread"
@@ -330,7 +330,7 @@
       "since": "2026-11-13",
       "weeks": {
         "2026-12-07": {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "failed": [
             "Tires under-inflated",
             "Tire tread"
@@ -351,7 +351,7 @@
           ]
         }
       },
-      "lastInspected": "2026-12-08",
+      "lastInspected": "2026-12-09",
       "daysSince": 0,
       "lastFailed": [
         "Tires under-inflated",
@@ -360,7 +360,7 @@
       "confirmation": null,
       "thisWeek": true,
       "cleared": false,
-      "inspections30d": 7,
+      "inspections30d": 8,
       "status": "submitted"
     },
     {
@@ -384,7 +384,7 @@
         }
       },
       "lastInspected": "2026-12-06",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [
         "Tires under-inflated"
       ],
@@ -425,7 +425,7 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": true,
@@ -448,7 +448,7 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": true,
@@ -471,7 +471,7 @@
         }
       },
       "lastInspected": "2026-12-06",
-      "daysSince": 2,
+      "daysSince": 3,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -494,7 +494,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -521,7 +521,7 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 1,
+      "daysSince": 2,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": true,
@@ -544,7 +544,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 7,
+      "daysSince": 8,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -567,7 +567,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 7,
+      "daysSince": 8,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -637,6 +637,27 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Tyrell Sanders",
+      "key": "TYRELL SANDERS",
+      "date": "2026-12-09",
+      "time": "09:01",
+      "submitted": "2026-12-09 09:04",
+      "submitDelayMin": 3,
+      "location": "1082 NM-128, Jal, NM 88252",
+      "address": "1082 NM-128, Jal, NM 88252",
+      "mileage": 37241,
+      "failed": [
+        "Tires under-inflated",
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "Last person who had truck 19",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.09.2026_09.03.pdf",
+      "unit": 19,
+      "div": "WTX"
+    },
     {
       "driver": "Tyrell Sanders",
       "key": "TYRELL SANDERS",
@@ -2200,10 +2221,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 58,
+    "inspections": 59,
     "drivers": 18,
-    "withFailure": 29,
-    "failedItems": 43,
+    "withFailure": 30,
+    "failedItems": 45,
     "trucksInspected": 17,
     "trucksAssigned": 17,
     "fullWeeks": 0,
@@ -2213,7 +2234,7 @@
     "byItem": [
       {
         "item": "Tire tread",
-        "n": 16
+        "n": 17
       },
       {
         "item": "Windshield cracked",
@@ -2225,7 +2246,7 @@
       },
       {
         "item": "Tires under-inflated",
-        "n": 5
+        "n": 6
       },
       {
         "item": "Registration/insurance card missing",
