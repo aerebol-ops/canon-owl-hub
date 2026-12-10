@@ -1,8 +1,8 @@
 {
   "source": "Monthly Employee Form Compliance Reports \u2014 current month scored live from the daily compliance worksheets",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "ytdPct": 86.5,
-  "ytdMissed": 2130,
+  "ytdMissed": 2131,
   "months": [
     {
       "month": "January 2026",
@@ -3458,24 +3458,24 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 97.4,
-      "overallPct": 97.0,
-      "overallYesTotal": 393,
-      "overallNoTotal": 12,
-      "trailerInspYes": 71,
-      "trailerReadyYes": 63,
-      "missedTotal": 12,
-      "dailyNo": 7,
+      "compliancePct": 97.3,
+      "overallPct": 97.1,
+      "overallYesTotal": 434,
+      "overallNoTotal": 13,
+      "trailerInspYes": 78,
+      "trailerReadyYes": 70,
+      "missedTotal": 13,
+      "dailyNo": 8,
       "trailerInspNo": 2,
       "trailerReadyNo": 3,
-      "problemRows": 44,
-      "blanks": 61,
+      "problemRows": 46,
+      "blanks": 33,
       "employees": 73,
-      "cleanEmployees": 64,
-      "dailyYesTotal": 259,
-      "dailyNoTotal": 7,
+      "cleanEmployees": 63,
+      "dailyYesTotal": 286,
+      "dailyNoTotal": 8,
       "rawRows": 417,
-      "daysCovered": 7,
+      "daysCovered": 8,
       "sheetsInMonth": 8,
       "byDay": [
         {
@@ -3511,6 +3511,11 @@
         {
           "date": "12/7",
           "missed": 2,
+          "pct": 96
+        },
+        {
+          "date": "12/8",
+          "missed": 1,
           "pct": 96
         }
       ],
@@ -3576,10 +3581,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 10,
+          "dailyYes": 12,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 17,
+          "overallYes": 20,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3590,10 +3595,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 7,
+          "dailyYes": 8,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 17,
+          "overallYes": 20,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3618,10 +3623,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 8,
+          "dailyYes": 9,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 17,
+          "overallYes": 20,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3646,10 +3651,10 @@
           "totalMissed": 0,
           "dailyMissed": 0,
           "trailerMissed": 0,
-          "dailyYes": 12,
+          "dailyYes": 13,
           "dailyNo": 0,
           "pct": 100,
-          "overallYes": 15,
+          "overallYes": 17,
           "overallNo": 0,
           "overallPct": 100.0,
           "trailerInspMissed": 0,
@@ -3657,7 +3662,7 @@
         }
       ],
       "live": true,
-      "throughDate": "12/7"
+      "throughDate": "12/8"
     }
   ]
 }

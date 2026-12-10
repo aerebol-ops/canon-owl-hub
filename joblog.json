@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-04",
-   "forms": 22,
-   "jobs": 11,
-   "flags": 1,
-   "AGT": 11,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-05",
    "forms": 24,
@@ -3071,127 +3061,6 @@
    "cm": "Foreman_West Ops 4",
    "note": "Everyone stayed out the way when killing the well",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WILLIS BERMAN NW33A 1H",
-   "crew": "Raymundo Solis / Marcos Morales 1099",
-   "cm": "Shelly Thiel",
-   "note": "N/A job was canceled due rig still on site",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 3-32 4H",
-   "crew": "Humberto Salazar / Joseph Popillion 1099",
-   "cm": "",
-   "note": "Examples of LSRAs and EAP",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TROPICANA EAST M 14-26 2813H",
-   "crew": "Raymundo Solis / Marcos Morales 1099",
-   "cm": "",
-   "note": "Spotter, tagline procedure, staying out of blind spots",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TB Halff 2",
-   "crew": "",
-   "cm": "",
-   "note": "On 11/04/2026 I Bryan Medlin was assigned to the well site listed above we",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "RAY REED 32 #114H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "RATLIFF SAM 5",
-   "crew": "Ruben Rojo / Dermont Morgan 1099",
-   "cm": "Tim Blackwell",
-   "note": "Disconnect of well line to horse head",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON E13A 101H",
-   "crew": "Humberto Salazar / Joseph Popillion 1099",
-   "cm": "Abe Espinoza",
-   "note": "Job planned , everyone wearing their ppe , using the right tools for the jo",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MABEE FOUNDATION #8",
-   "crew": "Larry Jaramillo / Tyrell Sanders",
-   "cm": "Shelly Thiel",
-   "note": "No injuries nor near misses",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DOVE SCHARBAUER W9E 5H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Crouch 16 4215H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-04",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CALVERLEY-MCDANIELS 23A 301H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]
