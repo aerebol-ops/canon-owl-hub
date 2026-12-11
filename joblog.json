@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-05",
-   "forms": 24,
-   "jobs": 12,
-   "flags": 0,
-   "AGT": 12,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-06",
    "forms": 30,
@@ -2928,138 +2918,6 @@
    "crew": "Bryan Medlin / Gage Gonzales 1099",
    "cm": "Shelly Thiel",
    "note": "On 11-06-2026, I Bryan Medlin was assigned to the Arick SIMMs 26H 8H",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ZOEY 4-16C 103H",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "",
-   "note": "On 11/05/2026 I Bryan Medlin was assigned to the Zoey 4-16c 103H",
-   "psms": "Energy Isolation",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-7 #3",
-   "crew": "Larry Jaramillo / Barthol \"Bj\" Caesar 1099",
-   "cm": "",
-   "note": "Discussed working with the well having pressure",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TURNER 1201 #6",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Wes Tankersley",
-   "note": "Plumb the well head to a frac tank",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TURNER 1201 #21",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Wes Tankersley",
-   "note": "Marked up piping from well head to area where frag tank will be delivered",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TURNER 1201 #2",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Wes Tankersley",
-   "note": "Adherence to safety rules",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHACKELFORD SPRABERRY UNIT 3905H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON E13A 101H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NORTHEAST SCHARBAUER 1314H",
-   "crew": "Nathan Contreras / Tyrell Sanders",
-   "cm": "Shelly Thiel",
-   "note": "Wellhead disconnected",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NORTHEAST SCHARBAUER 1127H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "COWDEN 39-03 EAST UNIT 0325SH",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CHAR HUGHES 28-2H",
-   "crew": "Humberto Salazar / Dermont Morgan 1099",
-   "cm": "Foreman_South Ops 5",
-   "note": "Good communication when opening the man way",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-05",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BAUMANN 16 #1",
-   "crew": "Michael Jobe / Robbie Henigan 1099",
-   "cm": "Foreman_West Ops 4",
-   "note": "Everyone stayed out the way when killing the well",
    "psms": "Operational Discipline",
    "flag": false
   }
