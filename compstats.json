@@ -1,115 +1,103 @@
 {
-  "generated": "2026-12-03 12:04",
+  "generated": "2026-12-12 09:28",
   "source": "Audits of the Daily Internal Compliance 2026 workbook — Matt Croom's Monthly Compliance Review (November 2026, received 11/30), plus his latest weekly review, mid-month check-in and rankings below.",
   "method": "Completion % = Yes ÷ (Yes + No). Day forms, trailer inspection and trailer readiness are credited to the day tech; night forms to the night tech.",
   "week": {
-    "label": "Week of Nov 26 – Dec 2, 2026",
+    "label": "Week of Dec 3 – 9, 2026",
     "prevLabel": "Prior week",
-    "source": "Matt Croom's Weekly Compliance Review (received 12/3) — auto-ingested from his email. Audit coverage (rows with Day forms filled): Nov 26 100% (20/20), Nov 27 100% (32/32), Nov 28 100% (35/35), Nov 29 97% (33/34), Nov 30 99% (72/73), Dec 1 95% (60/63), Dec 2 tab empty – not audited yet. Wed Dec 2 (12-2-26 tab) is set up but has no rows yet, so this report effectively covers Nov 26–Dec 1.",
-    "bottomLine": "Trailer readiness rose to 94.7% (36/38) from 84.3% (59/70), +10.5 pts – the biggest gain. Readiness misses fell from 11 to 2. The gap: day forms slipped to 96.6% (143/148) from 98.7%.",
+    "source": "Matt Croom's Weekly Compliance Review (received 12/10) — auto-ingested from his email. Audit coverage and caveats",
+    "bottomLine": "Night forms: 76.2% → 87.5%. ETX night forms were 11/11. The gap: sM Energy.",
     "glance": [
       {
         "m": "Job-days",
-        "now": "257",
-        "prev": "333",
-        "chg": "-76 · MTD 63",
+        "now": "296",
+        "prev": "315",
+        "chg": "-19 · MTD 417",
         "tone": "info"
       },
       {
         "m": "Day forms",
-        "now": "96.6% (143/148)",
-        "prev": "98.7% (228/231)",
-        "chg": "down 2.1 pts · MTD 97.9%",
-        "tone": "warn"
+        "now": "97.0% (197/203)",
+        "prev": "96.8% (182/188)",
+        "chg": "up 0.2 pts · MTD 97.2%",
+        "tone": "info"
       },
       {
         "m": "Night forms",
-        "now": "73.7% (14/19)",
-        "prev": "68.2% (15/22)",
-        "chg": "up 5.5 pts · MTD 75.0%",
+        "now": "87.5% (21/24)",
+        "prev": "76.2% (16/21)",
+        "chg": "up 11.3 pts · MTD 86.7%",
         "tone": "ok"
       },
       {
         "m": "Trailer inspection",
-        "now": "95.1% (39/41)",
-        "prev": "94.0% (63/67)",
-        "chg": "up 1.1 pts · MTD 87.5%",
+        "now": "100.0% (59/59)",
+        "prev": "96.3% (52/54)",
+        "chg": "up 3.7 pts · MTD 97.7%",
         "tone": "ok"
       },
       {
         "m": "Trailer readiness",
-        "now": "94.7% (36/38)",
-        "prev": "84.3% (59/70)",
-        "chg": "up 10.5 pts · MTD 92.3%",
-        "tone": "ok"
-      },
-      {
-        "m": "All four checks",
-        "now": "94.3% (232/246)",
-        "prev": "93.6% (365/390)",
-        "chg": "up 0.7 pts · MTD 93.8%",
+        "now": "96.6% (57/59)",
+        "prev": "95.9% (47/49)",
+        "chg": "up 0.7 pts · MTD 96.4%",
         "tone": "info"
       },
       {
-        "m": "Missed forms (all 'No')",
-        "now": "14",
-        "prev": "25",
-        "chg": "down 11 · MTD 5",
+        "m": "Missed forms (Day + Night \"No\")",
+        "now": "9",
+        "prev": "11",
+        "chg": "down 2 · MTD 12",
+        "tone": "ok"
+      },
+      {
+        "m": "All misses (all 4 checks)",
+        "now": "11",
+        "prev": "15",
+        "chg": "down 4 · MTD 17",
         "tone": "ok"
       },
       {
         "m": "Problem flags (Problems? = Yes)",
-        "now": "32",
-        "prev": "48",
-        "chg": "down 16 · MTD 14",
+        "now": "27",
+        "prev": "39",
+        "chg": "down 12 · MTD 48",
         "tone": "ok"
       }
     ],
-    "segments": "By segment, day forms: ETX 93.3% · WTX 97.5% · XTO Energy 100.0% · SM Energy 94.4% · Ovintiv 71.4% · Comstock 84.6% · Diamondback 100.0% · Mitsui E&P 100.0% · Southwest Operating 100.0% · Fasken Oil & Ranch 100.0% · All other customers 100.0%. Readiness: XTO Energy 100.0% · SM Energy 90.0% · Fasken Oil & Ranch 50.0%.",
+    "segments": "By segment, day forms: ETX 92.3% · WTX 97.7% · XTO 100.0% · SM Energy 96.0% · Southwest Operating 100.0% · Comstock 100.0% · Machin & Associates 100.0% · Ovintiv 90.9% · Mitsui 50.0% · Diamondback 80.0% · Sabine 100.0% · Supervision jobs 85.4% · Air jobs 100.0%.",
     "concerns": [
       {
-        "t": "Day forms slipped to 96.6% (143/148) from 98.7%",
-        "d": "5 misses (Marcos Morales ×2, Larry Taylor, Josh Blassingame, Stefanie Kirschke)."
+        "t": "SM Energy",
+        "d": "Misses 3 → 6. Benjamin Boutte missed day inspection forms on Dec 7 and Dec 8. The two Dec 8 SM drillout night forms were missed by Joseph Popillion and Barthol \"BJ\" Caesar (no auditor note). Stefanie Kirschke and Michael Jobe missed readiness on Dec 4."
       },
       {
-        "t": "Night forms are still the weakest check at 73.7%",
-        "d": "Benjamin Boutte ×2 (no JSA uploaded, Nov 30 and Dec 1), Michael Ellis ×2 (no daily inspection, Nov 26 and Nov 28), Dennis Easley ×1 (Nov 28)."
+        "t": "Mitsui",
+        "d": "Day forms 2/4. Brey Rasco missed the daily inspection Dec 3; Michael Ellis missed it Dec 8."
       },
       {
-        "t": "Customers",
-        "d": "Comstock 4 misses on 16 rows (day 11/13, night 3/5) – Ellis, Taylor, Blassingame are all repeat names there; Ovintiv 3 misses on 8 rows (day 5/7, night 3/4)."
+        "t": "Diamondback",
+        "d": "Alfredo Vaquera missed daily inspections Dec 2 and Dec 8 (repeat)."
       },
       {
-        "t": "ETX 5 misses on 85 rows (day 28/30, night 10/13) vs WTX 9 on 172",
-        "d": "Supervision jobs carried 7 of the 14 misses (night 13/17)."
+        "t": "Supervision jobs",
+        "d": "Day forms 85.4%. All 9 missed day/night forms this week were on supervision jobs."
       },
       {
-        "t": "Repeat offenders (multi-week)",
-        "d": "Michael Ellis (night daily inspection missed Nov 25, 26, 28); Larry Taylor (daily inspection noted missing Nov 5, 7, 13, 18, 24, 27); Josh Blassingame (Nov 1, 2, 4, 19, 29); Dennis Easley (Nov 21, 23, 24, 25, 28, plus JSA issues Nov 5, 15, 17, 23); Alexander Clubb (trailer readiness/inspection, and FR notes Nov 18, 19, 24, 25); Stefanie Kirschke and Tyrell Sanders (trailer forms Nov 25, again this week)."
+        "t": "Other integrity items:",
+        "d": "Jordan Lemmons did not do his trailer inspection before leaving the shop; it was done mid-day (Dec 3). Jeremy Norris's trailer inspection did not show the lights working (Dec 2). Ovintiv night, Dec 3: one H2S sensor reading gas in the photo, and the 2nd windsock photo is missing. Diamondback, Dec 2: Raymundo Solis's job appears to have been changed to Dawson Drake, who did not start it."
       },
       {
-        "t": "Integrity: JSA",
-        "d": "Stefanie Kirschke's JSA dated 11/25 and revised 12/1 (Dec 1); Benjamin Boutte did not upload a JSA (Nov 30 when ending job, and Dec 1)."
+        "t": "StreetSmart",
+        "d": "BJ Caesar's Dec 6 daily inspection came through blank (StreetSmart error). Dawson Drake's SM rig up showed no sensors reading on Dec 6, and Caleb was asked to verify the connection."
       },
       {
-        "t": "Integrity: Process",
-        "d": "Jerry Gonzales did his morning trailer inspection at a gas station, not before leaving the yard (Nov 30). Bobby Fleming did not start an SM job until the next day and no trailer inspection form was filled out (Nov 30). Tyrell Sanders uploaded trailer photos but did not do the inspection form (Dec 1)."
-      },
-      {
-        "t": "Integrity: Missing photos",
-        "d": "Brey Rasco missing trailer photos (Nov 29) – a long-running pattern (Nov 1, 3, 4, 5, 13, 21–25)."
-      },
-      {
-        "t": "Integrity: StreetSmart / job records",
-        "d": "Jerry Gonzales's readiness photos did not come through (StreetSmart error, Dec 1, job cancelled); auditor could not find/identify jobs for Alexander Clubb (Ovintiv, Nov 30) and Jordan Lemmons (SM, Dec 1)."
-      },
-      {
-        "t": "Integrity: Accident",
-        "d": "Nov 30, SM Energy, Ruben Rojo – the note says only \"Accident\". No details or follow-up are recorded in the file; please confirm an incident report exists."
+        "t": "Still unresolved from last week",
+        "d": "The Nov 30 \"Accident\" note (Ruben Rojo, SM) still has no detail or follow-up in the file."
       },
       {
         "t": "Equipment to close out",
-        "d": "Mitsui E&P – Brey Rasco / Allen White (N): 1 SCBA out of hydro; 2 sensors out of calibration (Dec 1; Open – no action noted) · SM Energy – Bobby Fleming: 2 SCBAs low pressure (Dec 1; Caleb notified) · SM Energy – Ralph Forbes: 1 SABA and 1 SCBA low on air (Dec 1; Open) · SM Energy – Tyrell Sanders: 1 SCBA low on air (Dec 1; Open) · Fasken – Rolando Flores: Safety cones missing (Dec 1; Open) · Comstock – Josh Blassingame / Michael Ellis (N): 1 SABA out of hydro (Dec 1; Closed – removed and replaced) · XTO – Bobby Galindo: 1 SCBA empty, 1 out of hydro (Nov 29; Tech notes say it will be swapped – confirm) · XTO – Kedrick McCarter: 1 SCBA low on air (Nov 29; Open) · Ovintiv – Marcos Morales / Benjamin Boutte (N): Sensor low battery (7.4) (Nov 29; Open) · SM Energy – Ralph Forbes: Trailer 134 missing spare tire (Nov 29; Open) · JERA Upstream – Bobby Fleming: Missing sensor (Nov 28; Closed – Justin found sensor) · Ovintiv – Dawson Drake: 1 SCBA low on air; mask bags dated 10/21, paperwork 11/3 (Nov 27; Alex to fix location 12/3 – confirm today)"
+        "d": "Mitsui (Dec 8): 1 dual-head sensor dead. Mike Ellis notified; open. (The Dec 7 dead sensor on the Lipsey was fixed and is closed.) · Diamondback (Dec 3): at least 2 SCBAs need topping off. Alex said he'll fix it; confirm. · Ovintiv (Dec 3): an H2S sensor reading gas in the photo, and a missing windsock photo. Verify. · SM rig up, Dawson Drake (Dec 6): one sensor at 7.7, then no sensors reading. Caleb notified; confirm. · Top running lights out on trailers 504, 151 and 604 (Dec 7). Open. Jeremy Norris's Dec 2 inspection also didn't show the lights working. · Closed: SM location problems (Dec 3), Ovintiv low battery (Dec 5), Mitsui Lipsey sensor (Dec 7)."
       }
     ],
     "needsAttention": [
@@ -117,286 +105,249 @@
         "rank": 1,
         "tech": "Benjamin Boutte",
         "missed": 2,
-        "pct": "60% (3/5)",
-        "day": 0,
-        "night": 2,
-        "insp": 0,
-        "ready": 0,
-        "last": "Dec 1",
-        "cust": "Ovintiv — prior week 0"
-      },
-      {
-        "rank": 2,
-        "tech": "Marcos Morales",
-        "missed": 2,
-        "pct": "60% (3/5)",
+        "pct": "71% (5/7)",
         "day": 2,
         "night": 0,
         "insp": 0,
         "ready": 0,
-        "last": "Nov 30",
-        "cust": "Ovintiv — prior week 0"
+        "last": "Dec 8",
+        "cust": "SM Energy"
+      },
+      {
+        "rank": 2,
+        "tech": "Brey Rasco",
+        "missed": 1,
+        "pct": "0% (0/1)",
+        "day": 1,
+        "night": 0,
+        "insp": 0,
+        "ready": 0,
+        "last": "Dec 3",
+        "cust": "Mitsui E&P"
       },
       {
         "rank": 3,
-        "tech": "Michael Ellis",
-        "missed": 2,
-        "pct": "60% (3/5)",
-        "day": 0,
-        "night": 2,
+        "tech": "Alfredo Vaquera",
+        "missed": 1,
+        "pct": "75% (3/4)",
+        "day": 1,
+        "night": 0,
         "insp": 0,
         "ready": 0,
-        "last": "Nov 28",
-        "cust": "Comstock — prior week 1"
+        "last": "Dec 8",
+        "cust": "Diamondback"
       },
       {
         "rank": 4,
-        "tech": "Alexander Clubb",
-        "missed": 2,
-        "pct": "71% (5/7)",
-        "day": 0,
-        "night": 0,
-        "insp": 1,
-        "ready": 1,
-        "last": "Dec 1",
-        "cust": "SM Energy — prior week 1"
-      },
-      {
-        "rank": 5,
-        "tech": "Dennis Easley",
+        "tech": "Joseph Popillion",
         "missed": 1,
-        "pct": "67% (2/3)",
+        "pct": "80% (4/5)",
         "day": 0,
         "night": 1,
         "insp": 0,
         "ready": 0,
-        "last": "Nov 28",
-        "cust": "Southwest Operating — prior week 4"
+        "last": "Dec 8",
+        "cust": "XTO Energy"
       },
       {
-        "rank": 6,
-        "tech": "Josh Blassingame",
+        "rank": 5,
+        "tech": "Michael Ellis",
         "missed": 1,
-        "pct": "83% (5/6)",
+        "pct": "80% (4/5)",
         "day": 1,
         "night": 0,
         "insp": 0,
         "ready": 0,
-        "last": "Nov 29",
-        "cust": "Comstock — prior week 1"
+        "last": "Dec 8",
+        "cust": "Comstock"
       },
       {
-        "rank": 7,
-        "tech": "Tyrell Sanders",
+        "rank": 6,
+        "tech": "Rolando Flores",
         "missed": 1,
         "pct": "83% (5/6)",
         "day": 0,
-        "night": 0,
-        "insp": 1,
+        "night": 1,
+        "insp": 0,
         "ready": 0,
-        "last": "Dec 1",
-        "cust": "SM Energy — prior week 1"
+        "last": "Dec 4",
+        "cust": "Ovintiv"
+      },
+      {
+        "rank": 7,
+        "tech": "Barthol \"BJ\" Caesar",
+        "missed": 1,
+        "pct": "86% (6/7)",
+        "day": 0,
+        "night": 1,
+        "insp": 0,
+        "ready": 0,
+        "last": "Dec 8",
+        "cust": "Ovintiv"
       },
       {
         "rank": 8,
-        "tech": "Luis Zarate",
+        "tech": "Kedrick McCarter",
         "missed": 1,
         "pct": "86% (6/7)",
+        "day": 1,
+        "night": 0,
+        "insp": 0,
+        "ready": 0,
+        "last": "Dec 7",
+        "cust": "Ovintiv"
+      },
+      {
+        "rank": 9,
+        "tech": "Stefanie Kirschke",
+        "missed": 1,
+        "pct": "89% (8/9)",
         "day": 0,
         "night": 0,
         "insp": 0,
         "ready": 1,
-        "last": "Nov 30",
-        "cust": "XTO Energy — prior week 1"
-      },
-      {
-        "rank": 9,
-        "tech": "Larry Taylor",
-        "missed": 1,
-        "pct": "89% (8/9)",
-        "day": 1,
-        "night": 0,
-        "insp": 0,
-        "ready": 0,
-        "last": "Nov 27",
-        "cust": "Comstock — prior week 1"
+        "last": "Dec 4",
+        "cust": "SM Energy"
       },
       {
         "rank": 10,
-        "tech": "Stefanie Kirschke",
+        "tech": "Michael Jobe",
         "missed": 1,
-        "pct": "90% (9/10)",
-        "day": 1,
+        "pct": "91% (10/11)",
+        "day": 0,
         "night": 0,
         "insp": 0,
-        "ready": 0,
-        "last": "Dec 1",
-        "cust": "SM Energy — prior week 1"
+        "ready": 1,
+        "last": "Dec 4",
+        "cust": "SM Energy"
       }
     ],
-    "needsAttentionNote": "10 techs missed at least one check; 14 misses across the four checks",
+    "needsAttentionNote": "10 techs missed at least one check; 11 misses across the four checks",
     "progressLabel": "Improvements vs prior week",
-    "progress": "Night forms up to 73.7% (14/19) from 68.2% (15/22); trailer inspection up slightly to 95.1% (39/41) · Total misses down from 25 to 14 and problem flags down from 48 to 32 (partly lower holiday volume) · XTO Energy had 1 miss on 106 rows (day forms 86/86, inspection 27/27, readiness 26/26) · FR coverall (PPE) notes fell from 15 in the prior week to 9 this week. Techs who improved: Dennis Easley (4 misses → 1), Allen White (2 → 0, 5/5), Jerry Gonzales (2 → 0 on forms, but see PPE flag), Bryan Medlin (1 → 0, 11/11, and no FR note this week after repeated FR notes Nov 6–24), Alfredo Vaquera, Michael Jobe and Humberto Salazar (1 → 0 each).",
-    "bestTitle": "Best of the Week — 16 techs at 100% (3+ audited shifts)",
+    "progress": "Comstock: 4 misses → 0. Josh Blassingame 7/7, Larry Taylor 7/7, and Comstock night forms 4/4 · XTO: 0 misses on 127 job-days: day forms 113/113, inspection 38/38, readiness 37/37 · Trailer inspection: 100% (59/59), up from 96.3% · Air jobs: day forms 130/130, and only 2 readiness misses across 149 job-days · Problem flags: 39 → 27. Techs who improved: Marcos Morales (2 misses at 67% → 4/4), Luis Zarate (1 miss → 16/16), Tyrell Sanders (1 → 12/12), Josh Blassingame (1 → 7/7), Larry Taylor (1 → 7/7). Alexander Clubb went from 2 misses to 8/8 on forms, but see the integrity flags below.",
+    "bestTitle": "Best of the Week — 12 techs at 100% (3+ audited shifts)",
     "best": [
       {
         "rank": 1,
-        "tech": "Hayden Haugh",
+        "tech": "Ralph Forbes 12/12",
         "pct": "100%",
-        "ratio": "11/11",
-        "shifts": 7,
-        "cust": "XTO"
+        "ratio": "perfect",
+        "shifts": 5,
+        "cust": "100% this week"
       },
       {
         "rank": 2,
-        "tech": "Dawson Drake",
+        "tech": "Robbie Henigan 9/9",
         "pct": "100%",
-        "ratio": "13/13",
-        "shifts": 6,
-        "cust": "XTO/Ovintiv"
+        "ratio": "perfect",
+        "shifts": 5,
+        "cust": "100% this week"
       },
       {
         "rank": 3,
-        "tech": "Justin Pack",
+        "tech": "Trevor McKenzie 5/5",
         "pct": "100%",
-        "ratio": "7/7",
-        "shifts": 6,
-        "cust": "Southwest Operating"
+        "ratio": "perfect",
+        "shifts": 5,
+        "cust": "100% this week"
       },
       {
         "rank": 4,
-        "tech": "Brey Rasco",
+        "tech": "Tyrell Sanders 12/12",
         "pct": "100%",
-        "ratio": "6/6",
-        "shifts": 6,
-        "cust": "Mitsui – see photo flag above"
+        "ratio": "perfect",
+        "shifts": 4,
+        "cust": "100% this week"
       },
       {
         "rank": 5,
-        "tech": "Humberto Salazar",
+        "tech": "Pablo Soto 9/9",
         "pct": "100%",
-        "ratio": "7/7",
-        "shifts": 5,
-        "cust": "XTO"
+        "ratio": "perfect",
+        "shifts": 4,
+        "cust": "100% this week"
       },
       {
         "rank": 6,
-        "tech": "Allen White",
+        "tech": "Baldemar Bracamontes 5/5 *",
         "pct": "100%",
-        "ratio": "5/5",
-        "shifts": 5,
-        "cust": "Mitsui"
+        "ratio": "perfect",
+        "shifts": 4,
+        "cust": "100% this week"
       },
       {
         "rank": 7,
-        "tech": "Bryan Medlin",
+        "tech": "Justin Pack 5/5",
         "pct": "100%",
-        "ratio": "11/11",
+        "ratio": "perfect",
         "shifts": 4,
-        "cust": "SM/XTO"
+        "cust": "100% this week"
       },
       {
         "rank": 8,
-        "tech": "Pablo Soto",
+        "tech": "Michael Hutt 4/4",
         "pct": "100%",
-        "ratio": "8/8",
+        "ratio": "perfect",
         "shifts": 4,
-        "cust": "XTO"
+        "cust": "100% this week"
       },
       {
         "rank": 9,
-        "tech": "Trevor McKenzie",
+        "tech": "Marcos Morales 4/4",
         "pct": "100%",
-        "ratio": "4/4",
+        "ratio": "perfect",
         "shifts": 4,
-        "cust": "XTO"
+        "cust": "100% this week"
       },
       {
         "rank": 10,
-        "tech": "Ralph Forbes",
+        "tech": "Brianda Sandoval 5/5",
         "pct": "100%",
-        "ratio": "6/6",
+        "ratio": "perfect",
         "shifts": 3,
         "cust": "100% this week"
       },
       {
         "rank": 11,
-        "tech": "Robbie Henigan",
+        "tech": "Gael Avila 4/4",
         "pct": "100%",
-        "ratio": "5/5",
+        "ratio": "perfect",
         "shifts": 3,
         "cust": "100% this week"
       },
       {
         "rank": 12,
-        "tech": "Gael Avila",
+        "tech": "Ruben Rojo 4/4",
         "pct": "100%",
-        "ratio": "4/4",
-        "shifts": 3,
-        "cust": "100% this week"
-      },
-      {
-        "rank": 13,
-        "tech": "Gage Gonzales",
-        "pct": "100%",
-        "ratio": "4/4",
-        "shifts": 3,
-        "cust": "100% this week"
-      },
-      {
-        "rank": 14,
-        "tech": "William \"Jimmy\" Cooper",
-        "pct": "100%",
-        "ratio": "4/4",
-        "shifts": 3,
-        "cust": "100% this week"
-      },
-      {
-        "rank": 15,
-        "tech": "Bobby Fleming",
-        "pct": "100%",
-        "ratio": "3/3",
-        "shifts": 3,
-        "cust": "100% this week"
-      },
-      {
-        "rank": 16,
-        "tech": "Cindy Smith",
-        "pct": "100%",
-        "ratio": "3/3",
+        "ratio": "perfect",
         "shifts": 3,
         "cust": "100% this week"
       }
     ],
-    "bestAlso": "Minimum 3 audited shifts. Techs with an FR/PPE note this week (McCarter, Jaramillo, Galindo, Norris, Gonzales) are excluded from recognition despite perfect form scores. Next best: Stefanie Kirschke 90% (9/10, 5 shifts), Larry Taylor 89% (8/9, 8 shifts), Luis Zarate 86% (6/7), Josh Blassingame 83% (5/6). Turnarounds: Allen White (2 night misses → 0, 5/5); Dennis Easley (4 → 1); Bryan Medlin (perfect and no FR note this week after FR notes Nov 6, 7, 12, 16, 18, 23, 24).",
+    "bestAlso": "Next best: Michael Jobe 91% (10/11), Stefanie Kirschke 89% (8/9), BJ Caesar 86% (6/7), Kedrick McCarter 86% (6/7), Rolando Flores 83% (5/6). Turnarounds: Marcos Morales (67% → 100%), Comstock crew (4 misses → 0), Luis Zarate and Tyrell Sanders (each from a readiness or inspection miss to 16/16 and 12/12).",
     "bestNotes": [],
     "actions": [
-      "Ruben Rojo \"Accident\" (SM, Nov 30): confirm an incident report and follow-up exist; nothing beyond the one word is in the file.",
-      "FR coveralls at XTO: 7 techs flagged this week, most repeats (Jaramillo, McCarter, Norris, Gonzales, Galindo). Address directly with each; consider a formal write-up for Jaramillo, who marked FRC as worn when it was not, and confirm whether Caesar and Bracamontes have been issued company coveralls.",
-      "Comstock daily inspections: Ellis, Taylor and Blassingame have missed repeatedly for most of November – one conversation with all three plus the Comstock lead.",
-      "Ovintiv JSAs/inspections: Benjamin Boutte (no JSA ×2) and Marcos Morales (no daily inspection ×2) – both new misses this week; contact before it becomes a pattern.",
-      "Trailer process: remind Alexander Clubb, Tyrell Sanders, Luis Zarate and Cindy Smith that photos do not replace the inspection/readiness forms, and that the morning inspection is done before leaving the yard (Jerry Gonzales).",
-      "JSA dating: follow up with Stefanie Kirschke on the 11/25 JSA revised 12/1.",
-      "Brey Rasco trailer photos: nearly a month of missing-photo notes – escalate.",
-      "Equipment: close out the open SCBA/SABA air and hydro items, the Mitsui sensor calibration, trailer 134's spare tire, and confirm Alex fixed the Ovintiv mask bags/paperwork on 12/3.",
-      "Audit backlog: the 12-2-26 tab is empty and 5 rows Nov 29–Dec 1 have no day-form entry; complete these so next week's comparison is clean. Clarify the two jobs the auditor could not identify (Clubb/Ovintiv Nov 30, Lemmons/SM Dec 1)."
+      "Escalate the false PPE entries: formal write-ups for Jerry Gonzales (6 false entries since Nov 24), Alexander Clubb (4) and Larry Jaramillo (3). Address the XTO crew as a group on wearing and honestly reporting FRC. Bobby Galindo and Baldemar Bracamontes are repeat non-wearers.",
+      "Coach or write up Benjamin Boutte (4 straight misses over 2 weeks) and Alfredo Vaquera (missed daily inspections Dec 2 and Dec 8).",
+      "Remind supervision techs about the daily inspection form, since all 9 missed forms were on supervision jobs: Mitsui (Brey Rasco, Michael Ellis), Ovintiv (Kedrick McCarter, Rolando Flores), and the SM drillout nights (Joseph Popillion, BJ Caesar).",
+      "Follow up with Stefanie Kirschke, who has had a readiness or JSA issue three weeks in a row.",
+      "Close out the dead Mitsui dual-head sensor, the Diamondback SCBA top-offs, the SM rig-up sensor connection, and the running lights on trailers 504, 151 and 604. Confirm the carried-over Dec 1 hydro and calibration items.",
+      "Get the details on the Nov 30 \"Accident\" note and make sure an incident report exists.",
+      "Report the StreetSmart blank inspection (BJ Caesar, Dec 6). Make clear that trailer inspections are done before leaving the shop (Jordan Lemmons).",
+      "Finish auditing Dec 5–6 (17 blank rows) and Dec 9. Have Kelby confirm, then delete the Dec 9 conflicted copy so future edits don't split."
     ],
     "ingested": {
-      "folder": "2026-12-03_0749_hyMU0AAA",
-      "received": "2026-12-03T07:49",
+      "folder": "2026-12-10_0742_4DhNYAAA",
+      "received": "2026-12-10T07:42",
       "format": "v2"
     },
     "falsePpe": {
-      "title": "FR coveralls: 9 notes on 7 techs",
-      "detail": "Auditor noted the tech was not in company FR coveralls. All XTO. Except for Jaramillo's Nov 30 note, this week's notes say \"not wearing\" and do not say the tech marked otherwise.",
+      "title": "False PPE entries: 3 techs this week",
+      "detail": "Marked wearing company FRC/coveralls on the form but were not. Added in the late Dec 2 audit: Jerry Gonzales, Larry Jaramillo, Bobby Galindo, Jeremy Norris and Raymundo Solis. Jerry Gonzales now has false entries on Nov 24, Nov 25, Dec 2, 3, 4 and 7, plus FRC notes on Nov 23 and Dec 1. Larry Jaramillo has false entries on Nov 30, Dec 2 and Dec 3. Alex Clubb has false entries on Nov 19, Nov 24, Dec 4 and Dec 7. These are now patterns, not one-offs. Also not wearing company FRC (not marked as a false entry): Bobby Galindo (Dec 3, Dec 7; also Nov 20, Nov 30, Dec 2), Baldemar Bracamontes (Dec 3, Dec 4 \"not wearing canon issued coveralls\"; also Dec 1), Jordan Lemmons (Dec 8), and Bryan Medlin (Dec 2, from the late audit). Kedrick McCarter honestly marked \"No\" for FR coveralls on the Dec 3 Ovintiv night.",
       "cases": [
-        "Larry Jaramillo (Nov 30, Dec 1; Nov 30 note explicitly says he marked he was wearing company FRC but was not)",
-        "Barthol \"BJ\" Caesar (Nov 30, Dec 1)",
-        "Jeremy Norris (Nov 30)",
-        "Bobby Galindo (Nov 30)",
-        "Kedrick McCarter (Nov 28)",
-        "Jerry Gonzales (Dec 1)",
-        "Baldemar Bracamontes (Dec 1)"
+        "Jerry Gonzales (Dec 3, Dec 4, Dec 7)",
+        "Alexander Clubb (Dec 4, Dec 7)",
+        "Larry Jaramillo (Dec 3)"
       ]
     }
   },
@@ -2860,59 +2811,59 @@
     }
   },
   "quick": {
-    "label": "Week of Nov 26–Dec 2",
-    "headline": "Trailer readiness rose to 94.7% (36/38) from 84.3% (59/70), +10.5 pts – the biggest gain",
+    "label": "Week of Dec 3–9",
+    "headline": "Night forms: 76.2% → 87.5%",
     "tiles": [
       {
         "m": "Day forms",
         "v": "97%",
-        "chg": "▼ 2.1 pts",
-        "tone": "bad"
+        "chg": "▲ 0.2 pts",
+        "tone": "ok"
       },
       {
         "m": "Night forms",
-        "v": "74%",
-        "chg": "▲ 5.5 pts",
+        "v": "88%",
+        "chg": "▲ 11.3 pts",
         "tone": "ok"
       },
       {
         "m": "Trailer inspection",
-        "v": "95%",
-        "chg": "▲ 1.1 pts",
+        "v": "100%",
+        "chg": "▲ 3.7 pts",
         "tone": "ok"
       },
       {
         "m": "Trailer readiness",
-        "v": "95%",
-        "chg": "▲ 10.5 pts",
+        "v": "97%",
+        "chg": "▲ 0.7 pts",
         "tone": "ok"
       },
       {
         "m": "Missed forms",
-        "v": "14",
-        "chg": "from 25",
+        "v": "9",
+        "chg": "from 11",
         "tone": "ok"
       }
     ],
     "hits": [
       {
         "k": "Win",
-        "t": "Trailer readiness rose to 94.7% (36/38) from 84.3% (59/70), +10.5 pts – the biggest gain."
+        "t": "Night forms: 76.2% → 87.5%."
       },
       {
         "k": "Gap",
-        "t": "Day forms slipped to 96.6% (143/148) from 98.7%."
+        "t": "SM Energy: misses 3 → 6."
       },
       {
         "k": "Talk to",
-        "t": "FR coveralls at XTO: 7 techs flagged this week, most repeats (Jaramillo, McCarter, Norris, Gonzales, Galindo). Address directly with each; consider a formal write-up for Jaramillo, who marked FRC as worn when it was not, and confirm whether Caesar and Bracamontes have been issued company coveralls."
+        "t": "Coach or write up Benjamin Boutte (4 straight misses over 2 weeks) and Alfredo Vaquera (missed daily inspections Dec 2 and Dec 8)."
       },
       {
         "k": "Close out",
-        "t": "Equipment: close out the open SCBA/SABA air and hydro items, the Mitsui sensor calibration, trailer 134's spare tire, and confirm Alex fixed the Ovintiv mask bags/paperwork on 12/3."
+        "t": "Close out the dead Mitsui dual-head sensor, the Diamondback SCBA top-offs, the SM rig-up sensor connection, and the running lights on trailers 504, 151 and 604. Confirm the carried-over Dec 1 hydro and calibration items."
       }
     ],
-    "received": "2026-12-03T07:49"
+    "received": "2026-12-10T07:42"
   },
   "midmonth": {
     "label": "Mid-Month Check-In – November 1–18, 2026",
