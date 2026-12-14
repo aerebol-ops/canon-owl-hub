@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-08",
-   "forms": 5,
-   "jobs": 3,
-   "flags": 0,
-   "AGT": 3,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-09",
    "forms": 23,
@@ -2613,39 +2603,6 @@
    "cm": "",
    "note": "",
    "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-08",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 7-43 76H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-08",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TARZAN UNIT 1 2063DH",
-   "crew": "Brianda Sandoval / Barthol \"Bj\" Caesar 1099",
-   "cm": "",
-   "note": "crew had to disconnect a well head, attached by unions",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-08",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "GERMANIA SPRABERRY UNIT 4507H",
-   "crew": "Brianda Sandoval / Barthol \"Bj\" Caesar 1099",
-   "cm": "",
-   "note": "crew had to disconnect flowlines on wellhead",
-   "psms": "Atmospheric Monitoring",
    "flag": false
   }
  ]

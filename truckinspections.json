@@ -1,19 +1,13 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
   "source": "Dropbox · Truck Inspection + Truck Inspection Forms (155 PDFs, 89 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
   "weeks": [
-    {
-      "start": "2026-11-02",
-      "end": "2026-11-08",
-      "label": "11/2–11/8",
-      "current": false
-    },
     {
       "start": "2026-11-09",
       "end": "2026-11-15",
@@ -42,6 +36,12 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "label": "12/7–12/13",
+      "current": false
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "label": "12/14–12/20",
       "current": true
     }
   ],
@@ -65,20 +65,16 @@
             "Body damage",
             "Tire tread"
           ]
-        },
-        "2026-11-02": {
-          "date": "2026-11-05",
-          "failed": []
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 4,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 3,
@@ -106,20 +102,16 @@
           "failed": [
             "Body damage"
           ]
-        },
-        "2026-11-02": {
-          "date": "2026-11-06",
-          "failed": []
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 7,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 4,
@@ -144,15 +136,15 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [
         "Windshield cracked"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 5,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 12,
@@ -173,13 +165,13 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 6,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 13,
@@ -199,7 +191,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 12,
+      "daysSince": 13,
       "lastFailed": [
         "Body damage",
         "Registration/insurance card missing"
@@ -225,7 +217,7 @@
         }
       },
       "lastInspected": "2026-12-05",
-      "daysSince": 8,
+      "daysSince": 9,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -271,13 +263,13 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 8,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 18,
@@ -312,24 +304,18 @@
         "2026-11-16": {
           "date": "2026-11-16",
           "failed": []
-        },
-        "2026-11-02": {
-          "date": "2026-11-08",
-          "failed": [
-            "Windshield cracked"
-          ]
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [
         "Tire tread"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 8,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 19,
@@ -363,16 +349,16 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [
         "Tires under-inflated",
         "Tire tread"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 8,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 20,
@@ -401,15 +387,15 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [
         "Headlights out"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 6,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 6,
@@ -442,13 +428,13 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 6,
+      "daysSince": 7,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 4,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 7,
@@ -465,13 +451,13 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 6,
+      "daysSince": 7,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 1,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 9,
@@ -492,13 +478,13 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 4,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 10,
@@ -515,7 +501,7 @@
         }
       },
       "lastInspected": "2026-12-04",
-      "daysSince": 9,
+      "daysSince": 10,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -542,13 +528,13 @@
         }
       },
       "lastInspected": "2026-12-07",
-      "daysSince": 6,
+      "daysSince": 7,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 2,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 14,
@@ -565,7 +551,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 12,
+      "daysSince": 13,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -602,7 +588,7 @@
         }
       },
       "lastInspected": "2026-12-09",
-      "daysSince": 4,
+      "daysSince": 5,
       "lastFailed": [
         "Body damage",
         "Windshield cracked",
@@ -615,10 +601,10 @@
         "Fluid leak under vehicle"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 2,
-      "status": "submitted"
+      "status": "hold"
     }
   ],
   "excludedUnits": [
@@ -2491,10 +2477,10 @@
     "failedItems": 60,
     "trucksInspected": 17,
     "trucksAssigned": 17,
-    "fullWeeks": 0,
-    "truckWeeks": 0,
-    "truckWeeksHit": 0,
-    "truckWeeksMissed": 0,
+    "fullWeeks": 1,
+    "truckWeeks": 17,
+    "truckWeeksHit": 13,
+    "truckWeeksMissed": 4,
     "byItem": [
       {
         "item": "Tire tread",
