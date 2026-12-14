@@ -2,7 +2,7 @@
   "generated": "2026-12-14",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (156 PDFs, 90 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (160 PDFs, 91 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-14",
     "end": "2026-12-20"
@@ -449,19 +449,23 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-14": {
+          "date": "2026-12-14",
+          "failed": []
+        },
         "2026-12-07": {
           "date": "2026-12-07",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-07",
-      "daysSince": 7,
+      "lastInspected": "2026-12-14",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 1,
-      "status": "hold"
+      "inspections30d": 2,
+      "status": "submitted"
     },
     {
       "unit": 9,
@@ -672,6 +676,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Daniel Medrano",
+      "key": "DANIEL MEDRANO",
+      "date": "2026-12-14",
+      "time": "08:27",
+      "submitted": "2026-12-14 08:31",
+      "submitDelayMin": 4,
+      "location": "Union Grove",
+      "address": "2077, N Point Pleasant Road, Union Grove, Texas 75647",
+      "mileage": 30384,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.14.2026_08.31.pdf",
+      "unit": 7,
+      "div": "ETX"
+    },
     {
       "driver": "Dawson Drake",
       "key": "DAWSON DRAKE",
@@ -2493,7 +2515,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 71,
+    "inspections": 72,
     "drivers": 18,
     "withFailure": 36,
     "failedItems": 60,
