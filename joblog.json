@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-09",
-   "forms": 23,
-   "jobs": 12,
-   "flags": 1,
-   "AGT": 12,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-10",
    "forms": 31,
@@ -2471,138 +2461,6 @@
    "cm": "",
    "note": "WAME, Safe mechanical lifting",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TEXAS TEN Y PU 3817H",
-   "crew": "Jeremy Norris / Brey Rasco",
-   "cm": "Foreman_West Ops 6",
-   "note": "Good meeting to discuss the lmra/lsra for this job",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SCOTT PHILLIPS 34G 7H",
-   "crew": "Jerry Gonzales / Barthol \"Bj\" Caesar 1099",
-   "cm": "",
-   "note": "Atmospheric Monitoring \u2014 Jerry Gonzales / Barthol \"Bj\" Caesar 1099",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SANDSTORM UNIT 1 0872 0872JH",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "RAY OXY W43R 18H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK X-1G 7H",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "Jeff Jones",
-   "note": "On 11-09-2026,I technician Bryan Medlin was assigned to the pembrook X - 1G",
-   "psms": "Energy Isolation",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK X-1F 6H",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "Jeff Jones",
-   "note": "On 11-09-2026, I technician Bryan Medlin was assigned to Pembrook x-1F 6H,",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NORTH BROOK 38-37EE 105H",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "",
-   "note": "Great communication and understanding of exlcusion zones in job site",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "LOUDER WOODY 33E 5H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "FRED B HOUSTON #4",
-   "crew": "Larry Jaramillo / Tyrell Sanders",
-   "cm": "Foreman_East Ops 8",
-   "note": "Tested air prior to first break then during first break",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DONALD L HUTT E 15H",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Joshua Hrabovsky",
-   "note": "Held SAFETY meeting set up exclusion zone for crane and also for work area",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CALVERLEY-MCDANIELS 23A 301H",
-   "crew": "Michael Jobe / Robbie Henigan 1099",
-   "cm": "Tim Blackwell",
-   "note": "Crew didn't have a tag had to tell them to get a tag line",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-09",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ALLAR CALLAWAY 27N 14H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]
