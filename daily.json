@@ -42,6 +42,15 @@
       "week": 27,
       "level": null,
       "curated": true,
+      "headline": "Great fix, Alex: getting an Otis monitor right for Fasken",
+      "detail": "Alex worked through an Otis gas monitor and got it right before it deployed to Fasken. That's the other side of what we do. A fully rounded gas professional understands the electronics: how the sensor, the signal, the monitor and the alarm connect, and how to fix it when one link breaks. Exxon maintenance is gas logging and detection, and there's a whole world built around it. In 2027 we'll have training on this. Start now: ask Alex how the fix went, and pick one skill to sharpen: understanding, connecting or fixing.",
+      "psms": "Operational Discipline"
+    },
+    {
+      "type": "good",
+      "week": 27,
+      "level": null,
+      "curated": true,
       "headline": "January to now: professionals in the details",
       "detail": "In January we got 80% of day forms done and 70% of trailer inspections. This December so far: 97% and 98%. Crew members with a clean month went from 37 of 67 to 61 of 73. Last week was the cleanest of the last three, with trailer inspections 59 of 59. Matt's reviews now check the hydro date and pressure on every charged bottle, and most of our forms pass. That's what professionals in the details looks like. Next detail: every photo taken today, on that location. Proud of this team.",
       "psms": "Operational Discipline"
@@ -110,5 +119,25 @@
       }
     ],
     "footerNote": "Live from Daily Internal Compliance — Mon through Tue 12/08"
+  },
+  "specialFocus": {
+    "week": 27,
+    "until": "2026-12-15",
+    "title": "Learning Day: The Electronics Side of Gas Detection",
+    "why": "<div style='margin:0 0 10px;padding:8px 12px;background:#f3f6fa;border-left:4px solid #1f3a5f;border-radius:0 6px 6px 0;font-size:15px;line-height:1.5;font-weight:600;'>&ldquo;To be a fully rounded gas professional, there is electronics involved: fixing, connecting and understanding. We have a whole other world that revolves around gas detection.&rdquo;<div style='font-size:12px;color:#5b6670;margin-top:4px;font-weight:400;'>&mdash; Mike Lyons</div></div><p style='margin:0 0 8px;'><b>Jacob, today is a learning day.</b> Yesterday was professionals in the details. Today is the detail inside the box.</p><div style='display:flex;flex-wrap:wrap;gap:10px;'><div style='flex:1 1 300px;border:1px solid #b7d8bb;border-top:5px solid #166534;border-radius:8px;padding:10px 12px;background:#f3faf4;'><div style='font-weight:800;color:#166534;margin-bottom:6px;'>&#9312; GREAT FIX, ALEX: the Otis monitor headed to Fasken</div><div style='font-size:13.5px;line-height:1.5;margin-bottom:6px;'>Alex got an Otis monitor right before it deployed to Fasken. <b>Alex, take two minutes and teach us:</b></div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>What was it doing?</b> What told you something was wrong?</li><li style='margin:0 0 4px;'><b>How did you track it down?</b> What did you check first?</li><li style='margin:0 0 4px;'><b>What fixed it,</b> and how did you prove it was good before it went out?</li></ul></div><div style='flex:1 1 300px;border:1px solid #b9c8da;border-top:5px solid #1f3a5f;border-radius:8px;padding:10px 12px;background:#f5f8fc;'><div style='font-weight:800;color:#1f3a5f;margin-bottom:6px;'>&#9313; THREE SKILLS: understand it, connect it, fix it</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Understanding:</b> follow the signal. Sensor smells the gas &rarr; sends it by wire or radio &rarr; monitor reads it &rarr; horn and light go off. When something's wrong, find which link broke.</li><li style='margin:0 0 4px;'><b>Connecting:</b> power, wiring, antenna, and the right address for every sensor. Many wired sensors talk on a 4 to 20 milliamp signal: 4 means zero gas, 20 means full scale, and below 4 usually means trouble, not clean air.</li><li style='margin:0 0 4px;'><b>Fixing:</b> simple things first: battery, loose wire, antenna, is the monitor on? On an Otis, an F14 code points to a sensor that can't hear its monitor. Look the code up in the manual before you swap parts.</li></ul><div style='font-size:13px;color:#1a2233;margin-top:8px;padding:6px 10px;background:#fdf2f2;border-radius:6px;'><b>Do it safely:</b> power off, and never open a live box where gas could be. Not sure? Tag it, swap it, ask. Every repair gets tested with gas before it goes back to work.</div></div></div><div style='margin-top:8px;padding:8px 12px;background:#fffbf0;border:1px solid #f3d39b;border-radius:6px;font-size:13.5px;line-height:1.45;'><b style='color:#b45309;'>Where we're headed in 2027:</b> training built around electronics and gas detection. Exxon maintenance is gas logging and detection, and this is how we grow into it. Start sharpening now.</div><div style='margin-top:8px;font-size:12.5px;color:#5b6670;line-height:1.45;'><b>Five minutes:</b> Mike's words (&frac12;) &middot; Alex teaches (2) &middot; three skills (1&frac12;) &middot; 2027 and round the room (1).</div>",
+    "standardLabel": "Understand It, Connect It, Fix It",
+    "standard": [
+      "<b>Know the path:</b> sensor, signal, monitor, alarm.",
+      "<b>Simple things first:</b> power, battery, wire, antenna, address.",
+      "<b>Read the code, then the manual,</b> before you swap parts.",
+      "<b>Power off, and never open a live box where gas could be.</b>",
+      "<b>Test it with gas before it goes back to work.</b>"
+    ],
+    "questions": [
+      "Which one do you want to get better at in 2027: understanding, connecting or fixing?",
+      "A sensor drops off your monitor on location. What do you check first?",
+      "Who in this room could teach the rest of us something about electronics?"
+    ],
+    "nonNegotiable": "Understand it, connect it, fix it, and prove it works before it goes out. We all go home."
   }
 }
