@@ -3458,24 +3458,24 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 96.9,
-      "overallPct": 96.9,
-      "overallYesTotal": 476,
+      "compliancePct": 97.0,
+      "overallPct": 97.0,
+      "overallYesTotal": 487,
       "overallNoTotal": 15,
-      "trailerInspYes": 86,
-      "trailerReadyYes": 80,
+      "trailerInspYes": 88,
+      "trailerReadyYes": 81,
       "missedTotal": 15,
       "dailyNo": 10,
       "trailerInspNo": 2,
       "trailerReadyNo": 3,
       "problemRows": 46,
-      "blanks": 236,
+      "blanks": 189,
       "employees": 73,
       "cleanEmployees": 61,
-      "dailyYesTotal": 310,
+      "dailyYesTotal": 318,
       "dailyNoTotal": 10,
       "rawRows": 629,
-      "daysCovered": 8,
+      "daysCovered": 9,
       "sheetsInMonth": 12,
       "byDay": [
         {
@@ -3517,6 +3517,11 @@
           "date": "12/8",
           "missed": 4,
           "pct": 93
+        },
+        {
+          "date": "12/9",
+          "missed": 0,
+          "pct": 100
         }
       ],
       "watch": [
@@ -3662,7 +3667,7 @@
         }
       ],
       "live": true,
-      "throughDate": "12/8"
+      "throughDate": "12/9"
     }
   ]
 }
