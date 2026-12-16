@@ -50,6 +50,15 @@
       "week": 27,
       "level": null,
       "curated": true,
+      "headline": "Truck forms are due Sunday: let's get all 17",
+      "detail": "In mid-November 3 of 17 trucks had a weekly inspection. The first week of December it was 16, and last week 13. We know how to do this, so let's get all 17 in by Sunday, 12/20. Found something? Add a note and a photo, and tell your lead. And when we leave the shop: 2 minutes apart at the gate, 1 mile apart on the road, all lights on, phone down. That's what professionals in the details looks like.",
+      "psms": "Driving · Journey Management"
+    },
+    {
+      "type": "good",
+      "week": 27,
+      "level": null,
+      "curated": true,
       "headline": "Great fix, Alex: getting an Otis monitor right for Fasken",
       "detail": "Alex worked through an Otis gas monitor and got it right before it deployed to Fasken. That's the other side of what we do. A fully rounded gas professional understands the electronics: how the sensor, the signal, the monitor and the alarm connect, and how to fix it when one link breaks. Exxon maintenance is gas logging and detection, and there's a whole world built around it. In 2027 we'll have training on this. Start now: ask Alex how the fix went, and pick one skill to sharpen: understanding, connecting or fixing.",
       "psms": "Operational Discipline"
@@ -127,5 +136,25 @@
       }
     ],
     "footerNote": "Live from Daily Internal Compliance — Mon through Tue 12/08"
+  },
+  "specialFocus": {
+    "week": 27,
+    "until": "2026-12-16",
+    "title": "Roll Out Like Professionals: Trucks Inspected, Staggered Leave",
+    "why": "<p style='margin:0 0 8px;font-size:14px;line-height:1.5;'><b>Jacob, this week is about professionals in the details.</b> Monday was the paperwork, yesterday was the electronics. Today it's the truck under you and how we leave the shop.</p><div style='display:flex;flex-wrap:wrap;gap:10px;'><div style='flex:1 1 300px;border:1px solid #f3d39b;border-top:5px solid #b45309;border-radius:8px;padding:10px 12px;background:#fffbf0;'><div style='font-weight:800;color:#b45309;margin-bottom:6px;'>&#9312; TRUCK INSPECTIONS: due Sunday</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Every company truck, every week.</b> This week's form is due <b>Sunday, 12/20</b>. No form, the truck doesn't roll.</li><li style='margin:0 0 4px;'><b>Didn't get last week's in?</b> Do it this morning before you leave the shop.</li><li style='margin:0 0 4px;'><b>Found something? Say what it is.</b> Write a note, take a photo, tell your lead. If the same item fails twice, ask when it's getting fixed.</li><li style='margin:0 0 4px;'><b>Use yesterday's lesson on your trailer lights.</b> One's out? Follow the path: plug, ground, fuse, bulb. Fix it here, not on the shoulder.</li></ul><div style='font-size:13px;color:#1a2233;margin-top:8px;padding:6px 10px;background:#fdf3dc;border-radius:6px;'><b>Where we are:</b> 3 of 17 trucks in mid-November, 16 of 17 the first week of December, 13 of 17 last week. We know how to do this. <b>Let's get all 17 this week.</b></div></div><div style='flex:1 1 300px;border:1px solid #b9c8da;border-top:5px solid #1f3a5f;border-radius:8px;padding:10px 12px;background:#f5f8fc;'><div style='font-weight:800;color:#1f3a5f;margin-bottom:6px;'>&#9313; STAGGERED LEAVE: the journey starts at the gate</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>2 minutes apart leaving the shop. 1 mile apart on the road.</b> No convoys.</li><li style='margin:0 0 4px;'><b>Earliest start, longest drive goes first.</b> Jacob calls the order before anyone starts a truck.</li><li style='margin:0 0 4px;'><b>Know your journey before you move:</b> location pin, route, road conditions, who you check in with.</li><li style='margin:0 0 4px;'><b>Be seen:</b> all lights on, signal early, double tap the brakes.</li><li style='margin:0 0 4px;'><b>Phone down.</b> Need directions or a call? Pull over somewhere safe.</li></ul><div style='font-size:13px;color:#1a2233;margin-top:8px;'><b>Do it now:</b> set the leave order out loud. Who's first, who's two minutes behind?</div></div></div><div style='margin-top:8px;padding:8px 12px;background:#fff6f5;border:1px solid #f1c0bb;border-radius:6px;font-size:13.5px;line-height:1.45;'><b style='color:#b91c1c;'>&#9888;&#65039; Two Davit Arm jobs today, both at 7:00:</b> Massey Unit 4313H and Stimson E17H 108H are below grade. Davit Arm on the truck and checked before you pull out.</div><div style='margin-top:8px;font-size:12.5px;color:#5b6670;line-height:1.45;'><b>Five minutes:</b> trucks (2) &middot; staggered leave (1&frac12;) &middot; set the order (1) &middot; send-off (&frac12;).</div>",
+    "standardLabel": "Before You Leave the Shop",
+    "standard": [
+      "<b>Truck form every week,</b> due Sunday. No form, the truck doesn't roll.",
+      "<b>Walk around the truck and trailer:</b> every light, tires, chains, plug.",
+      "<b>Leave 2 minutes apart, drive 1 mile apart.</b>",
+      "<b>Pin, route and check-in set</b> before the truck moves.",
+      "<b>Below grade means the Davit Arm goes with you.</b>"
+    ],
+    "questions": [
+      "Is your truck form in? If not, when are you doing it?",
+      "Who leaves first today, and who's two minutes behind?",
+      "A trailer light is out. What do you check first?"
+    ],
+    "nonNegotiable": "Truck inspected, two minutes apart, one mile apart. We all go home."
   }
 }
