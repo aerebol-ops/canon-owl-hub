@@ -2,7 +2,7 @@
   "generated": "2026-12-16",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (160 PDFs, 91 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (162 PDFs, 92 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-14",
     "end": "2026-12-20"
@@ -526,6 +526,10 @@
       "vehicle": "2026 RAM 2500",
       "since": null,
       "weeks": {
+        "2026-12-14": {
+          "date": "2026-12-16",
+          "failed": []
+        },
         "2026-12-07": {
           "date": "2026-12-07",
           "failed": []
@@ -535,14 +539,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-07",
-      "daysSince": 9,
+      "lastInspected": "2026-12-16",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 2,
-      "status": "hold"
+      "inspections30d": 3,
+      "status": "submitted"
     },
     {
       "unit": 14,
@@ -676,6 +680,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Michael Hutt",
+      "key": "MICHAEL HUTT",
+      "date": "2026-12-16",
+      "time": "07:51",
+      "submitted": "2026-12-16 07:55",
+      "submitDelayMin": 4,
+      "location": "Donie",
+      "address": "Unnamed Road, Donie, TX 75838",
+      "mileage": 25246,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.16.2026_07.54.pdf",
+      "unit": 11,
+      "div": "ETX"
+    },
     {
       "driver": "Daniel Medrano",
       "key": "DANIEL MEDRANO",
@@ -2515,7 +2537,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 72,
+    "inspections": 73,
     "drivers": 18,
     "withFailure": 36,
     "failedItems": 60,
