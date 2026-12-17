@@ -65,6 +65,7 @@
   const imgs = doc.pages.map((p, i) => {
     const im = new Image();
     im.alt = doc.title + ', page ' + (i + 1) + ' of ' + doc.pages.length;
+    im.ready = new Promise(ok => { im.onload = () => ok(true); im.onerror = () => ok(false); });
     im.src = 'img/' + p + '?v=' + data.v;
     box.appendChild(im);
     return im;
@@ -85,8 +86,8 @@
   };
   $('print').onclick = () => { msg.textContent = 'Print on both sides. If nothing opens, tap Share PDF and pick Print.'; window.print(); };
   // Print only when every page is in, so nothing comes out blank
-  const all = await Promise.allSettled(imgs.map(im => im.decode()));
-  if (all.every(x => x.status === 'fulfilled')) $('print').disabled = false;
+  const all = await Promise.all(imgs.map(im => im.ready));
+  if (all.every(Boolean)) $('print').disabled = false;
   else msg.textContent = 'Some pages didn\'t load. Check your signal and open the sheet again, or use Share PDF.';
 })();
 </script>
