@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -201,24 +201,7 @@
    "Other": 0
   }
  ],
- "repeatFlagWells": [
-  {
-   "well": "SCARLET UNIT 2 2907BH",
-   "count": 2,
-   "notes": [
-    {
-     "date": "2026-11-30",
-     "note": "Job canceled Leaking valve",
-     "crew": ""
-    },
-    {
-     "date": "2026-11-25",
-     "note": "Very good communication between all parties great action plan put in place",
-     "crew": "Ruben Rojo / Alfredo Vaquera 1099"
-    }
-   ]
-  }
- ],
+ "repeatFlagWells": [],
  "recent": [
   {
    "date": "2026-12-01",
