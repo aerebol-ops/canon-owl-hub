@@ -5017,6 +5017,8 @@ function showPage(name, btn) {
   document.getElementById('page-' + name).classList.add('active');
   if (btn) btn.classList.add('active');
   if (name === 'shoptraining') loadShopTraining();
+  // Shop Training keeps its place in the address so Back from a sheet lands on the tab, not the home page
+  history.replaceState(null, '', name === 'shoptraining' ? '#shoptraining' : location.pathname + location.search);
   if (name === 'brochure') {
     const bf = document.getElementById('brochure-frame');
     if (bf && !bf.src) bf.src = bf.dataset.src;
@@ -5045,10 +5047,10 @@ async function loadShopTraining() {
       <div class="st-in"><label>Tech<input id="st-tech" autocomplete="off"></label><label>Lead<input id="st-lead" autocomplete="off"></label></div>
       <div class="st-pick">${M.map(m => `<label><input type="checkbox" value="${m.n}"> ${m.icon} ${m.n}. ${m.title.split(':')[0]}</label>`).join('')}</div>
       <div class="st-btns"><button class="st-btn gold" onclick="stAssign()">Text the assignment</button>
-        <a class="st-btn" href="training/Lead-Guide.pdf" target="_blank" rel="noopener">Lead Guide, tracker &amp; answers</a>
-        <a class="st-btn" href="training/Shop-Training-Full-Packet.pdf" target="_blank" rel="noopener">Print all ${M.length} sheets</a></div>
+        <a class="st-btn" href="${_stUrl('Lead-Guide.pdf')}">Lead Guide, tracker &amp; answers</a>
+        <a class="st-btn" href="${_stUrl('Shop-Training-Full-Packet.pdf')}">Print all ${M.length} sheets</a></div>
       <div id="st-msg" role="status"></div>
-      <div class="sub" style="margin:4px 0 0;">Nothing you type here is saved. The signed paper sheet is the record.</div>
+      <div class="sub" style="margin:4px 0 0;">Nothing you type here is kept after you close the hub. The signed paper sheet is the record.</div>
     </div>
     <div class="st-grid">${M.map(m => `
       <div class="st-card" style="--c:${m.color}">
@@ -5056,12 +5058,26 @@ async function loadShopTraining() {
         <div class="m">${m.core.length} core skills &middot; about ${m.time}</div>
         ${m.safety ? `<div class="st-safe">&#9888;&#65039; ${m.safety}</div>` : ''}
         <details><summary>See the ${m.core.length} core skills</summary><ol>${m.core.map(c => `<li><b>${c[0]}.</b> ${c[1]}</li>`).join('')}</ol></details>
-        <div class="st-btns"><a class="st-btn main" href="training/${m.file}" target="_blank" rel="noopener">Open &amp; print</a>
+        <div class="st-btns"><a class="st-btn main" href="${_stUrl(m.file)}">Open &amp; print</a>
         <button class="st-btn" onclick="stShare(${m.n})">Share</button></div>
       </div>`).join('')}</div>
     <div style="font-size:12px;color:var(--muted);text-align:center;margin-bottom:14px;line-height:1.5;">${_stData.rev} &middot; Built from the makers' manuals, OSHA's breathing-air rules and Canon's own procedures.<br>The maker's manual and the job's plan have the last word.</div>`;
+  // Looking at a sheet and coming back keeps the names and picks (this phone only, gone when the app closes)
+  try {
+    const s = JSON.parse(sessionStorage.getItem('stDraft') || '{}');
+    document.getElementById('st-tech').value = s.tech || '';
+    document.getElementById('st-lead').value = s.lead || '';
+    document.querySelectorAll('.st-pick input').forEach(i => { i.checked = (s.picks || []).includes(i.value); });
+  } catch (e) {}
+  box.addEventListener('input', () => {
+    try {
+      sessionStorage.setItem('stDraft', JSON.stringify({ tech: document.getElementById('st-tech').value, lead: document.getElementById('st-lead').value,
+        picks: [...document.querySelectorAll('.st-pick input:checked')].map(i => i.value) }));
+    } catch (e) {}
+  });
 }
-function _stUrl(f) { return new URL('training/' + f, location.href).href; }
+// Sheets open in training/view.html (Back to the Hub, Print, Share), never as a raw PDF: the installed app has no back button on a PDF.
+function _stUrl(f) { return new URL('training/view.html?s=' + f.replace('.pdf', ''), location.href).href; }
 async function _stSend(title, text) {
   const msg = document.getElementById('st-msg');
   if (navigator.share) {
@@ -7931,6 +7947,7 @@ renderRentals();
 renderTruckInspections();
 renderJobLog();
 renderOwlStats();
+if (location.hash === '#shoptraining') showPage('shoptraining', document.querySelector('nav button[data-page="shoptraining"]'));
 </script>
 </body>
 </html>

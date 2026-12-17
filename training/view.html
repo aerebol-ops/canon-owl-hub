@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F3864">
+<title>Canon Shop Training</title>
+<!-- In-app viewer for the Shop Training sheets. A raw PDF has no way back inside the installed app; this page does.
+     Opened as view.html?s=<PDF name without .pdf>. Pages and titles come from training.json (build_training.py). -->
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#dfe4ec;font-family:Bahnschrift,'Segoe UI',system-ui,sans-serif;color:#1a2233}
+  .bar{position:sticky;top:0;z-index:10;background:#1F3864;color:#fff;border-bottom:4px solid #BF8F00;padding:calc(8px + env(safe-area-inset-top)) 12px 10px}
+  .bar .in{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .bar h1{font-size:16px;line-height:1.25;flex:1 1 100%}
+  .b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 16px;border-radius:8px;border:2px solid #fff;background:transparent;color:#fff;font:700 15px/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+  .b.back{background:#fff;color:#1F3864;flex:1 1 auto}.b.print{background:#BF8F00;border-color:#BF8F00}
+  .b:disabled{opacity:.6;cursor:default}.b:focus-visible{outline:3px solid #FFD966;outline-offset:2px}
+  #msg{flex:1 1 100%;font-size:13px;line-height:1.4}#msg:empty{display:none}
+  main{max-width:900px;margin:0 auto;padding:12px 10px calc(28px + env(safe-area-inset-bottom))}
+  main img{display:block;width:100%;height:auto;aspect-ratio:17/22;background:#fff;border-radius:4px;box-shadow:0 3px 12px rgba(0,0,0,.25);margin-bottom:12px}
+  .note{background:#fff;border-radius:8px;padding:16px;font-size:15px;line-height:1.5}
+  @media(min-width:700px){.bar h1{flex:1 1 0;order:2}.b.back{flex:none;order:1}.b.print,.b.share{order:3}#msg{order:4}}
+  @page{size:letter portrait;margin:0}
+  @media print{
+    html,body{background:#fff}.bar,.note{display:none!important}main{max-width:none;padding:0}
+    main img{width:100%;height:100vh;max-height:11in;object-fit:contain;aspect-ratio:auto;margin:0;border-radius:0;box-shadow:none;break-after:page;break-inside:avoid}
+    main img:last-child{break-after:auto}
+  }
+</style>
+</head>
+<body>
+<header class="bar"><div class="in">
+  <a class="b back" id="back" href="../#shoptraining">&#8592; Back to the Hub</a>
+  <h1 id="title">Shop Training</h1>
+  <button class="b print" id="print" disabled>Print</button>
+  <button class="b share" id="share" disabled>Share PDF</button>
+  <div id="msg" role="status"></div>
+</div></header>
+<main id="pages"></main>
+<script>
+(async function () {
+  const $ = id => document.getElementById(id), box = $('pages'), msg = $('msg');
+  const stem = new URLSearchParams(location.search).get('s') || '';
+  // Came from the hub? Step back, so a Lead's picks and names are still on the tab. Otherwise follow the link.
+  $('back').addEventListener('click', e => {
+    const hub = new URL('../', location.href);
+    let from = null; try { from = new URL(document.referrer); } catch (x) {}
+    if (from && from.origin === hub.origin && [hub.pathname, hub.pathname + 'index.html'].includes(from.pathname) && history.length > 1) {
+      e.preventDefault(); history.back();
+    }
+  });
+  let data;
+  try {
+    const r = await fetch('training.json?_=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json();
+  } catch (e) {
+    box.innerHTML = '<div class="note">The sheet didn\'t load. Check your signal, then try again.</div>'; return;
+  }
+  const doc = Object.hasOwn(data.docs, stem) ? data.docs[stem] : null;
+  if (!doc) { box.innerHTML = '<div class="note">That sheet isn\'t here. Go back to the hub and pick one from Shop Training.</div>'; return; }
+  $('title').textContent = doc.title;
+  document.title = 'Canon Shop Training - ' + doc.title;
+  const imgs = doc.pages.map((p, i) => {
+    const im = new Image();
+    im.alt = doc.title + ', page ' + (i + 1) + ' of ' + doc.pages.length;
+    im.src = 'img/' + p + '?v=' + data.v;
+    box.appendChild(im);
+    return im;
+  });
+  const pdf = stem + '.pdf';
+  // Get the PDF ready now: phones only open the share sheet straight from a tap
+  let file = null;
+  fetch(pdf).then(r => r.ok ? r.blob() : Promise.reject(r.status))
+    .then(b => { file = new File([b], pdf, { type: 'application/pdf' }); }).catch(() => {}).finally(() => { $('share').disabled = false; });
+  $('share').onclick = async () => {
+    msg.textContent = '';
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+      try { await navigator.share({ files: [file], title: doc.title }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    const a = document.createElement('a');
+    a.href = pdf; a.download = pdf; document.body.appendChild(a); a.click(); a.remove();
+    msg.textContent = 'PDF saved to your downloads.';
+  };
+  $('print').onclick = () => { msg.textContent = 'Print on both sides. If nothing opens, tap Share PDF and pick Print.'; window.print(); };
+  // Print only when every page is in, so nothing comes out blank
+  const all = await Promise.allSettled(imgs.map(im => im.decode()));
+  if (all.every(x => x.status === 'fulfilled')) $('print').disabled = false;
+  else msg.textContent = 'Some pages didn\'t load. Check your signal and open the sheet again, or use Share PDF.';
+})();
+</script>
+</body>
+</html>
