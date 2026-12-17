@@ -1711,6 +1711,7 @@
     -->
     <button data-page="log" onclick="showPage('log', this)">Meeting Log</button>
     <button data-page="template" onclick="showPage('template', this)">Daily Template</button>
+    <button data-page="shoptraining" onclick="showPage('shoptraining', this)">Shop Training</button>
     <button data-page="submit" onclick="showPage('submit', this)">Submit Review</button>
     <button data-page="safetycomp" onclick="showPage('safetycomp', this)">Safety Compliance</button>
     <button data-page="trucks" onclick="showPage('trucks', this)">Truck Inspections</button>
@@ -2320,6 +2321,41 @@
   </div>
 
   <div style="font-size:11px; color:var(--muted); text-align:center; margin-bottom:14px;">Rev A 11/5/2026 &mdash; layout per Mike Lyons' field sketch &middot; the standard for coil tubing locations</div>
+</div>
+
+<!-- ── SHOP TRAINING (Mike 12/16/2026) ── core skills for techs on standby in the shop.
+     Content + PDFs are built by _claude/shop_training/build_training.py → training/. Edit content.py there, not here. -->
+<div id="page-shoptraining" class="page">
+  <style>
+    .st-hero{background:var(--navy);color:#fff;border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+    .st-hero h2{font-size:21px;line-height:1.2;margin-bottom:6px}.st-hero p{font-size:14px;line-height:1.5;opacity:.94}
+    .st-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:12px}
+    .st-steps div{background:rgba(255,255,255,.1);border-radius:8px;padding:9px 11px;font-size:13px;line-height:1.4}
+    .st-btns{display:flex;flex-wrap:wrap;gap:8px}
+    .st-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;border:2px solid var(--navy);background:#fff;color:var(--navy);font-family:inherit}
+    .st-btn.main{background:var(--navy);color:#fff}.st-btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+    .st-panel{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:14px}
+    .st-panel h3{font-size:16px;color:var(--navy);margin-bottom:4px}.st-panel .sub{font-size:13px;color:var(--muted);line-height:1.45;margin-bottom:10px}
+    .st-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-bottom:10px}
+    #page-shoptraining label{margin:0}.st-in label{font-size:12px;font-weight:700;color:#3b4656}.st-in input{display:block;width:100%;margin-top:3px;min-height:44px;border:1px solid #b6c0cf;border-radius:8px;padding:8px 10px;font-size:16px;font-family:inherit}
+    .st-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px;margin-bottom:12px}
+    .st-pick label{display:flex;align-items:center;gap:9px;min-height:44px;border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600;cursor:pointer}
+    .st-pick input[type=checkbox]{width:22px;height:22px;flex:none;margin:0;padding:0;-webkit-appearance:auto;appearance:auto;accent-color:var(--navy)}
+    .st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px;margin-bottom:14px}
+    .st-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border-top:6px solid var(--c);padding:14px;display:flex;flex-direction:column}
+    .st-card .g{font-size:12px;font-weight:700;color:var(--c)}.st-card h3{font-size:17px;line-height:1.25;color:var(--navy);margin:2px 0 4px}
+    .st-card p{font-size:13.5px;line-height:1.45;color:#333}.st-card .m{font-size:12.5px;color:var(--muted);margin:6px 0 8px}
+    .st-card details{border-top:1px solid var(--border);margin:2px 0 10px;padding-top:4px}.st-card summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--navy);padding:8px 0}
+    .st-card li{font-size:13px;line-height:1.45;margin:0 0 6px 20px}.st-card .st-btns{margin-top:auto}.st-card .st-btn{flex:1}
+    .st-safe{background:#fff1f0;border:1px solid #f1b5b0;color:#8f1313;border-radius:6px;padding:7px 10px;font-size:12.5px;font-weight:600;margin-bottom:8px}
+    #st-msg{font-size:13.5px;font-weight:700;color:#166534;margin-top:8px;min-height:20px}
+  </style>
+  <div class="st-hero">
+    <h2>Shop Training</h2>
+    <p>On standby? Use the day to get better. Pick a sheet, get your hands on the gear, and get signed off.</p>
+    <div class="st-steps"><div><b>1. Watch it.</b> Your Lead shows you.</div><div><b>2. Do it.</b> Your Lead watches you.</div><div><b>3. Teach it.</b> You show somebody else. Now you own it.</div></div>
+  </div>
+  <div id="st-body"><div class="st-panel">Loading the training sheets&hellip;</div></div>
 </div>
 
 <!-- ── BROCHURE ── -->
@@ -4980,11 +5016,72 @@ function showPage(name, btn) {
   document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
   document.getElementById('page-' + name).classList.add('active');
   if (btn) btn.classList.add('active');
+  if (name === 'shoptraining') loadShopTraining();
   if (name === 'brochure') {
     const bf = document.getElementById('brochure-frame');
     if (bf && !bf.src) bf.src = bf.dataset.src;
   }
   window.scrollTo(0, 0);
+}
+
+// ── SHOP TRAINING ──────────────────────────────────────────
+let _stData = null;
+async function loadShopTraining() {
+  if (_stData) return;
+  const box = document.getElementById('st-body');
+  try {
+    const r = await fetch('training/training.json?_=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    _stData = await r.json();
+  } catch (e) {
+    box.innerHTML = '<div class="st-panel">The sheets didn\'t load. Check your signal, then open this tab again.</div>';
+    return;
+  }
+  const M = _stData.modules;
+  box.innerHTML = `
+    <div class="st-panel">
+      <h3>Leads: assign a shop day</h3>
+      <div class="sub">One sheet in the morning and one after lunch is plenty. Pick them, then text the list to your tech.</div>
+      <div class="st-in"><label>Tech<input id="st-tech" autocomplete="off"></label><label>Lead<input id="st-lead" autocomplete="off"></label></div>
+      <div class="st-pick">${M.map(m => `<label><input type="checkbox" value="${m.n}"> ${m.icon} ${m.n}. ${m.title.split(':')[0]}</label>`).join('')}</div>
+      <div class="st-btns"><button class="st-btn gold" onclick="stAssign()">Text the assignment</button>
+        <a class="st-btn" href="training/Lead-Guide.pdf" target="_blank" rel="noopener">Lead Guide, tracker &amp; answers</a>
+        <a class="st-btn" href="training/Shop-Training-Full-Packet.pdf" target="_blank" rel="noopener">Print all ${M.length} sheets</a></div>
+      <div id="st-msg" role="status"></div>
+      <div class="sub" style="margin:4px 0 0;">Nothing you type here is saved. The signed paper sheet is the record.</div>
+    </div>
+    <div class="st-grid">${M.map(m => `
+      <div class="st-card" style="--c:${m.color}">
+        <div class="g">${m.icon} ${m.group}</div><h3>${m.n}. ${m.title}</h3><p>${m.why}</p>
+        <div class="m">${m.core.length} core skills &middot; about ${m.time}</div>
+        ${m.safety ? `<div class="st-safe">&#9888;&#65039; ${m.safety}</div>` : ''}
+        <details><summary>See the ${m.core.length} core skills</summary><ol>${m.core.map(c => `<li><b>${c[0]}.</b> ${c[1]}</li>`).join('')}</ol></details>
+        <div class="st-btns"><a class="st-btn main" href="training/${m.file}" target="_blank" rel="noopener">Open &amp; print</a>
+        <button class="st-btn" onclick="stShare(${m.n})">Share</button></div>
+      </div>`).join('')}</div>
+    <div style="font-size:12px;color:var(--muted);text-align:center;margin-bottom:14px;line-height:1.5;">${_stData.rev} &middot; Built from the makers' manuals, OSHA's breathing-air rules and Canon's own procedures.<br>The maker's manual and the job's plan have the last word.</div>`;
+}
+function _stUrl(f) { return new URL('training/' + f, location.href).href; }
+async function _stSend(title, text) {
+  const msg = document.getElementById('st-msg');
+  if (navigator.share) {
+    try { await navigator.share({ title, text }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(text); msg.textContent = 'Copied. Paste it into a text.'; }
+  catch (e) { location.href = 'sms:?&body=' + encodeURIComponent(text); }
+}
+function stAssign() {
+  const picks = [...document.querySelectorAll('.st-pick input:checked')].map(i => +i.value);
+  const msg = document.getElementById('st-msg');
+  if (!picks.length) { msg.textContent = 'Pick at least one sheet first.'; return; }
+  msg.textContent = '';
+  const tech = document.getElementById('st-tech').value.trim(), lead = document.getElementById('st-lead').value.trim();
+  const lines = _stData.modules.filter(m => picks.includes(m.n)).map(m => `${m.n}. ${m.title} (about ${m.time})\n${_stUrl(m.file)}`);
+  _stSend('Shop Training', `${tech ? tech + ', here\'s' : 'Here\'s'} your shop training for today:\n\n${lines.join('\n\n')}\n\nWatch it, do it, teach it, then get signed off.${lead ? '\n' + lead : ''}`);
+}
+function stShare(n) {
+  const m = _stData.modules.find(x => x.n === n);
+  _stSend(m.title, `Canon Shop Training: ${m.title}\n${_stUrl(m.file)}`);
 }
 
 // ── PAYROLL PLACEHOLDER LINK ───────────────────────────────

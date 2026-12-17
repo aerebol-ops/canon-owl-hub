@@ -1,0 +1,474 @@
+{
+ "rev": "Rev A · December 16, 2026",
+ "modules": [
+  {
+   "id": "bw",
+   "n": 1,
+   "file": "1-BW-MicroClip.pdf",
+   "icon": "📟",
+   "color": "#b45309",
+   "time": "45 min",
+   "group": "Gas detection",
+   "title": "BW MicroClip: Your Personal Monitor",
+   "short": "Start it, bump it, calibrate it, trust it.",
+   "why": "This is the monitor on your chest. If it's dead, dirty or never tested, you find out the hard way.",
+   "gear": "MicroClip XL or X3 · its charger · calibration cap and hose · 4-gas bottle, in date · 0.25 to 0.5 LPM regulator",
+   "core": [
+    [
+     "Name all four gases",
+     "Points to H2S, CO, O2 and LEL on the screen and says what each one can do to you."
+    ],
+    [
+     "Inspect it",
+     "Case, clip and screen are good. Sensor openings are clean. Calibration is in date. Battery is charged."
+    ],
+    [
+     "Start it in clean air",
+     "Presses the button outside, in clean air. Watches the whole self-test: beep, flash, vibrate, alarm points, sensor check, auto-zero."
+    ],
+    [
+     "Check the alarm points",
+     "Reads them off the screen at startup. H2S low alarm is 10 ppm. If it shows anything higher, stops and tells the Lead."
+    ],
+    [
+     "Bump test it, every day",
+     "Puts gas on it before using it. Sees the light, hears the horn, feels it vibrate, and the numbers move. Writes it down."
+    ],
+    [
+     "Calibrate it",
+     "Holds the button through the OFF and CAL countdowns. Waits for APPLY GAS, then turns on the gas. Does it at least every 180 days, or any time a bump test fails."
+    ],
+    [
+     "Wear it right",
+     "Clipped on the chest, outside the jacket, sensors facing out. Nothing covering it."
+    ],
+    [
+     "Answer an alarm",
+     "Leaves first: upwind to muster. Never calls it a false alarm. Says why: this monitor tells you to leave. It is not for hunting gas."
+    ],
+    [
+     "Charge it right",
+     "Turns it off first. Uses only the BW charger, in clean air, between 32 and 113°F. Never calibrates during or right after charging."
+    ],
+    [
+     "Know when to pull it",
+     "Failed bump: calibrate it. Fails again, or shows Err: tag it, swap it, tell the Lead."
+    ]
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rki",
+   "n": 2,
+   "file": "2-RKI-GX-3R.pdf",
+   "icon": "🧪",
+   "color": "#b91c1c",
+   "time": "45 min",
+   "group": "Gas detection",
+   "title": "RKI GX-3R: Zero It, Bump It, Sample With It",
+   "short": "Two buttons, a fresh-air zero and a bump test every day.",
+   "why": "We use the GX-3R to check the air before people go to work in it. If your zero is wrong, every number after it is wrong.",
+   "gear": "GX-3R · its charger · calibration cup and tubing · 4-gas bottle, in date · 0.25 LPM regulator · hand pump or pump attachment",
+   "core": [
+    [
+     "Know the two buttons",
+     "On: hold POWER MODE until it beeps. Warm-up takes 45 seconds. Off: hold POWER MODE about 5 seconds, until TURN OFF goes away."
+    ],
+    [
+     "Inspect it",
+     "Case and screen are good. Sensor openings are clean. Filters get changed when dirty, or every 6 months."
+    ],
+    [
+     "Zero it in fresh air",
+     "Outside, in clean air, holds AIR until the screen says to release. Screen shows 0, 0, 0 and 20.9 for oxygen."
+    ],
+    [
+     "Read the screen",
+     "Finds each gas, the battery and the heart symbol. If the heart stops blinking or goes away, the monitor has an error."
+    ],
+    [
+     "Know its alarm points",
+     "Can say them: factory H2S alarms are 5, 30 and 100 ppm. Canon acts at 10. So you act on the number, not just the horn."
+    ],
+    [
+     "Bump test it, every day",
+     "Off, hold AIR, then also hold POWER MODE until the beep. Scrolls to BUMP. Cup on, gas on, every gas passes. Writes it down."
+    ],
+    [
+     "Calibrate it",
+     "Fresh air first (AIR CAL), then gas (AUTO CAL). Numbers on the bottle match the monitor. Does it when a bump test fails or calibration is due."
+    ],
+    [
+     "Answer an alarm",
+     "Leaves upwind first. Knows the alarm stays on until the gas drops and you press a button. Never resets it to keep working."
+    ],
+    [
+     "Sample before anyone goes in",
+     "Uses the hose. 15 squeezes on the hand pump, then watches the screen and checks the PEAK reading. Never leans in to test."
+    ],
+    [
+     "Charge it right",
+     "Turns it off first. RKI charger only, in clean air, 32 to 104°F. Orange is charging, green is full. About 3 hours."
+    ]
+   ],
+   "safety": ""
+  },
+  {
+   "id": "redline",
+   "n": 3,
+   "file": "3-Redline-Wireless.pdf",
+   "icon": "📡",
+   "color": "#C00000",
+   "time": "60 to 90 min",
+   "group": "Gas detection",
+   "title": "Redline Wireless: Heads, Monitor, Alarms",
+   "short": "Understand the path, set it up, find the broken link.",
+   "why": "When a head drops off the monitor, that spot on location has no protection. You need to find the broken link fast.",
+   "gear": "RL-101 head · Redline monitor (RL-8CH or 4-channel) · magnet · horn and strobe · AA alkaline batteries · H2S bottle and regulator · multimeter",
+   "core": [
+    [
+     "Trace the path",
+     "Points to each link and says what it does: head, radio, monitor, relay, horn and strobe."
+    ],
+    [
+     "Wake up a head",
+     "Powers it on and reads the startup screen: gas type, address, battery. Waits out the 30-second start."
+    ],
+    [
+     "Check the battery",
+     "TEST once, MENU twice: \"bat.\" Knows when to change it (chart on the back). Changes batteries away from any gas."
+    ],
+    [
+     "Set the address",
+     "TEST once: \"Adr.\" The head's address matches its channel on the monitor. No two heads share one. Never uses 0."
+    ],
+    [
+     "Set up the channel",
+     "On the monitor: turns the channel on and assigns the head (the screen shows \"r\"). HOLD picks the channel. RESET gets you out."
+    ],
+    [
+     "Set the alarm points",
+     "Sets A, B, C and D to the numbers in the job's H2S plan, then reads them back to the Lead."
+    ],
+    [
+     "Zero and calibrate",
+     "Clean air: MENU once (\"NUL\"), set to 0. Gas on: MENU again (\"CAL\"), match the bottle. MENU again to go back to normal. Every 30 days."
+    ],
+    [
+     "Test the alarm, end to end",
+     "Warns everyone first. Sends a test from the head. The right channel lights up, horn and strobe go off, then it resets."
+    ],
+    [
+     "Check the signal",
+     "TEST twice, MENU twice: \"rIn.\" Best is 255. Below about 50 won't hold. Moves the head or antenna until it's strong, then gets out of that screen."
+    ],
+    [
+     "Find a lost head",
+     "Works the list on the back in order, without swapping parts first. Says what broke and how they know it's fixed."
+    ]
+   ],
+   "safety": ""
+  },
+  {
+   "id": "otis",
+   "n": 4,
+   "file": "4-Otis-Wireless.pdf",
+   "icon": "🛰️",
+   "color": "#1F3864",
+   "time": "60 to 90 min",
+   "group": "Gas detection",
+   "title": "Otis Wireless: Sensor, Monitor, Fault Codes",
+   "short": "Match the network, calibrate it, read the code.",
+   "why": "Otis tells you what's wrong with a code. Learn the codes and you fix it in minutes, without guessing at parts.",
+   "gear": "OI-6900 sensor · OI-7010 monitor · Otis magnet · calibration adapter · horn or light · H2S bottle · 0.25 to 0.5 LPM regulator · spare batteries",
+   "core": [
+    [
+     "Trace the path",
+     "Points to each link: sensor, radio, monitor, relay, horn and light. Knows each network has one Primary monitor, and only one."
+    ],
+    [
+     "Turn it on and off",
+     "On: press ADD, wait for the 1-minute warm-up. Off: hold SUB about 6 seconds. Can do it with the magnet and the lid closed."
+    ],
+    [
+     "Match the Network ID",
+     "Holds MENU about 6 seconds to get in. The sensor and the Primary monitor show the same Network ID."
+    ],
+    [
+     "Set the address",
+     "Every sensor has its own number, 1 to 255. The same number is set on its monitor channel."
+    ],
+    [
+     "Check the battery",
+     "Finds the voltage on the System Information screen. At 3.2 volts or less, changes both batteries. Never mixes old and new."
+    ],
+    [
+     "Set up the channel",
+     "On the monitor: holds MENU, ADD and SUB for 5 seconds. Sets the channel on, the address, and the relays to the job's H2S plan."
+    ],
+    [
+     "Use calibration mode safely",
+     "Holds MENU 5 seconds on the monitor. Says out loud: the alarms are OFF now. Tells the crew, and presses RESET/ESC when done."
+    ],
+    [
+     "Null, then calibrate",
+     "Clean air: null takes 12 seconds. Then gas for about 2 minutes, and matches the bottle. Every 30 days, never past 90."
+    ],
+    [
+     "Test the relays",
+     "Warns everyone first. Holds RESET on the monitor. Relay 1 trips at 5 seconds, then one more every 5 seconds. Horn and light both work."
+    ],
+    [
+     "Read the code, then fix it",
+     "Finds the code on the chart and does the first fix on the list before touching any parts."
+    ]
+   ],
+   "safety": ""
+  },
+  {
+   "id": "air",
+   "n": 5,
+   "file": "5-Air-Refill.pdf",
+   "icon": "🫁",
+   "color": "#0f766e",
+   "time": "60 min",
+   "group": "Breathing air",
+   "title": "Air Refill: Compressor, Cascade, Cylinders",
+   "short": "Clean air, good bottle, right pressure, slow fill.",
+   "why": "Somebody is going to breathe what you put in that bottle. And a bad bottle under high pressure can kill the person filling it.",
+   "gear": "Compressor or cascade · fill station · SCBA and escape cylinders · fill log · safety glasses · hearing protection · OUT OF SERVICE tags",
+   "core": [
+    [
+     "Know who can fill",
+     "Only trained, signed-off people fill bottles. Glasses and hearing protection on before anything starts."
+    ],
+    [
+     "Check the compressor",
+     "Reads the maker's placard first. Oil level, belts and guards, hoses, gauges. The CO alarm or high-heat alarm works."
+    ],
+    [
+     "Check the air going in",
+     "Intake is in clean air. No trucks, generators or exhaust nearby. If you can smell it, the compressor can suck it in."
+    ],
+    [
+     "Check the filter tag",
+     "Finds the tag on the compressor with the last change date and signature. Compares the hours to the maker's limit."
+    ],
+    [
+     "Prove the air is good",
+     "Finds the latest air test (at least once a year) and the certificate in the trailer. Can say what Grade D means (chart on the back)."
+    ],
+    [
+     "Inspect the bottle",
+     "Newest hydro date is good. No dents, gouges, burns or loose fibers. Valve and threads are clean. Any doubt: tag it, don't fill it."
+    ],
+    [
+     "Find the right pressure",
+     "Reads the service pressure on that bottle and says it out loud. Never fills past it. Never guesses by looking."
+    ],
+    [
+     "Hook up and fill slow",
+     "Cracks the valve to blow out dirt and water. Connects in the fill station. Lowest cascade bottle first, then the next highest. Warm bottle means too fast."
+    ],
+    [
+     "Let it cool, then top it off",
+     "Waits, checks the gauge again, and brings it back up. Knows a bottle filled hot drops as it cools."
+    ],
+    [
+     "Shut down, bleed, log it",
+     "Closes the supply, then the fill valve, then the bottle. <b>Bleeds the hose before disconnecting.</b> Drains the water and fills out the log."
+    ]
+   ],
+   "safety": "Practice fills only with a Lead or a signed-off filler standing with you."
+  },
+  {
+   "id": "trailer",
+   "n": 6,
+   "file": "6-Trailer-Hookup-Backing.pdf",
+   "icon": "🚚",
+   "color": "#166534",
+   "time": "60 to 90 min",
+   "group": "Driving",
+   "title": "Trailer: Hook It Up, Back It Up",
+   "short": "Match the ball, prove the hitch, back with a spotter.",
+   "why": "Most of what we do on the road has a trailer behind it. This is where a small miss gets somebody else hurt.",
+   "gear": "Truck and trailer · trailer inspection form · tire gauge · wheel chocks · 8 cones · a spotter",
+   "core": [
+    [
+     "Match the ball",
+     "Reads the size stamped on the coupler and on the ball. Same number, or no tow. 2 and 2-5/16 look almost the same."
+    ],
+    [
+     "Set the coupler",
+     "Chocks the trailer. Lines up with a spotter, lowers it all the way, closes the latch, puts the pin in."
+    ],
+    [
+     "Prove it: jack lift test",
+     "Jacks up the tongue. The truck rises and the coupler stays on the ball. Then the jack goes all the way up."
+    ],
+    [
+     "Chains and breakaway",
+     "Chains crossed under the tongue, hooked to the truck, not dragging. Breakaway cable to the truck frame, never to the chains."
+    ],
+    [
+     "Every light, every time",
+     "Plug seated. A second person calls out running lights, brakes, left and right. One light out means it doesn't move."
+    ],
+    [
+     "Walk the 360",
+     "Full lap around the truck and trailer. Tires, lug nuts, spare, doors, load, what's behind and under. Form done before rolling."
+    ],
+    [
+     "Get out and look",
+     "Before backing, gets out and walks it. Looks for people, soft ground, pipes, and lines overhead."
+    ],
+    [
+     "Use one spotter",
+     "Agrees on hand signals first. Window down, radio off. Two short horn blasts, then back. Can't see the spotter: stop."
+    ],
+    [
+     "Back it straight",
+     "Hand at the bottom of the wheel: move it the way you want the trailer to go. Small turns. Stays in the lane for 100 feet."
+    ],
+    [
+     "Back into the spot",
+     "Puts it in the box, no cones touched. Pulls up to fix it as many times as needed. Chocks the wheels before unhooking."
+    ]
+   ],
+   "safety": "Spotter every time. If you can't see your spotter, stop. Nobody stands between the truck and the trailer while it's moving."
+  },
+  {
+   "id": "jsa",
+   "n": 7,
+   "file": "7-JSA.pdf",
+   "icon": "📝",
+   "color": "#7c3aed",
+   "time": "45 min",
+   "group": "Leading the job",
+   "title": "JSA: Write One That Protects People",
+   "short": "Real steps, real hazards, names next to the plan.",
+   "why": "A JSA is the plan for getting everybody home. If it would fit any job, it doesn't protect anyone on this one.",
+   "gear": "Blank JSA · a work order (Lead picks one) · pen · phone with the app",
+   "core": [
+    [
+     "Know when you need one",
+     "Before work starts, every job, every day, on location. Not in the truck on the way. Not after."
+    ],
+    [
+     "Fill in the emergency block",
+     "Exact well name, GPS or nearest crossroads, emergency number, nearest hospital, both muster areas, smoking area."
+    ],
+    [
+     "List the real steps",
+     "Breaks this job into 5 to 8 steps, in order, in plain words. Reads the work order first."
+    ],
+    [
+     "Name the real hazard",
+     "Says what could hurt someone, where, and how. Not \"be careful.\" Not \"slips, trips, falls\" on every line."
+    ],
+    [
+     "Match each hazard to a fix",
+     "Every hazard has something we'll do about it, and the name of who does it."
+    ],
+    [
+     "Write the gas plan",
+     "What gas could be here, what we've read so far, who's on air, where the monitors are. Below grade means the Davit Arm."
+    ],
+    [
+     "Name the jobs",
+     "Who sounds the alarm, who does the headcount, who shuts in the equipment. Walks to both muster areas."
+    ],
+    [
+     "Everybody talks, everybody signs",
+     "Each person adds something, then signs for themselves. The company man signs too. Nobody signs for anyone else."
+    ],
+    [
+     "Stop and change it",
+     "New crew, new equipment, wind shift, new step: stop, add it, talk about it, sign again."
+    ],
+    [
+     "Send it right",
+     "Clear photo of every page, taken that day, uploaded that day."
+    ]
+   ],
+   "safety": ""
+  },
+  {
+   "id": "talk",
+   "n": 8,
+   "file": "8-Safety-Meeting-Speaking.pdf",
+   "icon": "🎤",
+   "color": "#2E75B6",
+   "time": "30 to 45 min",
+   "group": "Leading the job",
+   "title": "Speak Up: Lead a Safety Meeting",
+   "short": "One point, loud and clear, and get them talking.",
+   "why": "When you lead the meeting well, people listen when it counts. Nobody is born good at this. It takes reps.",
+   "gear": "A JSA · the talk card on the back · a phone timer · two or more people to listen",
+   "core": [
+    [
+     "Pick one point",
+     "Can say the main point in one sentence before starting. If they remember one thing, this is it."
+    ],
+    [
+     "Set the group",
+     "Gets everyone close, away from the noise, in a half circle. Puts the sun in your eyes, not theirs. Phones away."
+    ],
+    [
+     "Start with what saves a life",
+     "Where we are, the emergency number, both muster areas, which way the wind is blowing. First 30 seconds."
+    ],
+    [
+     "Be heard",
+     "Loud enough for the back row. Slow. Looks at people, not the paper."
+    ],
+    [
+     "Use a real story",
+     "Something that happened to us, this week or this year. What happened, what we learned. No blame."
+    ],
+    [
+     "Ask, then wait",
+     "Asks a question that can't be answered yes or no. Waits a full five seconds. Calls on people by name."
+    ],
+    [
+     "Give them stop work",
+     "Says it out loud and means it: anyone here can stop this job, and I'll thank you for it."
+    ],
+    [
+     "Check that they got it",
+     "Has someone say the plan back. If English isn't their first language, makes sure it gets said in theirs."
+    ],
+    [
+     "Finish strong",
+     "Ends with one thing everyone will do today. Done in 5 minutes or less."
+    ]
+   ],
+   "safety": ""
+  }
+ ],
+ "path": [
+  {
+   "label": "First standby days",
+   "n": [
+    1,
+    2,
+    7
+   ]
+  },
+  {
+   "label": "Next",
+   "n": [
+    6,
+    8,
+    5
+   ]
+  },
+  {
+   "label": "Then",
+   "n": [
+    3,
+    4
+   ]
+  }
+ ]
+}
