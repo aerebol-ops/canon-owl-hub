@@ -1,65 +1,73 @@
 {
-  "reportDate": "12/11",
-  "received": "2026-12-11T11:58",
-  "subject": "GPS Health report 12/11 vs prior reports: 5 flagged (up from 4); 607 and 501 cleared, zero low battery; 139 no GPS 20 days, 134 back (8th time), unnamed gateway in Wood Co",
-  "summary": "Robyn's 12/11 report flags 5 trailers, up from 4 on 12/4. The biggest improvement: 607 is finally off the list after 4 frozen reports and 21 days dark, and 501 (dark on a low battery last week) is off too. For the first time since tracking began, no unit is flagged for low battery. Neither battery change has been confirmed, so we still need who and when. The biggest concern is 139: 3rd straight report, no GPS fix for 20 days at the Andrews yard while connecting every day. Nothing has changed since the 12/4 action. 134 is back for the 8th time in 11 reports. It reached the network this morning but has not checked in with data since 12/6, which points to the gateway itself. A gateway with no trailer name and no region tag (serial GFGD-B33-KJ5) has appeared in Wood Co. It may be one of the new trailers, 610 or 611, but that is not confirmed.",
+  "reportDate": "12/18",
+  "received": "2026-12-18T09:52",
+  "subject": "GPS Health report 12/18 vs prior reports: 3 flagged (ties lowest); 139 cleared after 20+ days no GPS; 134 back at Andrews yard (9 of 12), 142 back in Bowie Co, untagged 602 new",
+  "summary": "Robyn's 12/18 report flags 3 trailers, down from 5 on 12/11. The biggest improvement is 139. It is off the list after 3 straight reports and 20+ days with no GPS at the Andrews yard, a day or two before it would have hit 30 days. 138, 504 and the unnamed gateway GFGD-B33-KJ5 also cleared. There are no low-battery flags for the 2nd week running and nothing dark 30+ days. The biggest concern is 134. It is back for the 9th time in 12 reports and is now sitting at our own Andrews yard. Its gateway swap has been open since 10/9, and it is now in the easiest place to do it. 602 is new: dark 5 days at the same yard, with no region tag. 142 is back in Bowie Co. It shows the same symptom 134 had last week: it reaches the network but hasn't sent data since 12/11.",
   "flagged": 3,
   "units": [
     {
-      "trailer": "139",
-      "tag": "WTX",
-      "issue": "No GPS signal since 11/20 7:36 PM",
-      "days": "20",
-      "location": "2060 SE 5501, 7.3 mi E of Andrews, TX (Andrews yard); last connected 12/11 6:23 AM",
-      "battery": "OK, 5.09V, 12.25 C",
-      "checkin": "12/10 (still connecting; 1/4 VzW)"
-    },
-    {
-      "trailer": "138",
+      "trailer": "142",
       "tag": "ETX",
-      "issue": "No GPS signal since 12/10 9:55 AM",
-      "days": "1",
-      "location": "1031 W Commerce St, Fairfield, TX; last connected 12/11 8:26 AM",
-      "battery": "OK, 5.06V, 2.12 C",
-      "checkin": "12/11 (still connecting; 2/4 AT&T)"
+      "issue": "Not detected since 12/13 12:06 AM",
+      "days": "5",
+      "location": "19.9 mi W of Wake Village, Bowie Co., TX; last connected 12/17 1:10 AM",
+      "battery": "OK, 5.06V, -1.56 C",
+      "checkin": "12/11 (reaches the network but no data for 7 days; cell connectivity blank)"
     },
     {
-      "trailer": "504",
+      "trailer": "602",
+      "tag": "none",
+      "issue": "Not detected since 12/13 8:03 AM",
+      "days": "5",
+      "location": "2060 SE 5501, 7.3 mi E of Andrews (Andrews yard); last connected 12/12 6:05 AM",
+      "battery": "OK per Samsara, but 4.10V, 4.38 C",
+      "checkin": "12/12 (2/4 VzW)"
+    },
+    {
+      "trailer": "134",
       "tag": "WTX",
-      "issue": "Not detected since 12/10 3:49 PM",
-      "days": "Under 1",
-      "location": "Ringo Road, 45.5 mi SSE of Midland, Reagan Co., TX; last connected 12/10 2:58 PM",
-      "battery": "OK, 4.83V, 13.62 C",
-      "checkin": "12/9 (1/4 VzW)"
+      "issue": "Not detected and No GPS signal since 12/16 5:17 PM",
+      "days": "1",
+      "location": "2074 SE 5501, 7.3 mi E of Andrews (Andrews yard); last connected 12/18 5:13 AM",
+      "battery": "OK, 5.22V, 16.19 C",
+      "checkin": "12/15 (2/4 VzW)"
     }
   ],
   "trend": {
     "dates": [
-      "10/30",
-      "11/6",
       "11/13",
       "11/20",
       "11/30",
       "12/4",
-      "12/11"
+      "12/11",
+      "12/18"
     ],
     "rows": [
       {
         "m": "Units flagged",
         "vals": [
-          "4",
-          "8",
           "3",
           "6",
           "7",
           "4",
-          "5"
+          "5",
+          "3"
+        ]
+      },
+      {
+        "m": "Longest current outage",
+        "vals": [
+          "8 days",
+          "7 days",
+          "17 days",
+          "21 days",
+          "20 days",
+          "5 days"
         ]
       },
       {
         "m": "Dark 30+ days",
         "vals": [
-          "0",
           "0",
           "0",
           "0",
@@ -72,45 +80,79 @@
         "m": "Low battery",
         "vals": [
           "1",
-          "2",
-          "1",
           "1",
           "1",
           "2",
-          "0"
+          "0",
+          "0 (602 borderline at 4.10V)"
         ]
       },
       {
         "m": "ETX / WTX by location",
         "vals": [
-          "1 / 3",
-          "5 / 3",
           "1 / 2",
           "1 / 5",
           "4 / 3",
           "1 / 3",
-          "2 / 3"
+          "2 / 3",
+          "1 / 2"
         ]
       }
     ]
   },
   "improvements": [
-    "607 is off the list after 4 frozen reports, a day before it would have been dark 30 days.",
-    "501 is off a week after going dark on a low battery, a much faster turnaround than 607.",
-    "No low-battery units on the report for the first time since tracking began.",
-    "Nothing dark 30+ days for the 8th straight report.",
-    "142 recovered on its own as expected."
+    "3 flagged, tied for the lowest count since tracking started (11/13).",
+    "139 is off before reaching 30 days without GPS, after 3 straight reports at the Andrews yard.",
+    "Longest outage down from 20 days to 5.",
+    "No low-battery flags for the 2nd straight week, and nothing dark 30+ days for the 9th straight report.",
+    "504 recovered on its own again, and the unnamed Wood Co. gateway dropped off."
   ],
   "concerns": [
-    "139: 20 days without GPS at the Andrews yard over 3 straight reports, while connecting daily. The batteries and cell link work; something about how or where it sits is blocking GPS. Nothing changed after last week's action, and the Andrews yard has now had a fault on 3 straight reports.",
-    "134 is back (8 of 11 reports) and showing a clear hardware symptom: it connected this morning but has not reported data since 12/6. Its earlier disappearances from the list were not fixes. The gateway swap first raised on 10/9 has never been confirmed.",
-    "An unnamed, untagged gateway is in the fleet. If it belongs to 610 or 611, those trailers are in service without being set up in Samsara, and nobody would know which trailer to go find from Robyn's report.",
-    "138, 6th episode. It has moved out of the Leon Co. dead zone and is still failing, now at the Fairfield W Commerce St site. Coverage alone no longer explains its pattern.",
-    "No field replies on GPS since Jimmy's 11/20 note on 138. The 607 and 501 fixes (if that is what happened) were not reported back."
+    "134 is the most persistent problem unit: 9 of 12 reports. Twice in a row it has shown a hardware fault pattern (it connects but doesn't report data). The gateway swap, open since 10/9, has never been confirmed. It is at the Andrews yard now. If it leaves on a job before it's swapped, the cycle repeats.",
+    "The Andrews yard has had a fault on 4 straight reports (11/30 to 12/18): 139, then 134 and 602 this week, all at SE 5501. 602 sits at the same address (2060) where 139 had no GPS for 20 days. That points to a parking spot or mounting practice at that yard, not just individual units.",
+    "Untagged and unnamed units keep showing up. 602 has no region tag this week. Last week GFGD-B33-KJ5 had no name or tag, and it is still unidentified. 605, 606, 607 and 608 still carry the wrong ETX tag. Robyn's report can't route these to the right crew.",
+    "Cold is now a factor. 142 read -1.56 C and 602 read 4.38 C. Cold lowers battery voltage, so borderline units like 602 can tip from OK to dead overnight. Expect more low-battery and dropout flags through January.",
+    "No field replies on GPS since Jimmy's 11/20 note on 138. 139, 607 and 501 all appear to have been fixed, and nobody has said who did it or when."
   ],
-  "actions": [],
+  "actions": [
+    {
+      "trailer": "134",
+      "action": "Swap the gateway now, while it is at the Andrews yard (2074 SE 5501). It's on 9 of 12 reports and has connected without sending data 2 weeks running.",
+      "since": "10/9",
+      "followup": false,
+      "p": 1
+    },
+    {
+      "trailer": "602",
+      "action": "Replace the batteries at the Andrews yard (2060 SE 5501). It's at 4.10V in the cold and not reaching the network. Park it in open sky. Tag it WTX in Samsara.",
+      "since": "New 12/18",
+      "followup": false,
+      "p": 2
+    },
+    {
+      "trailer": "142",
+      "action": "Locate it (Bowie Co., W of Wake Village). Hardware check or swap at the next yard visit: it connects but has sent no data since 12/11, and this is a repeat appearance.",
+      "since": "12/4",
+      "followup": false,
+      "p": 3
+    },
+    {
+      "trailer": "GFGD-B33-KJ5",
+      "action": "Identify which trailer this gateway is on, then name and tag it in Samsara. Check whether it is on 610 or 611. It's off the list, but still unidentified.",
+      "since": "12/11",
+      "followup": false,
+      "p": 4
+    },
+    {
+      "trailer": "138",
+      "action": "Hardware check or swap (6 episodes since 10/29). It's off the list this week, but that isn't a fix.",
+      "since": "11/4",
+      "followup": false,
+      "p": 5
+    }
+  ],
   "note": "Samsara GPS tracker health on Canon trailers, from Matt Croom's weekly report.",
   "ingested": {
-    "folder": "2026-12-11_1158_43Y9sAAA"
+    "folder": "2026-12-18_0952_9WFVhAAA"
   }
 }
