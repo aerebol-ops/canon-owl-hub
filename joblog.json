@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-15",
-   "forms": 5,
-   "jobs": 3,
-   "flags": 0,
-   "AGT": 3,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-16",
    "forms": 24,
@@ -1821,39 +1811,6 @@
    "cm": "",
    "note": "Job went great did our test crew worked in a safe manner",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-15",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MIDKIFF UNIT 102H",
-   "crew": "Jordan Lemmons / Joseph Popillion 1099",
-   "cm": "Wade Russom",
-   "note": "We tested 0s and let the crew begin working",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-15",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK B-17B 8H",
-   "crew": "Brianda Sandoval / Robbie Henigan 1099",
-   "cm": "Jeff Jones",
-   "note": "the crew had to blow down",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-15",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK A-5D 4H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]

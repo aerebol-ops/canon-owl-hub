@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "scope": "Dropbox '- OWL' exports \u2014 OWL, JSA, 4-gas, location sign, ticket auditable; benzene/atmospheric/permits/tubes/names need the full packet feed",
  "jobs": [
   {
@@ -3305,72 +3305,6 @@
    "techs": "JEREMY NORRIS / MICHAEL JOBE",
    "sched": "11/16/26 8:00 AM",
    "late_min": 12,
-   "missing": [],
-   "complete": true
-  },
-  {
-   "date": "2026-11-15",
-   "well": "MIDKIFF UNIT 102H",
-   "category": "AGT",
-   "forms": 2,
-   "checks": {
-    "owl": true,
-    "jsa": true,
-    "gas4": true,
-    "sign": true,
-    "ticket": true
-   },
-   "board": true,
-   "ticket": "102964",
-   "bnz": "3",
-   "at": "603",
-   "techs": "JORDAN LEMMONS / Joseph Popillion 1099",
-   "sched": "11/15/2026 9:00 AM",
-   "late_min": -15,
-   "missing": [],
-   "complete": true
-  },
-  {
-   "date": "2026-11-15",
-   "well": "BROOK B-17B 8H",
-   "category": "AGT",
-   "forms": 1,
-   "checks": {
-    "owl": true,
-    "jsa": true,
-    "gas4": true,
-    "sign": true,
-    "ticket": true
-   },
-   "board": true,
-   "ticket": "102963",
-   "bnz": "2",
-   "at": "602",
-   "techs": "BRIANDA SANDOVAL / Robbie Henigan 1099",
-   "sched": "11/15/2026 10:00 AM",
-   "late_min": 149,
-   "missing": [],
-   "complete": true
-  },
-  {
-   "date": "2026-11-15",
-   "well": "BROOK A-5D 4H",
-   "category": "AGT",
-   "forms": 2,
-   "checks": {
-    "owl": true,
-    "jsa": true,
-    "gas4": true,
-    "sign": true,
-    "ticket": true
-   },
-   "board": true,
-   "ticket": "102962",
-   "bnz": "2",
-   "at": "602",
-   "techs": "BRIANDA SANDOVAL / Robbie Henigan 1099",
-   "sched": "11/15/2026 9:00 AM",
-   "late_min": -41,
    "missing": [],
    "complete": true
   }
