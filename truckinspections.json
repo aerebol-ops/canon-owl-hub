@@ -2,7 +2,7 @@
   "generated": "2026-12-21",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (182 PDFs, 102 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (184 PDFs, 103 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-21",
     "end": "2026-12-27"
@@ -543,6 +543,10 @@
       "vehicle": "2026 RAM 2500",
       "since": null,
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-21",
+          "failed": []
+        },
         "2026-12-14": {
           "date": "2026-12-16",
           "failed": []
@@ -556,14 +560,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-16",
-      "daysSince": 5,
+      "lastInspected": "2026-12-21",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
-      "status": "hold"
+      "inspections30d": 4,
+      "status": "submitted"
     },
     {
       "unit": 14,
@@ -691,6 +695,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Michael Hutt",
+      "key": "MICHAEL HUTT",
+      "date": "2026-12-21",
+      "time": "13:18",
+      "submitted": "2026-12-21 13:22",
+      "submitDelayMin": 4,
+      "location": "New Boston",
+      "address": "Unnamed Road, New Boston, TX 75570",
+      "mileage": 26042,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.21.2026_13.21.pdf",
+      "unit": 11,
+      "div": "ETX"
+    },
     {
       "driver": "Dawson Drake",
       "key": "DAWSON DRAKE",
@@ -2735,7 +2757,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 83,
+    "inspections": 84,
     "drivers": 18,
     "withFailure": 39,
     "failedItems": 64,
