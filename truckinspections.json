@@ -2,7 +2,7 @@
   "generated": "2026-12-21",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (170 PDFs, 100 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (172 PDFs, 102 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-21",
     "end": "2026-12-27"
@@ -223,6 +223,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-21",
+          "failed": []
+        },
         "2026-12-07": {
           "date": "2026-12-13",
           "failed": []
@@ -232,14 +236,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-13",
-      "daysSince": 8,
+      "lastInspected": "2026-12-21",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 4,
-      "status": "hold"
+      "inspections30d": 5,
+      "status": "submitted"
     },
     {
       "unit": 17,
@@ -392,6 +396,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-21",
+          "failed": []
+        },
         "2026-12-07": {
           "date": "2026-12-13",
           "failed": [
@@ -405,16 +413,14 @@
           ]
         }
       },
-      "lastInspected": "2026-12-13",
-      "daysSince": 8,
-      "lastFailed": [
-        "Headlights out"
-      ],
+      "lastInspected": "2026-12-21",
+      "daysSince": 0,
+      "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 6,
-      "status": "hold"
+      "inspections30d": 7,
+      "status": "submitted"
     },
     {
       "unit": 6,
@@ -685,6 +691,42 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Dawson Drake",
+      "key": "DAWSON DRAKE",
+      "date": "2026-12-21",
+      "time": "06:14",
+      "submitted": "2026-12-21 06:18",
+      "submitDelayMin": 4,
+      "location": "Andrews",
+      "address": "200, E Broadway, Andrews, Texas 79714",
+      "mileage": 43732,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.21.2026_06.17.pdf",
+      "unit": 15,
+      "div": "WTX"
+    },
+    {
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "date": "2026-12-21",
+      "time": "04:33",
+      "submitted": "2026-12-21 04:35",
+      "submitDelayMin": 2,
+      "location": "Midland",
+      "address": "1213 Moran St, Midland, TX 79701",
+      "mileage": 24635,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.21.2026_04.35.pdf",
+      "unit": 20,
+      "div": "WTX"
+    },
     {
       "driver": "Stefanie Kirschke",
       "key": "STEFANIE KIRSCHKE",
@@ -2693,7 +2735,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 81,
+    "inspections": 83,
     "drivers": 18,
     "withFailure": 39,
     "failedItems": 64,
