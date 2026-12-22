@@ -2,7 +2,7 @@
   "generated": "2026-12-22",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (184 PDFs, 103 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (186 PDFs, 104 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-21",
     "end": "2026-12-27"
@@ -520,19 +520,29 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-22",
+          "failed": [
+            "Body damage",
+            "Windshield cracked"
+          ]
+        },
         "2026-11-30": {
           "date": "2026-12-04",
           "failed": []
         }
       },
-      "lastInspected": "2026-12-04",
-      "daysSince": 18,
-      "lastFailed": [],
+      "lastInspected": "2026-12-22",
+      "daysSince": 0,
+      "lastFailed": [
+        "Body damage",
+        "Windshield cracked"
+      ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 2,
-      "status": "hold"
+      "inspections30d": 3,
+      "status": "submitted"
     },
     {
       "unit": 11,
@@ -695,6 +705,27 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Jimmy White",
+      "key": "JIMMY WHITE",
+      "date": "2026-12-22",
+      "time": "11:01",
+      "submitted": "2026-12-22 11:08",
+      "submitDelayMin": 7,
+      "location": "Daingerfield",
+      "address": "607, Linda Drive, Daingerfield, Texas 75638",
+      "mileage": 37692,
+      "failed": [
+        "Body damage",
+        "Windshield cracked"
+      ],
+      "answered": 14,
+      "damageNote": "Windshield chipped, filled in a safelite window in Andrews. Don’t remember the date it happened. Notes: Hit by a rock on Hwy 79 on Friday 12/18. Notes: Mirror also hit by a rock on Friday 12/18 by a rock on Hwy 79 Notes: Damages are in pictures above the other how, why, and where it happen.",
+      "damagePhotos": 2,
+      "file": "Truck Inspection Form-12.22.2026_11.08.pdf",
+      "unit": 10,
+      "div": "ETX"
+    },
     {
       "driver": "Michael Hutt",
       "key": "MICHAEL HUTT",
@@ -2757,10 +2788,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 84,
+    "inspections": 85,
     "drivers": 18,
-    "withFailure": 39,
-    "failedItems": 64,
+    "withFailure": 40,
+    "failedItems": 66,
     "trucksInspected": 17,
     "trucksAssigned": 17,
     "fullWeeks": 2,
@@ -2774,14 +2805,14 @@
       },
       {
         "item": "Windshield cracked",
-        "n": 13
-      },
-      {
-        "item": "Tires under-inflated",
-        "n": 9
+        "n": 14
       },
       {
         "item": "Body damage",
+        "n": 10
+      },
+      {
+        "item": "Tires under-inflated",
         "n": 9
       },
       {
