@@ -2,7 +2,7 @@
   "generated": "2026-12-22",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (186 PDFs, 104 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (188 PDFs, 105 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-21",
     "end": "2026-12-27"
@@ -431,6 +431,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-22",
+          "failed": []
+        },
         "2026-12-07": {
           "date": "2026-12-07",
           "failed": []
@@ -448,14 +452,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-07",
-      "daysSince": 15,
+      "lastInspected": "2026-12-22",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
-      "status": "hold"
+      "inspections30d": 4,
+      "status": "submitted"
     },
     {
       "unit": 7,
@@ -705,6 +709,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "date": "2026-12-22",
+      "time": "14:36",
+      "submitted": "2026-12-22 14:39",
+      "submitDelayMin": 3,
+      "location": "50, Stamps, AR 71860",
+      "address": "2613-2633 Columbia Rd 50, Stamps, AR 71860",
+      "mileage": 16349,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "Still the scratches on the plastic on top on the tailgate",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.22.2026_14.38.pdf",
+      "unit": 6,
+      "div": "ETX"
+    },
     {
       "driver": "Jimmy White",
       "key": "JIMMY WHITE",
@@ -2788,7 +2810,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 85,
+    "inspections": 86,
     "drivers": 18,
     "withFailure": 40,
     "failedItems": 66,

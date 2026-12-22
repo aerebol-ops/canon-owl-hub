@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-16",
-   "forms": 24,
-   "jobs": 12,
-   "flags": 1,
-   "AGT": 12,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-17",
    "forms": 24,
@@ -1679,138 +1669,6 @@
    "cm": "",
    "note": "",
    "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHULL CRAWFORD 15OO 115H",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "Shelly Thiel",
-   "note": "Great communication and stop work authority used for the job crew didn't fe",
-   "psms": "Atmospheric Monitoring",
-   "flag": true
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Robbie 17A-8 4215H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MO-MC 1H 8H",
-   "crew": "Andrew Bailey / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "Safety meeting was held and job scope was discussed",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MCMASTER 04",
-   "crew": "Hayden Haugh 1099 / Robbie Henigan 1099",
-   "cm": "Waco Richards",
-   "note": "Crew did great job, work efficiently with great communication",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MABEE FOUNDATION #8",
-   "crew": "Andrew Bailey / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "MT held brief safety meeting before beginning work",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "HANCOCK A #1",
-   "crew": "Humberto Salazar / Trevor Mckenzie 1099",
-   "cm": "Foreman_East Ops 8",
-   "note": "All safety steps utilized",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ELKIN ESTES 34K 11H",
-   "crew": "Tyrell Sanders / Bobby Galindo 1099",
-   "cm": "Shelly Thiel",
-   "note": "Atmospheric Monitoring \u2014 Tyrell Sanders / Bobby Galindo 1099",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DRIVER 4C-W 3-46C 3H",
-   "crew": "Larry Jaramillo / Gael \"Antonio\" Avila 1099",
-   "cm": "Tim Blackwell",
-   "note": "Pretty essay job, great communication and great team at this job",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DL HUTT C #82",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Joshua Hrabovsky",
-   "note": "Held SAFETY meeting discussed job scope set up exclusion zone started pumpi",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CRAWFORD 27F 106H",
-   "crew": "Bryan Medlin / Joseph Popillion 1099",
-   "cm": "Shelly Thiel",
-   "note": "Best crew I've ever worked with very good communication hand signals LSRAs",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOKS CRESPI 30K 11H",
-   "crew": "Tyrell Sanders / Bobby Galindo 1099",
-   "cm": "Shelly Thiel",
-   "note": "Operational Discipline \u2014 Tyrell Sanders / Bobby Galindo 1099",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-16",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK N-13EN 214H",
-   "crew": "Jeremy Norris / Michael Jobe",
-   "cm": "",
-   "note": "Job went great did our test crew worked in a safe manner",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]
