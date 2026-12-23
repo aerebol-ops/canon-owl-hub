@@ -3,10 +3,10 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 105,
-  "weekForms": 113,
+  "weekJobs": 125,
+  "weekForms": 141,
   "weekFlagRate": 1,
-  "weekWells": 97,
+  "weekWells": 113,
   "weekCrews": 29
  },
  "days": [
@@ -329,10 +329,240 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-22",
+   "forms": 28,
+   "jobs": 20,
+   "flags": 0,
+   "AGT": 20,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Windham 7 7: 1222026",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "WINDHAM 7 7",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Parks 5, 9",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Parks 5 #10",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "Used scba for initial and first break",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Parks 25 #4",
+   "crew": "Baldemar Bracamontes",
+   "cm": "",
+   "note": "Had our pretask meeting outlining all LSRA's associated with the disconnect",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Nobles unit 2836SH",
+   "crew": "Robert King",
+   "cm": "Foreman_West Ops 5",
+   "note": "Connected to wellhead and bled down pressure",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Nobles 2931SH",
+   "crew": "Luis Zarate",
+   "cm": "Foreman_West Ops 5",
+   "note": "Crew connected open top to the surface casing valve to bleed down pressure",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Nobles 2836SH",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "Crew connected to surface and intermediate casing valves to blow both of th",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Horlscher HW 1",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "Good concentration on task at hand",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "HOELSCHER H W 1",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Guitar 5 #1",
+   "crew": "Otibio Jones",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Epley Martin 31H 108H",
+   "crew": "Gael Antonio Avila",
+   "cm": "Foreman_East Ops 3",
+   "note": "Same crew same work essay",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Cross Hull35D 104H",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Cross Hull 35D 104H",
+   "crew": "Otibio Jones",
+   "cm": "Foreman_East Ops 1",
+   "note": "Safety meeting prior to starting work",
+   "psms": "Mobile Equipment",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Ashley pribyla 29B",
+   "crew": "Gael Antonio Avila",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Ashley Pribyla 29B 2H",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Angel Frazier",
+   "crew": "Jerry Gonzales",
+   "cm": "Foreman_East Ops 1",
+   "note": "Conversation reconnect",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Joseph Popillion",
+   "crew": "Joseph Popillion",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Bryan Medlin",
+   "crew": "Bryan Medlin",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-22",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Baldemar Bracamontes",
+   "crew": "Baldemar Bracamontes",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-21",
    "category": "AGT",

@@ -16,7 +16,115 @@
   "openingWhy": "Our film room is seven hundred OWL forms of what the field actually did. Our weight room is the morning cal, the LMRA, the trailer check. Champions in this trade are built in the same boring rooms as champions anywhere — daily, unglamorous, non-negotiable.",
   "formCounts": [],
   "leadershipThought": "The attendant's job is the hardest job on a confined space entry. Make sure your people know exactly what it requires — before anyone goes in.",
-  "yesterdaysJobs": null,
+  "yesterdaysJobs": {
+    "date": "2026-12-22",
+    "label": "Tuesday, December 22",
+    "count": 12,
+    "flags": 1,
+    "groups": [
+      {
+        "category": "AGT",
+        "jobs": [
+          {
+            "well": "Nobles unit 2836SH",
+            "jobType": "Nobles unit 2836SH",
+            "crew": "Robert King",
+            "cm": "Foreman_West Ops 5",
+            "note": "Connected to wellhead and bled down pressure",
+            "flag": false
+          },
+          {
+            "well": "Angel Frazier",
+            "jobType": "Angel Frazier",
+            "crew": "Jerry Gonzales",
+            "cm": "Foreman_East Ops 1",
+            "note": "Conversation reconnect",
+            "flag": false
+          },
+          {
+            "well": "Parks 25, #4",
+            "jobType": "Parks 25, #4",
+            "crew": "Larry Jaramillo",
+            "cm": "",
+            "note": "Crew and myself utilized the SCBA's during initial testing and First break",
+            "flag": false
+          },
+          {
+            "well": "Nobles 2931SH",
+            "jobType": "Nobles 2931SH",
+            "crew": "Luis Zarate",
+            "cm": "Foreman_West Ops 5",
+            "note": "Crew connected open top to the surface casing valve to bleed down pressure",
+            "flag": false
+          },
+          {
+            "well": "Nobles 2836SH",
+            "jobType": "Nobles 2836SH",
+            "crew": "Luis Zarate",
+            "cm": "",
+            "note": "Crew connected to surface and intermediate casing valves to blow both of th",
+            "flag": false
+          },
+          {
+            "well": "Horlscher HW 1",
+            "jobType": "Horlscher HW 1",
+            "crew": "William Jimmy Cooper",
+            "cm": "",
+            "note": "Good concentration on task at hand",
+            "flag": false
+          },
+          {
+            "well": "Parks 25 #4",
+            "jobType": "Parks 25 #4",
+            "crew": "Baldemar Bracamontes",
+            "cm": "",
+            "note": "Had our pretask meeting outlining all LSRA's associated with the disconnect",
+            "flag": false
+          },
+          {
+            "well": "Nobles 2931SH",
+            "jobType": "Nobles 2931SH",
+            "crew": "Robert King",
+            "cm": "Foreman_West Ops 5",
+            "note": "Hooked up to well head to bleed down pressure",
+            "flag": false
+          },
+          {
+            "well": "Cross Hull 35D 104H",
+            "jobType": "Cross Hull 35D 104H",
+            "crew": "Otibio Jones",
+            "cm": "Foreman_East Ops 1",
+            "note": "Safety meeting prior to starting work",
+            "flag": false
+          },
+          {
+            "well": "Epley Martin 31H 108H",
+            "jobType": "Epley Martin 31H 108H",
+            "crew": "Gael Antonio Avila",
+            "cm": "Foreman_East Ops 3",
+            "note": "Same crew same work essay",
+            "flag": false
+          },
+          {
+            "well": "",
+            "jobType": "",
+            "crew": "Bryan Medlin",
+            "cm": "",
+            "note": "The check valve on the SWD had to be replaced",
+            "flag": true
+          },
+          {
+            "well": "Parks 5, #10",
+            "jobType": "Parks 5, #10",
+            "crew": "Larry Jaramillo",
+            "cm": "",
+            "note": "Used scba for initial and first break",
+            "flag": false
+          }
+        ]
+      }
+    ]
+  },
   "formReview": {
     "date": "2026-12-22",
     "label": "Tuesday 12/22",
@@ -43,7 +151,7 @@
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
-  "exxonMoments": "<strong>Wellhead disconnected</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Nathan Contreras / Tyrell Sanders]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span><br><br><strong>On 11/04/2026 I Bryan Medlin was assigned to the well site listed above we</strong> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Double check the straps on the SCBA to make sure they are fully extended for the next person.</span><br><br><strong>The crew followed all safety procedures, maintained communication, and rema</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Stefanie Kirschke / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Continue reinforcing hazard awareness, following LSRAs, and maintaining continuous atmospheric monitoring to ensure the safety of all personnel during future operations.</span><br><br><strong>Arrived at 7:30 waited for the permit to go live broke containment at 9:40</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Bryan Medlin / Barthol \"Bj\" Caesar 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Everyone communicated well with each other the job went well.</span><br><br><strong>The crew reviewed the job hazards beforehand and verified atmospheric condi</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Nathan Contreras / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Continue conducting pre-job safety meetings, completing atmospheric testing before starting work, and maintaining clear communication throughout the job to ensure a safe working environment.</span>",
+  "exxonMoments": "<strong>Had our pretask meeting outlining all LSRA's associated with the disconnect</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Baldemar Bracamontes]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>All LSRA's associated with the task were used properly while using proper hold points.</span><br><br><strong>Disconnected the well and tested the area got 0s and got some benzene of 0</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Jordan Lemmons]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Job went well with no accidents and everyone finished safely.</span><br><br><strong>proper procedure when disconnecting the flowline from the wellhead</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Otibio Jones]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Be aware of each others time and make sure everyone is where they are supposed to be when the job is scheduled to begin.</span><br><br><strong>Commutation when the guy spoke up saying he started to feel dizzy and light</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Dawson Drake]</span> <span style='font-size:12px;color:#666;'>(Confined Space Entry)</span><br><span style='font-size:13px;'>Making sure to tell the crews to speak up about and smells or dizziness/ light headed.</span><br><br><strong>A disconnect on below grade</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Dawson Drake]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span>",
   "fieldNews": [
     {
       "type": "good",
@@ -65,72 +173,30 @@
     },
     {
       "type": "good",
-      "week": 27,
-      "level": null,
-      "curated": true,
-      "headline": "Introducing the Tech Competency Program",
-      "detail": "This week we built a learning program for standby days in the shop. It starts with 8 core skills: BW MicroClip, RKI GX-3R, Redline Wireless, Otis Wireless, Air Refill, Trailer, JSA and Speak Up. Each one is a printable sheet with 5 to 10 core things. Your Lead assigns it, and you get signed off in three steps: watch it, do it, teach it. It grows into 2027 with more skills, starting with electronics and gas detection. Your part: ask for a sheet on your next standby day, and once you're signed off, teach it to someone else. Find it on the Shop Training tab. Let's keep getting better.",
-      "psms": "Training · Competency"
+      "headline": "Otibio Jones — Attending morning safety meeting with MT and crew",
+      "detail": "Be more aware of movements of workers in confined spaces.",
+      "psms": "Confined Space Entry",
+      "level": "duck"
     },
     {
       "type": "good",
-      "week": 27,
-      "level": null,
-      "curated": true,
-      "headline": "Truck forms are due Sunday: let's get all 17",
-      "detail": "In mid-November 3 of 17 trucks had a weekly inspection. The first week of December it was 16, and last week 13. We know how to do this, so let's get all 17 in by Sunday, 12/20. Found something? Add a note and a photo, and tell your lead. And when we leave the shop: 2 minutes apart at the gate, 1 mile apart on the road, all lights on, phone down. That's what professionals in the details looks like.",
-      "psms": "Driving · Journey Management"
+      "headline": "Robert King — Connected to wellhead and bled down pressure",
+      "detail": "Job scope went according to plan with no issues.",
+      "psms": "Operational Discipline",
+      "level": null
     },
     {
       "type": "good",
-      "week": 27,
-      "level": null,
-      "curated": true,
-      "headline": "Great fix, Alex: getting an Otis monitor right for Fasken",
-      "detail": "Alex worked through an Otis gas monitor and got it right before it deployed to Fasken. That's the other side of what we do. A fully rounded gas professional understands the electronics: how the sensor, the signal, the monitor and the alarm connect, and how to fix it when one link breaks. Exxon maintenance is gas logging and detection, and there's a whole world built around it. In 2027 we'll have training on this. Start now: ask Alex how the fix went, and pick one skill to sharpen: understanding, connecting or fixing.",
-      "psms": "Operational Discipline"
+      "headline": "Humberto Marquez-Salazar — No hazards , crew worked safely to complete task , used the right tools for",
+      "detail": "Forklift operator use a flagger always. No near misses.",
+      "psms": "Mobile Equipment",
+      "level": null
     },
     {
       "type": "good",
-      "week": 27,
-      "level": null,
-      "curated": true,
-      "headline": "January to now: professionals in the details",
-      "detail": "In January we got 80% of day forms done and 70% of trailer inspections. This December so far: 97% and 98%. Crew members with a clean month went from 37 of 67 to 61 of 73. Last week was the cleanest of the last three, with trailer inspections 59 of 59. Matt's reviews now check the hydro date and pressure on every charged bottle, and most of our forms pass. That's what professionals in the details looks like. Next detail: every photo taken today, on that location. Proud of this team.",
-      "psms": "Operational Discipline"
-    },
-    {
-      "type": "good",
-      "week": 26,
-      "level": null,
-      "curated": true,
-      "headline": "Exxon week, done right: the wins, and the blessing of being consistent",
-      "detail": "Cleanest week of the last three: misses down from 15 to 11, night forms up 11 points to 87.5%, trailer inspections 59 of 59, and zero misses on 127 job-days on our XTO and Exxon work. Comstock went from 4 misses to 0. Perfect weeks: Luis Zarate, Otibio Jones, Josh Blassingame, Larry Taylor, Marcos Morales, Bobby Fleming, Ralph Forbes and Michael Hutt. That consistency is the blessing: the call back from the customer, steady work in December, a crew you can count on, and everyone home every night. Thank you. Have a great weekend.",
-      "psms": "Operational Discipline"
-    },
-    {
-      "type": "good",
-      "week": 26,
-      "level": null,
-      "curated": true,
-      "headline": "Exxon is on location this week: let's give them a great showing",
-      "detail": "We've written 3,867 O.W.L forms on Exxon jobs this year. This week they see it in person. Dial in the little things: FR on, bottles full, hydro and calibration in date, mask bags current, trailer lights and chain hooks good, JSA signed by everyone. Walk up and introduce yourself first. Check your partner's gear, send your crew a good-luck text, and let's show them how Canon runs a location.",
-      "psms": "OWL Program"
-    },
-    {
-      "type": "good",
-      "week": 26,
-      "level": null,
-      "curated": true,
-      "headline": "Clean Monday: nothing to fix",
-      "detail": "Bryan Medlin: a clean trailer inspection and the most detailed job write-up of the day. Cindy Smith: trailer inspection plus a complete O.W.L close-out on the same job. Hayden Haugh: two trailer inspections and a full written account of the work at both locations. Humberto Marquez-Salazar: two trailer inspections, a clean truck inspection and a job closed with no exceptions. Michael Ellis: H2S daily with cascade pressure and hydro date both recorded. Dawson Drake: two complete trailer inspections. Daniel Medrano: a truck inspection with nothing to fix. That's the showing.",
-      "psms": "Operational Discipline"
-    },
-    {
-      "type": "good",
-      "headline": "Humberto Salazar / Kedrick Mccarter 1099 — Bleeding the well so they can disconnect for upcoming workover",
-      "detail": "The job was completed and everyone was efficient in their task at hand making sure the work environment and the job was completed safely.",
-      "psms": "Atmospheric Monitoring",
+      "headline": "Trevor Mckenzie — Good work practices and communication",
+      "detail": "Learn how to operate Davvit arm prior.",
+      "psms": "Operational Discipline",
       "level": null
     },
     {
@@ -148,21 +214,21 @@
     "metrics": [
       {
         "label": "Daily H2S Forms (D/N)",
-        "done": 41,
-        "total": 44
+        "done": 77,
+        "total": 84
       },
       {
         "label": "Trailer Inspections",
-        "done": 16,
-        "total": 16
+        "done": 27,
+        "total": 28
       },
       {
         "label": "Trailer Readiness Forms",
-        "done": 11,
-        "total": 16
+        "done": 23,
+        "total": 28
       }
     ],
-    "footerNote": "Live from Daily Internal Compliance — Mon through Mon 12/21"
+    "footerNote": "Live from Daily Internal Compliance — Mon through Tue 12/22"
   },
   "specialFocus": {
     "week": 28,
