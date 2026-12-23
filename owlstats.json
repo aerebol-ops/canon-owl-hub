@@ -14,7 +14,7 @@
   "scoreboardBlank": 2,
   "excusedBlanks": 0,
   "totalForms": 501,
-  "techs": 17,
+  "techs": 54,
   "locations": 342,
   "firstDate": "11/30/2026",
   "lastDate": "12/21/2026",
@@ -108,32 +108,208 @@
   "improveCount": 293,
   "improveQuotes": [
     {
-      "who": "Luis Zarate / Kedrick Mccarter 1099",
-      "date": "12/01/2026",
-      "text": "Continue to grow communication with crew."
+      "who": "Otibio Jones",
+      "date": "12/21/2026",
+      "text": "job canceled never made it to location"
     },
     {
-      "who": "Dawson Drake / Rolando Flores 1099",
-      "date": "11/30/2026",
-      "text": "We need to communicate more on how they can get the job done safely"
+      "who": "Luis Zarate",
+      "date": "12/21/2026",
+      "text": "Continue growing communication with crew and MT"
     },
     {
-      "who": "Nathan Contreras",
-      "date": "07/23/2026",
-      "text": "Do a pre-task briefing beforehand to ensure everyone is on the same page on job progression."
+      "who": "Cindy Smith",
+      "date": "12/18/2026",
+      "text": "Leave a little earlier. We were on time, but pushing it."
     },
     {
-      "who": "Ralph Forbes",
-      "date": "07/14/2026",
-      "text": "Language barrier is a concern \u2014 roustabouts speak and understand Spanish, not so good with English."
+      "who": "Jordan Lemmons",
+      "date": "12/18/2026",
+      "text": "I think we did good but that my opinion"
     },
     {
-      "who": "Stefanie Kirschke",
-      "date": "06/18/2026",
-      "text": "Add a brief refresher on offset frac protection criteria for new crew members before the job."
+      "who": "Joseph Popillion",
+      "date": "12/17/2026",
+      "text": "To have All parties present for job"
     }
   ],
   "people": [
+    {
+      "name": "William Jimmy Cooper",
+      "submitted": 26,
+      "blank": 0,
+      "excused": 0,
+      "filled": 26,
+      "pct": 100
+    },
+    {
+      "name": "Cindy Smith",
+      "submitted": 24,
+      "blank": 0,
+      "excused": 0,
+      "filled": 24,
+      "pct": 100
+    },
+    {
+      "name": "Jerry Gonzales",
+      "submitted": 22,
+      "blank": 1,
+      "excused": 0,
+      "filled": 21,
+      "pct": 95
+    },
+    {
+      "name": "Bryan Medlin",
+      "submitted": 21,
+      "blank": 0,
+      "excused": 0,
+      "filled": 21,
+      "pct": 100
+    },
+    {
+      "name": "Jeremy Norris",
+      "submitted": 20,
+      "blank": 0,
+      "excused": 0,
+      "filled": 20,
+      "pct": 100
+    },
+    {
+      "name": "Jordan Lemmons",
+      "submitted": 20,
+      "blank": 0,
+      "excused": 0,
+      "filled": 20,
+      "pct": 100
+    },
+    {
+      "name": "Bobby Galindo",
+      "submitted": 19,
+      "blank": 0,
+      "excused": 0,
+      "filled": 19,
+      "pct": 100
+    },
+    {
+      "name": "Otibio Jones",
+      "submitted": 18,
+      "blank": 0,
+      "excused": 0,
+      "filled": 18,
+      "pct": 100
+    },
+    {
+      "name": "Andrew Bailey",
+      "submitted": 17,
+      "blank": 0,
+      "excused": 0,
+      "filled": 17,
+      "pct": 100
+    },
+    {
+      "name": "Humberto Marquez-Salazar",
+      "submitted": 16,
+      "blank": 0,
+      "excused": 0,
+      "filled": 16,
+      "pct": 100
+    },
+    {
+      "name": "Gael Antonio Avila",
+      "submitted": 14,
+      "blank": 0,
+      "excused": 0,
+      "filled": 14,
+      "pct": 100
+    },
+    {
+      "name": "Justin Fontenot",
+      "submitted": 14,
+      "blank": 0,
+      "excused": 0,
+      "filled": 14,
+      "pct": 100
+    },
+    {
+      "name": "Baldemar Bracamontes",
+      "submitted": 13,
+      "blank": 0,
+      "excused": 0,
+      "filled": 13,
+      "pct": 100
+    },
+    {
+      "name": "Dawson Drake",
+      "submitted": 13,
+      "blank": 0,
+      "excused": 0,
+      "filled": 13,
+      "pct": 100
+    },
+    {
+      "name": "Gage Gonzales",
+      "submitted": 13,
+      "blank": 0,
+      "excused": 0,
+      "filled": 13,
+      "pct": 100
+    },
+    {
+      "name": "Pablo Soto",
+      "submitted": 13,
+      "blank": 0,
+      "excused": 0,
+      "filled": 13,
+      "pct": 100
+    },
+    {
+      "name": "Ralph Forbes",
+      "submitted": 13,
+      "blank": 0,
+      "excused": 0,
+      "filled": 13,
+      "pct": 100
+    },
+    {
+      "name": "Joseph Popillion",
+      "submitted": 12,
+      "blank": 0,
+      "excused": 0,
+      "filled": 12,
+      "pct": 100
+    },
+    {
+      "name": "Larry Jaramillo",
+      "submitted": 12,
+      "blank": 0,
+      "excused": 0,
+      "filled": 12,
+      "pct": 100
+    },
+    {
+      "name": "Luis Zarate",
+      "submitted": 11,
+      "blank": 0,
+      "excused": 0,
+      "filled": 11,
+      "pct": 100
+    },
+    {
+      "name": "Robert Henigan",
+      "submitted": 11,
+      "blank": 0,
+      "excused": 0,
+      "filled": 11,
+      "pct": 100
+    },
+    {
+      "name": "Alexander Clubb",
+      "submitted": 9,
+      "blank": 0,
+      "excused": 0,
+      "filled": 9,
+      "pct": 100
+    },
     {
       "name": "Jerry Gonzales / Barthol \"Bj\" Caesar 1099",
       "submitted": 9,
@@ -143,11 +319,59 @@
       "pct": 100
     },
     {
+      "name": "Kedrick Mccarter",
+      "submitted": 9,
+      "blank": 0,
+      "excused": 0,
+      "filled": 9,
+      "pct": 100
+    },
+    {
+      "name": "Tyrell Sanders",
+      "submitted": 9,
+      "blank": 0,
+      "excused": 0,
+      "filled": 9,
+      "pct": 100
+    },
+    {
+      "name": "Jacob Hernandez",
+      "submitted": 8,
+      "blank": 0,
+      "excused": 0,
+      "filled": 8,
+      "pct": 100
+    },
+    {
       "name": "Luis Zarate / Kedrick Mccarter 1099",
       "submitted": 8,
       "blank": 0,
       "excused": 0,
       "filled": 8,
+      "pct": 100
+    },
+    {
+      "name": "Ruben Rojo",
+      "submitted": 8,
+      "blank": 0,
+      "excused": 0,
+      "filled": 8,
+      "pct": 100
+    },
+    {
+      "name": "Benjamin Boutte",
+      "submitted": 7,
+      "blank": 0,
+      "excused": 0,
+      "filled": 7,
+      "pct": 100
+    },
+    {
+      "name": "Alfredo Vaquera",
+      "submitted": 6,
+      "blank": 0,
+      "excused": 0,
+      "filled": 6,
       "pct": 100
     },
     {
@@ -165,6 +389,46 @@
       "excused": 0,
       "filled": 5,
       "pct": 83
+    },
+    {
+      "name": "Marcos Morales",
+      "submitted": 6,
+      "blank": 0,
+      "excused": 0,
+      "filled": 6,
+      "pct": 100
+    },
+    {
+      "name": "Trevor Mckenzie",
+      "submitted": 6,
+      "blank": 0,
+      "excused": 0,
+      "filled": 6,
+      "pct": 100
+    },
+    {
+      "name": "Barthol Bj Caesar",
+      "submitted": 5,
+      "blank": 0,
+      "excused": 0,
+      "filled": 5,
+      "pct": 100
+    },
+    {
+      "name": "Raymundo Solis",
+      "submitted": 5,
+      "blank": 0,
+      "excused": 0,
+      "filled": 5,
+      "pct": 100
+    },
+    {
+      "name": "Brianda Sandoval",
+      "submitted": 4,
+      "blank": 0,
+      "excused": 0,
+      "filled": 4,
+      "pct": 100
     },
     {
       "name": "Dawson Drake / Rolando Flores 1099",
@@ -231,6 +495,14 @@
       "pct": 100
     },
     {
+      "name": "Caleb Smith",
+      "submitted": 2,
+      "blank": 0,
+      "excused": 0,
+      "filled": 2,
+      "pct": 100
+    },
+    {
       "name": "Jeremy Norris / Gael \"Antonio\" Avila 1099",
       "submitted": 2,
       "blank": 0,
@@ -268,6 +540,30 @@
       "blank": 0,
       "excused": 0,
       "filled": 2,
+      "pct": 100
+    },
+    {
+      "name": "Stefanie Kirschke",
+      "submitted": 2,
+      "blank": 0,
+      "excused": 0,
+      "filled": 2,
+      "pct": 100
+    },
+    {
+      "name": "Robert King",
+      "submitted": 1,
+      "blank": 0,
+      "excused": 0,
+      "filled": 1,
+      "pct": 100
+    },
+    {
+      "name": "Rolando Flores",
+      "submitted": 1,
+      "blank": 0,
+      "excused": 0,
+      "filled": 1,
       "pct": 100
     }
   ]

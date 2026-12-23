@@ -5834,7 +5834,8 @@ function _csRankRows() {
   const all = rk.rows.slice().reverse().map((r, i) => ({ ...r, pos: i + 1 }));
   let list = all;
   if (_csRankMode === 'worst') list = all.slice().reverse();
-  if (_csRankMode === 'improved') list = all.filter(r => r.sep != null && r.oct != null).sort((a, b) => (b.oct - b.sep) - (a.oct - a.sep));
+  const _pv = r => r.prev != null ? r.prev : r.sep, _nw = r => r.prev != null ? r.pct : r.oct;
+  if (_csRankMode === 'improved') list = all.filter(r => _pv(r) != null && _nw(r) != null).sort((a, b) => (_nw(b) - _pv(b)) - (_nw(a) - _pv(a)));
   const q = _csRankQ.trim().toLowerCase();
   if (q) list = list.filter(r => (r.tech + ' ' + r.cust + ' ' + r.div).toLowerCase().includes(q));
   if (!list.length) return '<div style="padding:10px 12px; font-size:12px; color:var(--muted); font-style:italic;">No tech matches that search.</div>';
@@ -5844,9 +5845,11 @@ function _csRankRows() {
   };
   return list.map((r, i) => {
     const t = _csTier(r.pct);
-    const d = r.sep != null && r.oct != null ? Math.round(r.oct - r.sep) : null;
+    const d = _pv(r) != null && _nw(r) != null ? Math.round(_nw(r) - _pv(r)) : null;
     const arrow = d == null ? '' : d > 0 ? `<strong style="color:#166534;">&#9650; ${d}</strong>` : d < 0 ? `<strong style="color:#b00020;">&#9660; ${-d}</strong>` : '<strong style="color:var(--muted);">=</strong>';
-    const trend = r.sep != null ? `Sept ${Math.round(r.sep)}% &rarr; Oct ${r.oct != null ? Math.round(r.oct) + '%' : 'not audited'} ${arrow}` : `Oct ${r.oct != null ? Math.round(r.oct) + '%' : '—'} (new)`;
+    const trend = r.prev !== undefined
+      ? (r.prev != null ? `${rk.prevLbl || 'Prior'} ${Math.round(r.prev)}% &rarr; now ${Math.round(r.pct)}% ${arrow}` : (r.last ? `last miss ${r.last}` : ''))
+      : r.sep != null ? `Sept ${Math.round(r.sep)}% &rarr; Oct ${r.oct != null ? Math.round(r.oct) + '%' : 'not audited'} ${arrow}` : `Oct ${r.oct != null ? Math.round(r.oct) + '%' : '—'} (new)`;
     return `<div style="padding:6px 12px; border-top:1px solid #eef2f9; ${i % 2 ? 'background:#fafbfc;' : ''}">
       <div style="display:flex; align-items:center; gap:8px;">
         <span style="flex-shrink:0; width:30px; text-align:right; font-size:12px; font-weight:900; color:${t.c};">#${r.pos}</span>
@@ -5856,7 +5859,7 @@ function _csRankRows() {
       <div style="margin:3px 0 0 38px; height:7px; background:#eef2f9; border-radius:99px; overflow:hidden;"><div style="height:100%; width:${Math.max(2, r.pct)}%; background:${t.c};"></div></div>
       <div style="margin:3px 0 0 38px; font-size:11px; color:var(--muted); line-height:1.45;">
         <span style="background:${t.bg}; color:${t.c}; border-radius:99px; padding:0 7px; font-weight:800;">${t.k}</span>
-        ${r.missed} missed of ${r.checks} &middot; ${trend} &middot; ${gapLbl(r)} &middot; ${r.cust}
+        ${[`${r.missed} missed of ${r.checks}`, trend, gapLbl(r), r.cust].filter(Boolean).join(' &middot; ')}
         ${r.flags ? `<span style="color:#b00020; font-weight:700;"> &middot; &#9873; ${r.flags}</span>` : ''}
       </div>
     </div>`;
@@ -6435,7 +6438,7 @@ function _jlPaint() {
         <div style="font-size:13.5px; font-weight:800;">&#128200; ${sp.label}</div>
         <div style="font-size:11px; opacity:.9; margin-top:2px;">${sp.source}</div>
       </div>
-      ${secHdr('Missed Areas — forms ranked by miss rate', '#b00020')}
+      ${(sp.forms || []).length ? `${secHdr('Missed Areas — forms ranked by miss rate', '#b00020')}
       <div style="background:#fff; border:1px solid #dde3ee; border-radius:10px; overflow:hidden; margin-bottom:6px;">
         <div style="display:flex; gap:6px; padding:5px 10px; background:#eef2f9; font-size:9.5px; font-weight:800; text-transform:uppercase; color:var(--navy);">
           <span style="flex:1.4;">Form</span><span style="flex:1; text-align:right;">Missed</span><span style="flex:.8; text-align:right;">Rate</span><span style="flex:.8; text-align:right;">Sept</span><span style="flex:.8; text-align:right;">Oct</span><span style="flex:2.2;">Trend</span>
@@ -6459,25 +6462,26 @@ function _jlPaint() {
           <span style="flex:1.8; font-size:10.5px; color:var(--muted);">${r.trend}</span>
         </div>`).join('')}
       </div>
-      <div style="font-size:10.5px; color:var(--muted); margin-bottom:6px;">${sp.notesFoot}</div>
+      <div style="font-size:10.5px; color:var(--muted); margin-bottom:6px;">${sp.notesFoot}</div>` : ''}
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;">
         <div style="flex:1; min-width:290px; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:10px; padding:8px 12px;">
-          <div style="font-size:12px; font-weight:800; color:#166534; margin-bottom:4px;">Best Performing — Sep 1 to Oct 27</div>
-          ${sp.best.map(r => `<div style="display:flex; gap:6px; font-size:11.5px; padding:2px 0;"><span style="flex:2; font-weight:600;">${r.rank}. ${r.tech}</span><span style="flex:.9; text-align:right; font-weight:800; color:#166534;">${r.pct}</span><span style="flex:.9; text-align:right; color:var(--muted);">${r.ratio}</span><span style="flex:1.2; text-align:right; color:var(--muted); font-size:10.5px;">${r.sep} → ${r.oct}</span></div>
+          <div style="font-size:12px; font-weight:800; color:#166534; margin-bottom:4px;">${sp.bestTitle || 'Best Performing — Sep 1 to Oct 27'}</div>
+          ${sp.best.map(r => `<div style="display:flex; gap:6px; font-size:11.5px; padding:2px 0;"><span style="flex:2; font-weight:600;">${r.rank}. ${r.tech}</span><span style="flex:.9; text-align:right; font-weight:800; color:#166534;">${r.pct}</span><span style="flex:.9; text-align:right; color:var(--muted);">${r.ratio}</span>${r.trend ? '' : `<span style="flex:1.2; text-align:right; color:var(--muted); font-size:10.5px;">${r.sep} → ${r.oct}</span>`}</div>
+            ${r.trend ? `<div style="font-size:10px; color:var(--muted); margin:-1px 0 0 14px;">${r.trend}</div>` : ''}
             <div style="font-size:10px; color:#14532d; margin:-1px 0 2px 14px;">${r.note}</div>`).join('')}
           <div style="font-size:10.5px; color:#14532d; margin-top:4px; line-height:1.45;">${sp.bestFoot}</div>
         </div>
         <div style="flex:1; min-width:290px; background:#eff6ff; border:1px solid #bfdbfe; border-radius:10px; padding:8px 12px;">
-          <div style="font-size:12px; font-weight:800; color:#1d4ed8; margin-bottom:4px;">Most Improved — September → October</div>
-          ${sp.improved.map(r => `<div style="display:flex; gap:6px; font-size:11.5px; padding:2px 0;"><span style="flex:2; font-weight:600;">${r.tech}</span><span style="flex:1.5; text-align:right; color:var(--muted);">${r.sep} → <strong style="color:#166534;">${r.oct}</strong></span><span style="flex:.6; text-align:right; font-weight:800; color:#1d4ed8;">${r.chg}</span></div>
+          <div style="font-size:12px; font-weight:800; color:#1d4ed8; margin-bottom:4px;">${sp.improvedTitle || 'Most Improved — September → October'}</div>
+          ${sp.improved.map(r => `<div style="display:flex; gap:6px; font-size:11.5px; padding:2px 0;"><span style="flex:2; font-weight:600;">${r.tech}</span><span style="flex:1.5; text-align:right; color:var(--muted);">${r.from || r.sep} → <strong style="color:#166534;">${r.to || r.oct}</strong></span><span style="flex:.6; text-align:right; font-weight:800; color:#1d4ed8;">${r.chg}</span></div>
             <div style="font-size:10px; color:#1e3a8a; margin:-1px 0 2px 4px;">${r.what}</div>`).join('')}
           <div style="font-size:10.5px; color:#1e3a8a; margin-top:4px; line-height:1.45;">${sp.improvedFoot}</div>
         </div>
       </div>
-      ${secHdr('Who to Focus On — lowest completion, Sep 1 to Oct 27', '#b45309')}
+      ${secHdr(sp.focusTitle || 'Who to Focus On — lowest completion, Sep 1 to Oct 27', '#b45309')}
       <div style="background:#fff; border:1px solid #e7d9c4; border-radius:10px; overflow:hidden; margin-bottom:6px;">
         <div style="display:flex; gap:6px; padding:5px 10px; background:#fffbeb; font-size:9.5px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; color:#92400e;">
-          <span style="flex:2;">Tech</span><span style="flex:.9; text-align:center;">Completion</span><span style="flex:.8; text-align:center;">Missed</span><span style="flex:1.3; text-align:center;">Sept → Oct</span><span style="flex:2.2;">Main problem</span><span style="flex:1.4;">Trend</span>
+          <span style="flex:2;">Tech</span><span style="flex:.9; text-align:center;">Completion</span><span style="flex:.8; text-align:center;">Missed</span><span style="flex:1.3; text-align:center;">${sp.focusTitle ? 'By month' : 'Sept → Oct'}</span><span style="flex:2.2;">Main problem</span><span style="flex:1.4;">Trend</span>
         </div>
         ${sp.focus.map((r, i) => `<div style="display:flex; gap:6px; align-items:baseline; padding:4px 10px; font-size:12px; ${i % 2 ? 'background:#fafafa;' : ''}">
           <span style="flex:2; font-weight:700;">${r.rank}. ${r.tech}</span>
@@ -6485,19 +6489,19 @@ function _jlPaint() {
           <span style="flex:.8; text-align:center; color:var(--muted); font-size:11px;">${r.ratio}</span>
           <span style="flex:1.3; text-align:center; font-size:11px;">${r.trend}</span>
           <span style="flex:2.2; font-size:11px; color:var(--muted);">${r.gap}</span>
-          <span style="flex:1.4; font-size:11px; font-weight:700; color:${/worse|poor|confirm/i.test(r.status) ? '#b00020' : '#166534'};">${r.status}</span>
+          <span style="flex:1.4; font-size:11px; font-weight:700; color:${/worse|poor|confirm|down|off|flat/i.test(r.status) ? '#b00020' : '#166534'};">${r.status}</span>
         </div>`).join('')}
       </div>
       <div style="font-size:10.5px; color:#92400e; margin-bottom:6px; line-height:1.45;">${sp.focusFoot}</div>
-      ${secHdr('Integrity Watch — regardless of completion rate', '#7f1d1d')}
+      ${secHdr(sp.integrityTitle || 'Integrity Watch — regardless of completion rate', '#7f1d1d')}
       <div style="background:#fdf2f2; border:1px solid #f1c8c8; border-radius:10px; padding:8px 12px; margin-bottom:6px;">
         ${sp.integrity.map(s => `<div style="display:flex; gap:7px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#7f1d1d; font-weight:800;">&#8226;</span><span>${s}</span></div>`).join('')}
       </div>
-      ${secHdr('Eight-Week Takeaways', '#0f766e')}
+      ${(sp.takeaways || []).length ? `${secHdr('Eight-Week Takeaways', '#0f766e')}
       <div style="background:#f0fdfa; border:1px solid #99e6dd; border-radius:10px; padding:8px 12px; margin-bottom:6px;">
         ${sp.takeaways.map(s => `<div style="display:flex; gap:7px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#0f766e; font-weight:800;">&#8226;</span><span>${s}</span></div>`).join('')}
         <div style="font-size:10.5px; color:var(--muted); margin-top:5px;">${sp.sheet}</div>
-      </div>`;
+      </div>` : ''}`;
     // quick reference: four-number scoreboard + one-line hits + the every-tech leaderboard
     const qk = cs.quick, rk = cs.rankings;
     const qTone = { ok: '#166534', bad: '#b00020', warn: '#b45309' };
@@ -6534,7 +6538,7 @@ function _jlPaint() {
           ${_CS_TIERS.map(t => `<span style="background:${t.bg}; color:${t.c}; border:1px solid ${t.c}55; border-radius:99px; padding:1px 9px; font-weight:800;">${t.k} ${t.range} &middot; ${rk.rows.filter(r => _csTier(r.pct) === t).length}</span>`).join('')}
         </div>
         <div id="cs-rank-list">${_csRankRows()}</div>
-        ${rk.small && rk.small.length ? `<div style="padding:6px 12px 10px; font-size:11px; color:var(--muted); line-height:1.5; border-top:1px solid #eef2f9;"><strong>Not ranked (under 15 checks):</strong> ${rk.small.map(s => `${s.tech} ${s.pct}% (${s.checks - s.missed}/${s.checks})`).join(' &middot; ')}</div>` : ''}
+        ${rk.small && rk.small.length ? `<div style="padding:6px 12px 10px; font-size:11px; color:var(--muted); line-height:1.5; border-top:1px solid #eef2f9;"><strong>Not ranked (${rk.smallLbl || 'under 15 checks'}):</strong> ${rk.small.map(s => `${s.tech} ${s.pct}% (${s.checks - s.missed}/${s.checks})`).join(' &middot; ')}</div>` : ''}
       </div>`;
     const detOpen = (icon, txt) => `<details style="border:1px solid #c9d2e3; border-radius:10px; margin-bottom:10px; background:#fff;"><summary style="cursor:pointer; padding:10px 12px; font-size:13px; font-weight:800; color:var(--navy);">${icon} ${txt} <span style="font-weight:400; font-size:11px; color:var(--muted);">— tap to open</span></summary><div style="padding:0 12px 10px;">`;
     const wkHtml = !wk ? '' : `${detOpen('&#128197;', `Full weekly report — ${wk.label}: concerns, attention list, best techs, actions`)}
@@ -6575,7 +6579,8 @@ function _jlPaint() {
       <div style="background:#f0fdfa; border:1px solid #99e6dd; border-radius:10px; padding:8px 12px; margin-bottom:14px;">
         ${wk.actions.map((s, i) => `<div style="display:flex; gap:8px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#0f766e; font-weight:800;">${i + 1}.</span><span>${s}</span></div>`).join('')}
       </div></div></details>
-      ${sp ? `${detOpen('&#128200;', `${sp.label}: missed areas, best, most improved, focus list`)}${spHtml}</div></details>` : ''}`;
+      `;
+    const spWrap = sp ? `${detOpen('&#128200;', sp.focusTitle ? `${sp.label}: most outstanding, turned around, not meeting standards, integrity` : `${sp.label}: missed areas, best, most improved, focus list`)}${spHtml}</div></details>` : '';
     // Matt's Mid-Month Check-In (11/19/2026 →): month-by-month trend, most improved,
     // techs needing attention, integrity watch, best performers, recommendations
     const mm = cs.midmonth;
@@ -6617,6 +6622,34 @@ function _jlPaint() {
           ${mm.recommendations.map((s, i) => `<div style="display:flex; gap:8px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#0f766e; font-weight:800;">${i + 1}.</span><span>${s}</span></div>`).join('')}
         </div>
       </div></details>`;
+    // Matt's Night-Shift Forms Report (12/23/2026 →)
+    const nt = cs.night;
+    const ntW = '<div style="min-width:640px; ';
+    const ntHtml = !nt ? '' : `<details style="border:2px solid #312e81; border-radius:12px; margin-bottom:12px; background:#fff;">
+      <summary style="cursor:pointer; padding:9px 12px; background:#312e81; color:#fff; border-radius:10px 10px 0 0; font-size:14px; font-weight:900;">&#127769; ${nt.label} <span style="font-weight:400; font-size:11px; opacity:.85;">— tap to open</span></summary>
+      <div style="padding:8px 12px 10px;">
+        <div style="font-size:11px; color:var(--muted); margin-bottom:8px; line-height:1.45;">${nt.source}</div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; margin-bottom:6px;">
+          ${nt.totals.map(t => `<div style="border:2px solid #312e81; border-radius:10px; padding:7px 10px;"><div style="font-size:9.5px; font-weight:800; text-transform:uppercase; letter-spacing:.05em; color:#312e81;">${t.m}</div><div style="font-size:15px; font-weight:900; margin-top:2px;">${t.v}</div></div>`).join('')}
+        </div>
+        ${nt.trendLine ? `<div style="font-size:12px; margin:4px 0;"><strong style="color:#312e81;">By month:</strong> ${nt.trendLine}</div>` : ''}
+        ${nt.bottomLine ? `<div style="background:#eef2ff; border-left:3px solid #312e81; border-radius:0 6px 6px 0; padding:7px 10px; margin:6px 0; font-size:12px; line-height:1.5;">${nt.bottomLine}</div>` : ''}
+        ${nt.weeks.length ? mmBox(mmRow([['Week', 1.4], ['Night forms', 1.2, 'text-align:center;'], ['Missed', .6, 'text-align:center;']], 0, true) +
+          nt.weeks.map((r, i) => mmRow([[r.week, 1.4, 'font-weight:700;'], [r.night, 1.2, `text-align:center; font-weight:700; color:${pctCol(pctNum(r.night))};`], [r.missed, .6, 'text-align:center; color:var(--muted);']], i)).join('')) : ''}
+        ${secHdr('Night techs, worst to best', '#312e81')}
+        <div style="overflow-x:auto;">${mmBox(mmRow([['Night tech', 1.8], ['Night', 1.1, 'text-align:center;'], ['Missed', .5, 'text-align:center;'], ['Shifts', .7, 'text-align:center;'], ['Missed dates', 1.4], ['Prior 30 days', 1.1], ['Day forms', .7, 'text-align:center;'], ['Customer / job', 2]], 0, true).replace('<div style="', ntW) +
+          nt.techs.map((r, i) => mmRow([[`${r.rank}. ${r.tech}`, 1.8, 'font-weight:700;'], [r.pct, 1.1, `text-align:center; font-weight:700; color:${/^[–-]/.test(r.pct) ? 'var(--muted)' : pctCol(pctNum(r.pct))};`], [r.missed, .5, 'text-align:center;'], [r.shifts + (r.notAudited && r.notAudited !== '0' ? ` <span style="color:var(--muted); font-size:10px;">(${r.notAudited} not audited)</span>` : ''), .7, 'text-align:center;'],
+            [r.dates || '—', 1.4, 'font-size:10.5px; color:var(--muted);'], [r.prior, 1.1, 'font-size:10.5px; color:var(--muted);'], [r.dayForms, .7, 'text-align:center; font-size:11px;'], [r.cust, 2, 'font-size:10.5px; color:var(--muted);']], i).replace('<div style="', ntW)).join(''))}</div>
+        ${nt.problems.length ? `${secHdr('The problem night techs', '#b00020')}<div style="background:#fdf2f2; border:1px solid #f1c8c8; border-radius:10px; padding:8px 12px; margin-bottom:6px;">${nt.problems.map(s => `<div style="display:flex; gap:7px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#b00020; font-weight:800;">&#8226;</span><span>${s}</span></div>`).join('')}</div>` : ''}
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
+          ${[['By customer (night forms only)', nt.byCustomer], ['By job type (night forms only)', nt.byJob]].filter(x => x[1] && x[1].length).map(([h, rows]) => `<div style="flex:1; min-width:240px; background:#f8f9fb; border:1px solid #dde3ee; border-radius:10px; padding:8px 12px;">
+            <div style="font-size:12px; font-weight:800; color:#312e81; margin-bottom:4px;">${h}</div>
+            ${rows.map(r => `<div style="display:flex; gap:6px; font-size:11.5px; padding:2px 0;"><span style="flex:1.4;">${r.k}</span><span style="flex:1; text-align:right; font-weight:700; color:${pctCol(pctNum(r.v))};">${r.v}</span></div>`).join('')}</div>`).join('')}
+        </div>
+        ${nt.dataItems.length ? `${secHdr('Data items to check', 'var(--navy)')}${nt.dataItems.map(s => `<div style="display:flex; gap:7px; padding:2px 0; font-size:11.5px; line-height:1.5;"><span style="color:var(--navy); font-weight:800;">&#8226;</span><span>${s}</span></div>`).join('')}` : ''}
+      </div></details>`;
+    const moFresh = mo.ingested && mo.ingested.received && (Date.now() - new Date(mo.ingested.received).getTime()) < 10 * 86400000;
+    const moSum = `${mo.label}${mo.kind ? ' — ' + mo.kind : ' month-end review (full report)'} + ${yt.label}`;
     body = `
       <div style="background:#0f766e; color:#fff; border-radius:0 8px 8px 8px; padding:10px 14px; margin-bottom:12px;">
         <div style="font-size:14px; font-weight:800;">&#128202; Internal Compliance Stats</div>
@@ -6626,10 +6659,7 @@ function _jlPaint() {
 
       ${quickHtml}
       ${mmHtml}
-      ${rankHtml}
-      ${_gpsCardHtml(_gpshealth, false)}
-      ${wkHtml}
-      ${detOpen('&#128193;', `${mo.label} month-end review (full report) + ${yt.label}`)}
+      ${moFresh ? detOpen('&#128193;', moSum).replace('<details ', '<details open ').replace('— tap to open', '— tap to close') : detOpen('&#128193;', moSum)}
 
       ${mo.source ? `<div style="font-size:11px; color:var(--muted); line-height:1.45; margin:2px 0 8px;">${mo.source}</div>` : ''}
       ${glanceTiles(mo.glance, mo.prevShort || 'Prev')}
@@ -6654,7 +6684,7 @@ function _jlPaint() {
         <div style="font-size:12px; color:#555; margin-top:2px; line-height:1.5;">${c.d}</div>
       </div>`).join('')}
 
-      ${secHdr(`Techs Needing the Most Attention — ${mo.label.split(' ')[0]} <span style="font-weight:400; font-size:11px; color:var(--muted);">(${mo.needsAttentionNote})</span>`, '#b45309')}
+      ${secHdr(`Techs Needing the Most Attention — ${mo.short || mo.label.split(' ')[0]} <span style="font-weight:400; font-size:11px; color:var(--muted);">(${mo.needsAttentionNote})</span>`, '#b45309')}
       <div style="background:#fff; border:1px solid #e7d9c4; border-radius:10px; overflow:hidden; margin-bottom:6px;">
         <div style="display:flex; gap:6px; padding:5px 10px; background:#fffbeb; font-size:9.5px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; color:#92400e;">
           <span style="flex:2.2;">Tech</span><span style="flex:.8; text-align:center;">Missed</span><span style="flex:1.4; text-align:center;">Completion</span><span style="flex:2.2; text-align:center;">Day / Night / Insp / Ready</span><span style="flex:.9; text-align:center;">Last</span><span style="flex:1.2;">Customer</span>
@@ -6666,32 +6696,42 @@ function _jlPaint() {
           <span style="flex:2.2; text-align:center; color:var(--muted); font-size:11px;">${r.day} / ${r.night} / ${r.insp} / ${r.ready}</span>
           <span style="flex:.9; text-align:center; font-size:11px; color:var(--muted);">${r.last}</span>
           <span style="flex:1.2; font-size:11px; color:var(--muted);">${r.cust}</span>
-        </div>`).join('')}
+        </div>${r.note ? `<div style="padding:0 10px 4px 22px; font-size:10.5px; color:#92400e; line-height:1.4; ${i % 2 ? 'background:#fafafa;' : ''}">${r.note}</div>` : ''}`).join('')}
       </div>
+      ${(mo.improved || []).length || (mo.declines || []).length ? `<div style="display:flex; gap:10px; flex-wrap:wrap; margin:8px 0;">
+        ${[['Most Improved', mo.improved, '#1d4ed8', '#eff6ff', '#bfdbfe'], ['Biggest Declines', mo.declines, '#b00020', '#fdf2f2', '#f1c8c8']].filter(x => (x[1] || []).length).map(([h, rows, c, bg, bd]) => `<div style="flex:1; min-width:260px; background:${bg}; border:1px solid ${bd}; border-radius:10px; padding:8px 12px;">
+          <div style="font-size:12px; font-weight:800; color:${c}; margin-bottom:4px;">${h} — vs ${mo.prevShort}</div>
+          ${rows.map(r => `<div style="display:flex; gap:6px; font-size:11.5px; padding:2px 0;"><span style="flex:2; font-weight:600;">${r.tech}</span><span style="flex:1.6; text-align:right; color:var(--muted);">${r.prev} → <strong style="color:${c};">${r.now}</strong></span><span style="flex:.7; text-align:right; font-weight:800; color:${c};">${r.chg}</span></div>${r.note ? `<div style="font-size:10px; color:var(--muted); margin:-1px 0 2px 4px;">${r.note}</div>` : ''}`).join('')}
+        </div>`).join('')}
+      </div>` : ''}
 
       ${secHdr('Integrity Flags — follow up even on strong techs', '#7f1d1d')}
       <div style="background:#fdf2f2; border:1px solid #f1c8c8; border-radius:10px; padding:8px 12px; margin-bottom:6px;">
         ${mo.integrity.map(s => `<div style="display:flex; gap:7px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#7f1d1d; font-weight:800;">&#8226;</span><span>${s}</span></div>`).join('')}
       </div>
 
-      ${secHdr('Auditor Coaching Log — what was recorded, what was done', 'var(--navy)')}
-      ${mo.coachingLog.map(c => `<div style="border-left:3px solid var(--navy); background:#f8f9fb; border-radius:0 6px 6px 0; padding:6px 10px; margin-bottom:5px;">
+      ${(mo.coachingLog || []).length ? secHdr('Auditor Coaching Log — what was recorded, what was done', 'var(--navy)') : ''}
+      ${(mo.coachingLog || []).map(c => `<div style="border-left:3px solid var(--navy); background:#f8f9fb; border-radius:0 6px 6px 0; padding:6px 10px; margin-bottom:5px;">
         <div style="font-size:12.5px;"><strong>${c.tech}</strong> — <span style="color:#444;">${c.recorded}</span></div>
         <div style="font-size:11px; margin-top:2px; color:${/no follow-up|escalate/i.test(c.action) ? '#b00020' : '#166534'}; font-weight:700;">Action: ${c.action}</div>
       </div>`).join('')}
 
-      ${secHdr(`Best of ${mo.label.split(' ')[0]} — name these at the meeting`, '#166534')}
+      ${secHdr(`Best of ${mo.short || mo.label.split(' ')[0]} — name these at the meeting`, '#166534')}
       <div style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:10px; padding:8px 12px; margin-bottom:6px;">
         <div style="display:flex; flex-wrap:wrap; gap:6px;">
           ${mo.best.map(r => `<div style="background:#fff; border:1px solid ${r.pct === '100%' ? '#166534' : '#bbf7d0'}; border-radius:8px; padding:5px 10px; font-size:12px;">
             <strong>${r.rank}. ${r.tech}</strong> <span style="font-weight:800; color:#166534;">${r.pct}</span>
-            <span style="color:var(--muted); font-size:10.5px;">${r.ratio} missed &middot; ${r.shifts} shifts &middot; ${r.cust}</span>
+            <span style="color:var(--muted); font-size:10.5px;">${r.ratioLbl || r.ratio + ' missed'} &middot; ${r.shifts} shifts &middot; ${r.cust}</span>
           </div>`).join('')}
         </div>
         <div style="font-size:11px; color:var(--muted); margin-top:6px;">${mo.bestAlso}</div>
         ${mo.bestNotes.map(s => `<div style="display:flex; gap:7px; padding:2px 0; font-size:11.5px; color:#14532d;"><span style="font-weight:800;">&#10003;</span><span>${s}</span></div>`).join('')}
       </div>
 
+      ${(mo.equipment || []).length ? `${secHdr('Equipment &amp; Safety — close out before the holidays', '#b45309')}
+      <div style="background:#fffbeb; border:1px solid #f0e0b0; border-radius:10px; padding:8px 12px; margin-bottom:6px;">
+        ${mo.equipment.map(s => `<div style="display:flex; gap:7px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#b45309; font-weight:800;">&#8226;</span><span>${s}</span></div>`).join('')}
+      </div>` : ''}
       ${secHdr('Recommended Actions', '#0f766e')}
       <div style="background:#f0fdfa; border:1px solid #99e6dd; border-radius:10px; padding:8px 12px; margin-bottom:10px;">
         ${mo.actions.map((s, i) => `<div style="display:flex; gap:8px; padding:3px 0; font-size:12px; line-height:1.5;"><span style="color:#0f766e; font-weight:800;">${i + 1}.</span><span>${s}</span></div>`).join('')}
@@ -6734,8 +6774,13 @@ function _jlPaint() {
           <div style="font-size:10.5px; color:#92400e; margin-top:3px; line-height:1.45;">${yt.followUp}</div>
         </div>
       </div>
-      <div style="font-size:11px; color:var(--muted); margin-top:10px; line-height:1.5;">&#9878; ${yt.note} Live open-month scoring stays on the Safety Compliance tab; this view is the auditor's scored look-back and refreshes when Matt's next monthly review lands.</div>
-      </div></details>`;
+      <div style="font-size:11px; color:var(--muted); margin-top:10px; line-height:1.5;">&#9878; ${yt.note} Live open-month scoring stays on the Safety Compliance tab; this view is the auditor's scored look-back and refreshes when Matt's next report lands.</div>
+      </div></details>
+      ${rankHtml}
+      ${ntHtml}
+      ${spWrap}
+      ${_gpsCardHtml(_gpshealth, false)}
+      ${wkHtml}`;
   } else {
     // a single day's sheet, grouped by category like the job board
     const dayJobs = jobs.filter(j => j.date === _jlView);
@@ -7090,7 +7135,7 @@ function shareTruckPdf() {
   <div class="sec">This week &mdash; inspection on file</div>${table('WTX')}${table('ETX')}
   <div class="sec">Failed items &amp; damage reported &mdash; ${E(m.label || '')}</div>
   <div class="card">${byitem ? `<div style="margin-bottom:6px;">${byitem}</div>` : ''}<table><thead><tr><th>Inspected</th><th>Driver</th><th>Unit</th><th>Location</th><th>Failed items</th><th>Driver notes</th></tr></thead><tbody>${drows}</tbody></table></div>
-  ${actions ? `<div class="sec">Top actions &mdash; from Matt Croom&rsquo;s ${E(rep.month || '')} report</div><div class="card"><ol>${actions}</ol></div>` : ''}
+  ${actions ? `<div class="sec">Top actions &mdash; from Matt Croom&rsquo;s ${E(rep.label || ((rep.month || '') + ' report'))}</div><div class="card"><ol>${actions}</ol></div>` : ''}
   <div class="sec">How to get cleared</div>
   <div class="card steps">
     <div><b>1. Inspect &amp; submit.</b> Walk the truck, take the photos, enter mileage, submit the Truck Inspection Form in the app. Once a week, every week.</div>
@@ -7203,7 +7248,7 @@ async function renderTruckInspections() {
 
   const rep = tk.report;
   const repCard = rep ? `
-    <div class="section-label">Monthly Review &mdash; ${tkEsc(rep.month || m.label)}</div>
+    <div class="section-label">${rep.label ? tkEsc(rep.label) : `Monthly Review &mdash; ${tkEsc(rep.month || m.label)}`}</div>
     <div style="background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:14px;">
       <div style="font-size:13px;line-height:1.6;color:#1a2233;margin-bottom:12px;">${tkEsc(rep.summary)}</div>
       ${rep.topActions && rep.topActions.length ? `<div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--red);margin-bottom:6px;">Top actions</div>

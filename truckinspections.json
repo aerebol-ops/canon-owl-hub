@@ -2864,24 +2864,28 @@
     ]
   },
   "report": {
-    "subject": "Truck Inspection Report — November 2026",
-    "received": "2026-11-30T13:24",
-    "month": "November 2026",
-    "summary": "Nine drivers submitted 19 truck inspections in November 2026. Nine of them (47%) failed at least one item, for 13 failed items in total. Only 7 of the 17 trucks assigned to a driver were inspected at all.",
+    "subject": "Truck Inspection Review – Week of 12/14–12/20/2026: 59%, 4 failed items",
+    "received": "2026-12-22T09:06",
+    "month": null,
+    "label": "Weekly Review — Week of 12/14–12/20",
+    "summary": "Compliance this week (Mon 12/14–Sun 12/20) was 59%: 10 of 17 assigned trucks inspected, down from 82% (14 of 17) the week before. Month-to-date it is 76% (39 of 51 truck-weeks), against 21% in November. 10 forms came in this week, and 3 of them had a failed item (4 failed items in total).",
     "topActions": [
-      "Unit 17 (Bryan Medlin): replace the tires. Tire tread failed on 11/16, 11/23 and 11/29. The 11/16 inspection also found the registration and insurance card missing.",
-      "Unit 18 (Stefanie Kirschke): fix the windshield and check the warning light. The cracked windshield was reported on 11/08 and again on 11/23. The 11/23 inspection also found low tire pressure and a dashboard warning light.",
-      "Alexander Clubb's truck: check the fluid leak. On 11/18 he reported a fluid leak and body damage that was already there when he received the truck. Neither Clubb nor his truck is on the unit list.",
-      "Unit 19: find out where the body damage came from. Jacob Hernandez marked no body damage on 11/12. Tyrell Sanders reported damage on 11/13, his first day with the truck, at the same 33,649 miles.",
-      "Follow up with the 10 drivers who submitted no inspections this month. They are listed under Compliance coverage."
+      "Unit 19 (Tyrell Sanders): tires are failing. Tires underinflated and tread not acceptable on every form from 12/03 to 12/19 (7 forms, 36,427→38,371 mi). They wrote on 12/02 that they need new tires. Get them replaced.",
+      "Unit 18 (Stefanie Kirschke): tread is failing. Tread not acceptable on every form from 12/01 to 12/20 (7 forms, now 36,421 mi). The windshield crack has passed since 12/13 with no repair noted; confirm it was fixed.",
+      "Missing drivers: Ruben Rojo (unit 13) has never submitted a form since 10/01. Jimmy White (unit 10) and Brey Rasco (unit 14) have missed 2 weeks in a row. Justin Pack (6) and Caleb Smith (9) missed this week. Dawson Drake (15) and Jerry Gonzales (20) inspected on Monday 12/21, so those forms count toward next week.",
+      "Unit 4 (Pablo Soto): windshield chip still open. They have reported the same small chip on every form since 12/01, most recently 12/20. Decide whether to repair it."
     ],
     "dataQuality": [
-      "The form has no unit number or VIN field. I matched trucks by assigned driver and mileage. Add a required Unit # field.",
-      "Humberto Marquez-Salazar, 10/29: he marked \"No visible body damage\" as Yes but described \"a dent and a scratch\" on receiving the truck, with a photo.",
-      "Humberto Marquez-Salazar, 11/13: body damage was marked No, but there is no description or photo. Make the damage description and photo required whenever body damage is marked No.",
-      "Unit 19 handoff: Jacob Hernandez (11/12) and Tyrell Sanders (11/13) both logged 33,649 miles. Jacob reported no body damage, but Tyrell reported damage the next day. Require an inspection at every truck handoff.",
-      "Stefanie Kirschke, unit 18: the windshield failed on 11/08, passed on 11/16 and failed again on 11/23. Confirm whether it was repaired.",
-      "Duplicate files: three PDFs in the Dropbox folder have \"(1)\" copies (11/02, 11/05 and 11/18). Their content is identical, so I counted each inspection once."
+      "Ray Solis (unit 2 on the list) has been in 3 trucks. Their readings were 32,871 on 11/05 and 36,198 on 12/01, then 21,565–21,656 on 12/03–12/04, then 1,633–2,786 on 12/13–12/20. Confirm which unit they drives now, and whether a new truck was issued.",
+      "Caleb Smith submitted two trucks on 12/01. At 9:13 AM they reported 21,458 mi with body damage and no registration card; at 12:55 PM they reported 13,409 mi. The 21,458-mi truck next appears under Ray Solis on 12/03 (21,565 mi).",
+      "Jimmy White's mileage dropped from 34,324 (12/01, rock chip to the windshield on Hwy 176) to 23,718 (12/04, Kilgore). That is a different truck. Brey Rasco reported 23,486 on 12/01, so it may be their unit 14 (likely, not confirmed).",
+      "Identical mileage: Stefanie Kirschke reported 33,045 on both 12/02 and 12/03.",
+      "Forms that contradict themselves: Tyrell Sanders marks \"no visible body damage\" but attaches a damage photo and blames the previous driver on every December form. Daniel Medrano (12/07, tailgate ding) and Justin Pack (12/07, tailgate scratches) described damage while marking \"no damage\". Ralph Forbes marked body damage on every form from 12/02 to 12/13 with no description or photo.",
+      "Items that passed later with no repair noted: Stefanie Kirschke's windshield (fail 11/08, pass 11/16, fail 11/23–12/07, pass 12/13 on); Bryan Medlin's tread (fail 11/16–12/04, pass 12/13 on); Jerry Gonzales's headlight (fail 12/13, pass 12/21). Ask for a repair note or receipt.",
+      "A likely entry error: Josh Blassingame's 12/09 form marks all 9 exterior items as failed. Their 12/20 form passes everything. Confirm with them.",
+      "Not on the unit list: Ralph Forbes (6 forms, 13,061→14,986 mi), Alexander Clubb (11/18) and Jacob Hernandez (11/12, unit 19 by mileage). \"Kelby Hammer Training\" (12/07, 24 mi, Kilgore) looks like a test or training submission. Add these drivers to the unit list if they have assigned trucks.",
+      "Forms with no address: Humberto Marquez-Salazar (12/02) and Ray Solis (12/03).",
+      "Duplicates: the three \"(1)\" files from November (11/02, 11/05, 11/18) have the same text as their originals and are counted once. There are no duplicates in December."
     ]
   },
   "confirmations": [],
