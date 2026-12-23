@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
@@ -10,16 +10,6 @@
   "weekCrews": 0
  },
  "days": [
-  {
-   "date": "2026-11-17",
-   "forms": 24,
-   "jobs": 12,
-   "flags": 0,
-   "AGT": 12,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-18",
    "forms": 18,
@@ -1537,138 +1527,6 @@
    "cm": "",
    "note": "Job scope was well conversion",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "XBC GIDDINGS 1053",
-   "crew": "Hayden Haugh 1099 / Trevor Mckenzie 1099",
-   "cm": "Rick Parks",
-   "note": "Very cold weather work effected",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "XBC GIDDINGS 1015",
-   "crew": "Jeremy Norris / Gael \"Antonio\" Avila 1099",
-   "cm": "Rick Parks",
-   "note": "Jeremy had an emergency",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TEXAS TEN MILES 37M 13H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHULL MIDKIFF 15G 7H",
-   "crew": "Andrew Bailey / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "Safety meeting was conducted and all exclusion zones set into place",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHACKELFORD W17H 8H",
-   "crew": "Humberto Salazar / Robbie Henigan 1099",
-   "cm": "Abe Espinoza",
-   "note": "Everyone work together safely to complete task",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SCHARBAUER RANCH #1605",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK UNIT 1144",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NAIL TILLMAN E1J 510H",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Shelly Thiel",
-   "note": "Lines removed from well head prep for work over",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JAMES 45-50H",
-   "crew": "Tyrell Sanders / Dermont Morgan 1099",
-   "cm": "",
-   "note": "Everybody was on the same page in a meeting and it translated through the j",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "HANSON 45 #1",
-   "crew": "Pablo Soto / Michael Jobe",
-   "cm": "Foreman_East Ops 8",
-   "note": "Crew put the hose on in a very safe manner everyone step back while the MT",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ELLIOT #2 SWD",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-17",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "COX-CARLOS 19A 1H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]
