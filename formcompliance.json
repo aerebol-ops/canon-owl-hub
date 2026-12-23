@@ -1,8 +1,8 @@
 {
   "source": "Monthly Employee Form Compliance Reports \u2014 current month scored live from the daily compliance worksheets",
   "generated": "2026-12-22",
-  "ytdPct": 86.9,
-  "ytdMissed": 2199,
+  "ytdPct": 87.0,
+  "ytdMissed": 2187,
   "months": [
     {
       "month": "January 2026",
@@ -3458,22 +3458,22 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 95.4,
-      "overallPct": 94.1,
-      "overallYesTotal": 1197,
-      "overallNoTotal": 75,
-      "trailerInspYes": 222,
-      "trailerReadyYes": 204,
-      "missedTotal": 81,
-      "dailyNo": 37,
+      "compliancePct": 96.1,
+      "overallPct": 94.9,
+      "overallYesTotal": 1209,
+      "overallNoTotal": 65,
+      "trailerInspYes": 221,
+      "trailerReadyYes": 205,
+      "missedTotal": 69,
+      "dailyNo": 32,
       "trailerInspNo": 7,
-      "trailerReadyNo": 31,
-      "problemRows": 121,
-      "blanks": 20,
+      "trailerReadyNo": 26,
+      "problemRows": 112,
+      "blanks": 13,
       "employees": 78,
-      "cleanEmployees": 46,
-      "dailyYesTotal": 771,
-      "dailyNoTotal": 37,
+      "cleanEmployees": 48,
+      "dailyYesTotal": 783,
+      "dailyNoTotal": 32,
       "rawRows": 1140,
       "daysCovered": 21,
       "sheetsInMonth": 21,
@@ -3560,18 +3560,18 @@
         },
         {
           "date": "12/17",
-          "missed": 11,
-          "pct": 90
+          "missed": 6,
+          "pct": 95
         },
         {
           "date": "12/18",
-          "missed": 6,
-          "pct": 92
+          "missed": 3,
+          "pct": 95
         },
         {
           "date": "12/19",
-          "missed": 5,
-          "pct": 76
+          "missed": 3,
+          "pct": 88
         },
         {
           "date": "12/20",
@@ -3598,20 +3598,6 @@
           "overallPct": 65.4,
           "trailerInspMissed": 2,
           "trailerReadyMissed": 6
-        },
-        {
-          "name": "Michael Hutt",
-          "totalMissed": 5,
-          "dailyMissed": 3,
-          "trailerMissed": 2,
-          "dailyYes": 13,
-          "dailyNo": 3,
-          "pct": 81,
-          "overallYes": 13,
-          "overallNo": 5,
-          "overallPct": 72.2,
-          "trailerInspMissed": 1,
-          "trailerReadyMissed": 1
         },
         {
           "name": "Caleb Smith",
@@ -3642,18 +3628,18 @@
           "trailerReadyMissed": 0
         },
         {
-          "name": "Larry Taylor",
-          "totalMissed": 5,
-          "dailyMissed": 4,
+          "name": "Michael Hutt",
+          "totalMissed": 3,
+          "dailyMissed": 2,
           "trailerMissed": 1,
-          "dailyYes": 20,
-          "dailyNo": 4,
-          "pct": 83,
-          "overallYes": 22,
-          "overallNo": 5,
-          "overallPct": 81.5,
-          "trailerInspMissed": 0,
-          "trailerReadyMissed": 1
+          "dailyYes": 14,
+          "dailyNo": 2,
+          "pct": 88,
+          "overallYes": 14,
+          "overallNo": 3,
+          "overallPct": 82.4,
+          "trailerInspMissed": 1,
+          "trailerReadyMissed": 0
         },
         {
           "name": "Alfredo Vaquera",
@@ -3684,20 +3670,6 @@
           "trailerReadyMissed": 3
         },
         {
-          "name": "Rolando Flores",
-          "totalMissed": 3,
-          "dailyMissed": 3,
-          "trailerMissed": 0,
-          "dailyYes": 15,
-          "dailyNo": 3,
-          "pct": 83,
-          "overallYes": 16,
-          "overallNo": 3,
-          "overallPct": 84.2,
-          "trailerInspMissed": 0,
-          "trailerReadyMissed": 0
-        },
-        {
           "name": "Joseph Popillion",
           "totalMissed": 2,
           "dailyMissed": 2,
@@ -3724,6 +3696,34 @@
           "overallPct": 87.5,
           "trailerInspMissed": 0,
           "trailerReadyMissed": 0
+        },
+        {
+          "name": "Allen White",
+          "totalMissed": 2,
+          "dailyMissed": 2,
+          "trailerMissed": 0,
+          "dailyYes": 15,
+          "dailyNo": 2,
+          "pct": 88,
+          "overallYes": 15,
+          "overallNo": 2,
+          "overallPct": 88.2,
+          "trailerInspMissed": 0,
+          "trailerReadyMissed": 0
+        },
+        {
+          "name": "Stefanie Kirschke",
+          "totalMissed": 4,
+          "dailyMissed": 1,
+          "trailerMissed": 3,
+          "dailyYes": 18,
+          "dailyNo": 1,
+          "pct": 95,
+          "overallYes": 32,
+          "overallNo": 4,
+          "overallPct": 88.9,
+          "trailerInspMissed": 0,
+          "trailerReadyMissed": 3
         }
       ],
       "live": true,
