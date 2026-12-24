@@ -3,11 +3,11 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 99,
-  "weekForms": 113,
-  "weekFlagRate": 0,
-  "weekWells": 91,
-  "weekCrews": 29
+  "weekJobs": 122,
+  "weekForms": 139,
+  "weekFlagRate": 1,
+  "weekWells": 112,
+  "weekCrews": 30
  },
  "days": [
   {
@@ -329,10 +329,273 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-23",
+   "forms": 26,
+   "jobs": 23,
+   "flags": 1,
+   "AGT": 23,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Windham A 001",
+   "crew": "Joseph Popillion",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Taken Evans 11F, 6H",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "Walked into Line of Fire, crew member was hammering on the union, when anot",
+   "psms": "Stop Work Authority",
+   "flag": true
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Shackleford",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Shackelford 39-27A",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Scharbeauer ranch 20J",
+   "crew": "Gael Antonio Avila",
+   "cm": "",
+   "note": "Same crew , very good communication with everyone at this location",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Scharbauer ranch 20 j",
+   "crew": "Jerry Gonzales",
+   "cm": "",
+   "note": "Job scope was the same",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Sally E26E 105H",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "Had an issue at the beginning of the job with cactus wanting to enter and d",
+   "psms": "Confined Space Entry",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "SCHARBAUER RANCH 302H",
+   "crew": "Ruben Rojo",
+   "cm": "Shelly Thiel",
+   "note": "Disconnect on horse head",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "RIPPLE UNIT 2 3766DH",
+   "crew": "Ruben Rojo",
+   "cm": "Foreman_East Ops 4",
+   "note": "Disconnect of pipeline for oncoming rig",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "North Brook 38-26 618D",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "North Brook",
+   "crew": "William Jimmy Cooper",
+   "cm": "Thomas Marshall",
+   "note": "Everyone worked together to mitigate hazards",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Norris Unit 32-H 3373JH",
+   "crew": "Otibio Jones",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Norris 32H, 3373JH",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Nobles 3245sh",
+   "crew": "Gael Antonio Avila",
+   "cm": "Shelly Thiel",
+   "note": "Great crew, good communication and the job was done essay",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Morgan-Carleton 24E 195H",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Morgan- Carleton 24E 105",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "Crew complied with directions from canon rep",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Judkins driver 38C 3H",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Judkins",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "Wire line still on location",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Fasken Evans 11F 6H",
+   "crew": "Otibio Jones",
+   "cm": "Foreman_East Ops 6",
+   "note": "Safety meeting with all crew on site",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Cowden 39-03 West Unit 0312Ah",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Cowden 39-03",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Pablo Soto",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-23",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Bryan Medlin",
+   "crew": "Bryan Medlin",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-22",
    "category": "AGT",
