@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 125,
-  "weekForms": 141,
-  "weekFlagRate": 1,
-  "weekWells": 113,
+  "weekJobs": 99,
+  "weekForms": 113,
+  "weekFlagRate": 0,
+  "weekWells": 91,
   "weekCrews": 29
  },
  "days": [
-  {
-   "date": "2026-11-18",
-   "forms": 18,
-   "jobs": 9,
-   "flags": 0,
-   "AGT": 9,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-19",
    "forms": 19,
@@ -5928,105 +5918,6 @@
    "crew": "Humberto Salazar / Bobby Galindo 1099",
    "cm": "Jeff Jones",
    "note": "crew and canon personal worked great together",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WINDHAM 43 3",
-   "crew": "Bryan Medlin / Michael Jobe",
-   "cm": "Brian Murphree",
-   "note": "On 11/17/2026, I technician Bryan Medlin, was assigned to the Windham 43 3",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "STIMSON E17G 107H",
-   "crew": "Andrew Bailey / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "We observed agt being conducted before the well was disconnected",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK X-1G 7H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK X-1F 6H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK UNIT 1273",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NOBLES 3123SH",
-   "crew": "Andrew Bailey / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "Observed agt being conducted prior to well disconnect",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "FLANAGAN 002",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CRAWFORD 27F 106H",
-   "crew": "Humberto Salazar / Raymundo Solis",
-   "cm": "Foreman_West Ops 9",
-   "note": "Job planned and great com\u00fanication",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-18",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ALDWELL M R40 101H",
-   "crew": "Alexander Clubb / Trevor Mckenzie 1099",
-   "cm": "",
-   "note": "Job scope was well conversion",
    "psms": "Operational Discipline",
    "flag": false
   }
