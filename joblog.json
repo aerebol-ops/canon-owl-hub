@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 122,
-  "weekForms": 139,
+  "weekJobs": 103,
+  "weekForms": 117,
   "weekFlagRate": 1,
-  "weekWells": 112,
-  "weekCrews": 30
+  "weekWells": 96,
+  "weekCrews": 26
  },
  "days": [
-  {
-   "date": "2026-11-19",
-   "forms": 19,
-   "jobs": 10,
-   "flags": 1,
-   "AGT": 10,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-20",
    "forms": 31,
@@ -6072,116 +6062,6 @@
    "cm": "Foreman_South Ops 4",
    "note": "Crew completed disconnect following proper safety measures",
    "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 58-17B 2H",
-   "crew": "Hayden Haugh 1099 / Kedrick Mccarter 1099",
-   "cm": "Wes Tankersley",
-   "note": "A leak well and had to change the nipple",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON-SHACKELFORD 15K 11H",
-   "crew": "Larry Jaramillo / Gage Gonzales 1099",
-   "cm": "Abe Espinoza",
-   "note": "Discussed line of fire",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON-SHACKELFORD 15J 10H",
-   "crew": "Larry Jaramillo / Gage Gonzales 1099",
-   "cm": "Abe Espinoza",
-   "note": "WAME, mechanical lifting, breaking cont",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON-SHACKELFORD 15I 9H",
-   "crew": "Larry Jaramillo / Gage Gonzales 1099",
-   "cm": "Abe Espinoza",
-   "note": "Discussed avoiding line of fire",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PRESTON-FREEMAN 15I 109H",
-   "crew": "Raymundo Solis / Michael Jobe",
-   "cm": "Abe Espinoza",
-   "note": "Crew worked in a safe manner taking there time working making sure it was p",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK X-1G 7H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "NAIL TILLMAN E1J 510H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JORDAN O 23-24 2615H",
-   "crew": "Alexander Clubb / Justin Fontenot 1099",
-   "cm": "Jeff Jones",
-   "note": "Job scope was disconnect well for workover to move in",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JAVAID EAST O 40-45 2815H",
-   "crew": "Caleb Smith / Gael \"Antonio\" Avila 1099",
-   "cm": "Shelly Thiel",
-   "note": "The well is known for high h2s, pumper asked us to pen bleeders under air",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-19",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK A-5D 4H",
-   "crew": "Humberto Salazar / Bobby Galindo 1099",
-   "cm": "Jeff Jones",
-   "note": "crew and canon personal worked great together",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]
