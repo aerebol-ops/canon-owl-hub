@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 103,
-  "weekForms": 117,
+  "weekJobs": 81,
+  "weekForms": 95,
   "weekFlagRate": 1,
-  "weekWells": 96,
-  "weekCrews": 26
+  "weekWells": 77,
+  "weekCrews": 24
  },
  "days": [
-  {
-   "date": "2026-11-20",
-   "forms": 31,
-   "jobs": 15,
-   "flags": 3,
-   "AGT": 15,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-21",
    "forms": 4,
@@ -329,10 +319,42 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-24",
+   "forms": 2,
+   "jobs": 2,
+   "flags": 0,
+   "AGT": 2,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-24",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Judkins-Drivee 38C 3H",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-24",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Judkins driver",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-23",
    "category": "AGT",
@@ -5897,171 +5919,6 @@
    "cm": "Abe Espinoza",
    "note": "crew had to disconnect flowlines for workover prep",
    "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WINDHAM 7 #7",
-   "crew": "Larry Jaramillo / Alfredo Vaquera 1099",
-   "cm": "Brian Murphree",
-   "note": "Group worked really well together all third parties looked out for one anot",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 10-19 16H",
-   "crew": "Ruben Rojo / Trevor Mckenzie 1099",
-   "cm": "Foreman_South Ops 3",
-   "note": "Crew was well experienced and informed",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 10-16H",
-   "crew": "Ruben Rojo / Trevor Mckenzie 1099",
-   "cm": "Foreman_South Ops 3",
-   "note": "The crew was once again very knowledgeable about work with great energy",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 1-32 20H",
-   "crew": "Larry Jaramillo / Alfredo Vaquera 1099",
-   "cm": "Bryan Hamilton",
-   "note": "Crew inspected tools prior to using",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "STONE ROBB E45A 1H",
-   "crew": "Caleb Smith / Michael Jobe",
-   "cm": "Foreman_East Ops 9",
-   "note": "Crew didn't have the proper equipment for the spotter had to make them stop",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "STIMSON NAIL W17O 15H",
-   "crew": "Dawson Drake / Robbie Henigan 1099",
-   "cm": "Shelly Thiel",
-   "note": "Disconnect on blow grade well",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHULL CRAWFORD 15MM 113H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK UNIT 1273",
-   "crew": "Humberto Salazar / Bobby Galindo 1099",
-   "cm": "",
-   "note": "Today, was a,very productive day no incidents or injuries to report",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK UNIT 1144",
-   "crew": "Humberto Salazar / Bobby Galindo 1099",
-   "cm": "Jeff Jones",
-   "note": "Job planned , everyone worked safely to complete task",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ONEAL DAVIS 15C 304H",
-   "crew": "Pablo Soto / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "Goff team work and great communication",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MORGAN-OWENS 24G 7H",
-   "crew": "Raymundo Solis / Gael \"Antonio\" Avila 1099",
-   "cm": "Jeff Jones",
-   "note": "We noticed a bleeder valve on the well next to us was opened but still had",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MORGAN-OWENS 24A 1H",
-   "crew": "Raymundo Solis / Gael \"Antonio\" Avila 1099",
-   "cm": "Jeff Jones",
-   "note": "Quick and essay disconnect we'll head",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MIDKIFF NES11N 114H",
-   "crew": "Ralph Forbes / Kedrick Mccarter 1099",
-   "cm": "Wade Russom",
-   "note": "Conducted safety meeting, went over job scope, set up exclusion zones, base",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MABEE FOUNDATION G #2",
-   "crew": "Dawson Drake / Robbie Henigan 1099",
-   "cm": "Shelly Thiel",
-   "note": "A job that was stopped due to unsafe conditions",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-20",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DAVIDSON-HALE 62A 1H",
-   "crew": "Caleb Smith / Michael Jobe",
-   "cm": "Foreman_South Ops 4",
-   "note": "Crew completed disconnect following proper safety measures",
-   "psms": "Mobile Equipment",
    "flag": false
   }
  ]
