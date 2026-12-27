@@ -2,7 +2,7 @@
   "generated": "2026-12-27",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (190 PDFs, 107 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (191 PDFs, 108 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-21",
     "end": "2026-12-27"
@@ -128,6 +128,12 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-27",
+          "failed": [
+            "Windshield cracked"
+          ]
+        },
         "2026-12-14": {
           "date": "2026-12-20",
           "failed": [
@@ -147,16 +153,16 @@
           ]
         }
       },
-      "lastInspected": "2026-12-20",
-      "daysSince": 7,
+      "lastInspected": "2026-12-27",
+      "daysSince": 0,
       "lastFailed": [
         "Windshield cracked"
       ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 6,
-      "status": "hold"
+      "inspections30d": 7,
+      "status": "submitted"
     },
     {
       "unit": 12,
@@ -717,6 +723,26 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Pablo Soto",
+      "key": "PABLO SOTO",
+      "date": "2026-12-27",
+      "time": "12:34",
+      "submitted": "2026-12-27 12:38",
+      "submitDelayMin": 4,
+      "location": "Midland",
+      "address": "3828, West Wall Street, Midland, Texas 79703",
+      "mileage": 34300,
+      "failed": [
+        "Windshield cracked"
+      ],
+      "answered": 14,
+      "damageNote": "Small chip on windshield you can barely see it",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.27.2026_12.38.pdf",
+      "unit": 4,
+      "div": "WTX"
+    },
     {
       "driver": "Raymundo Solis",
       "key": "RAY SOLIS",
@@ -2854,10 +2880,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 88,
+    "inspections": 89,
     "drivers": 18,
-    "withFailure": 40,
-    "failedItems": 66,
+    "withFailure": 41,
+    "failedItems": 67,
     "trucksInspected": 17,
     "trucksAssigned": 17,
     "fullWeeks": 2,
@@ -2871,7 +2897,7 @@
       },
       {
         "item": "Windshield cracked",
-        "n": 14
+        "n": 15
       },
       {
         "item": "Body damage",
