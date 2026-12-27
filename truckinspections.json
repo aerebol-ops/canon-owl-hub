@@ -2,7 +2,7 @@
   "generated": "2026-12-27",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (191 PDFs, 108 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (196 PDFs, 109 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-21",
     "end": "2026-12-27"
@@ -411,7 +411,7 @@
       "since": null,
       "weeks": {
         "2026-12-21": {
-          "date": "2026-12-21",
+          "date": "2026-12-27",
           "failed": []
         },
         "2026-12-07": {
@@ -427,13 +427,13 @@
           ]
         }
       },
-      "lastInspected": "2026-12-21",
-      "daysSince": 6,
+      "lastInspected": "2026-12-27",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": true,
       "cleared": false,
-      "inspections30d": 7,
+      "inspections30d": 8,
       "status": "submitted"
     },
     {
@@ -723,6 +723,24 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Jerry Gonzales",
+      "key": "JERRY GONZALES",
+      "date": "2026-12-27",
+      "time": "14:27",
+      "submitted": "2026-12-27 14:29",
+      "submitDelayMin": 2,
+      "location": "Midland",
+      "address": "1213 Moran St, Midland, TX 79701",
+      "mileage": 25224,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.27.2026_14.29.pdf",
+      "unit": 20,
+      "div": "WTX"
+    },
     {
       "driver": "Pablo Soto",
       "key": "PABLO SOTO",
@@ -2880,7 +2898,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 89,
+    "inspections": 90,
     "drivers": 18,
     "withFailure": 41,
     "failedItems": 67,

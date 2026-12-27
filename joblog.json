@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 81,
-  "weekForms": 95,
-  "weekFlagRate": 1,
-  "weekWells": 77,
-  "weekCrews": 24
+  "weekJobs": 85,
+  "weekForms": 99,
+  "weekFlagRate": 2,
+  "weekWells": 79,
+  "weekCrews": 23
  },
  "days": [
-  {
-   "date": "2026-11-21",
-   "forms": 4,
-   "jobs": 2,
-   "flags": 0,
-   "AGT": 2,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-22",
    "forms": 2,
@@ -329,10 +319,108 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-26",
+   "forms": 8,
+   "jobs": 8,
+   "flags": 1,
+   "AGT": 8,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Shackleford 39-27D 104H",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Shackelford",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "O.W.L Observe / Win / Learn",
+   "crew": "Bryan Medlin",
+   "cm": "",
+   "note": "This was a cellar job the cellar was cleaned out for the crew to replace th",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Nobles 3245SH",
+   "crew": "Gage Gonzales",
+   "cm": "",
+   "note": "Crew preforming ball valve replacement",
+   "psms": "Operational Discipline",
+   "flag": true
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Leonard Revocable trust",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Leonard",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Jordan Lemmons",
+   "crew": "Jordan Lemmons",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-26",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Gael Antonio Avila",
+   "crew": "Gael Antonio Avila",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-24",
    "category": "AGT",
@@ -340,8 +428,8 @@
    "well": "Judkins-Drivee 38C 3H",
    "crew": "Jeremy Norris",
    "cm": "",
-   "note": "",
-   "psms": "",
+   "note": "A great safety briefing with the Rene and David on site reviewing all the r",
+   "psms": "Operational Discipline",
    "flag": false
   },
   {
@@ -5897,28 +5985,6 @@
    "cm": "Rick Parks",
    "note": "Job was rescheduled due to it needing a conversation",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-21",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "XBC GIDDINGS ESTATE 1180H",
-   "crew": "Brianda Sandoval / Robbie Henigan 1099",
-   "cm": "Rick Parks",
-   "note": "Atmospheric Monitoring \u2014 Brianda Sandoval / Robbie Henigan 1099",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-21",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHACKELFORD SPRABERRY UNIT 4103H",
-   "crew": "Brianda Sandoval / Robbie Henigan 1099",
-   "cm": "Abe Espinoza",
-   "note": "crew had to disconnect flowlines for workover prep",
-   "psms": "Atmospheric Monitoring",
    "flag": false
   }
  ]

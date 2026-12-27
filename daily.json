@@ -1,132 +1,44 @@
 {
-  "date": "2026-12-26",
-  "week": 28,
-  "day": 5,
-  "topicWeek": 5,
-  "displayWeek": 19,
+  "date": "2026-12-28",
+  "week": 29,
+  "day": 1,
+  "topicWeek": 6,
+  "displayWeek": 20,
   "cycle": 3,
   "rotation": {
-    "week": 19,
-    "host": "CALEB",
-    "topic": "Confined Space · Atmospheric Monitoring",
-    "marker": "Christmas Fri 12/25 — trades fine, the morning never goes unhosted"
+    "week": 20,
+    "host": "ALEX",
+    "topic": "Driving · Journey Management",
+    "marker": "New Year's — a driving week, fittingly: everyone home safe, every morning on time"
   },
-  "openingMessage": "Left foot, right foot, breathe — just put one foot in front of the other and keep moving.",
+  "openingMessage": "Attitude is a choice. What you think you can do, whether positive or negative, confidence or scared, will most likely happen.",
   "openingAttribution": "Pat Summitt",
-  "openingWhy": "Fourth location, triple-digit heat, everybody's smoked — don't negotiate with the whole day at once. Next reading. Next valve. Next form. Done right, in order. That's how hard weeks end with every truck in its own driveway.",
+  "openingWhy": "The crew that rolls out of this meeting believing the standard is doable holds it all day. The crew that decides at 5:30 AM that today's a goat rope builds themselves exactly that. You're not predicting your day in here — you're choosing it.",
   "formCounts": [],
-  "leadershipThought": "Nobody protects a location alone. The willingness to carry extra weight, communicate early, and check on the person next to you — that is coaching in action.",
+  "leadershipThought": "Situational awareness is not a skill. It's a habit. You build it before you need it. The drive to location is the first job of the day — and the most dangerous thing most of us will do all week.",
   "yesterdaysJobs": {
-    "date": "2026-12-23",
-    "label": "Wednesday, December 23",
-    "count": 13,
+    "date": "2026-12-26",
+    "label": "Saturday, December 26",
+    "count": 2,
     "flags": 1,
     "groups": [
       {
         "category": "AGT",
         "jobs": [
           {
-            "well": "Morgan- Carleton 24E 105",
-            "jobType": "Morgan- Carleton 24E 105",
-            "crew": "William Jimmy Cooper",
+            "well": "Nobles 3245SH",
+            "jobType": "Nobles 3245SH",
+            "crew": "Gage Gonzales",
             "cm": "",
-            "note": "Crew complied with directions from canon rep",
-            "flag": false
-          },
-          {
-            "well": "RIPPLE UNIT 2 3766DH",
-            "jobType": "RIPPLE UNIT 2 3766DH",
-            "crew": "Ruben Rojo",
-            "cm": "Foreman_East Ops 4",
-            "note": "Disconnect of pipeline for oncoming rig",
-            "flag": false
-          },
-          {
-            "well": "SCHARBAUER RANCH 302H",
-            "jobType": "SCHARBAUER RANCH 302H",
-            "crew": "Ruben Rojo",
-            "cm": "Shelly Thiel",
-            "note": "Disconnect on horse head",
-            "flag": false
-          },
-          {
-            "well": "North Brook",
-            "jobType": "North Brook",
-            "crew": "William Jimmy Cooper",
-            "cm": "Thomas Marshall",
-            "note": "Everyone worked together to mitigate hazards",
-            "flag": false
-          },
-          {
-            "well": "Nobles 3245sh",
-            "jobType": "Nobles 3245sh",
-            "crew": "Gael Antonio Avila",
-            "cm": "Shelly Thiel",
-            "note": "Great crew, good communication and the job was done essay",
-            "flag": false
-          },
-          {
-            "well": "Sally E26E 105H",
-            "jobType": "Sally E26E 105H",
-            "crew": "Luis Zarate",
-            "cm": "",
-            "note": "Had an issue at the beginning of the job with cactus wanting to enter and d",
-            "flag": false
-          },
-          {
-            "well": "Sally E26E 105H",
-            "jobType": "Sally E26E 105H",
-            "crew": "Robert King",
-            "cm": "",
-            "note": "Had an issue at the beginning with cactus wanting to enter and dissect winc",
-            "flag": false
-          },
-          {
-            "well": "Scharbauer ranch 20 j",
-            "jobType": "Scharbauer ranch 20 j",
-            "crew": "Jerry Gonzales",
-            "cm": "",
-            "note": "Job scope was the same",
-            "flag": false
-          },
-          {
-            "well": "Fasken Evans 11F 6H",
-            "jobType": "Fasken Evans 11F 6H",
-            "crew": "Otibio Jones",
-            "cm": "Foreman_East Ops 6",
-            "note": "Safety meeting with all crew on site",
-            "flag": false
-          },
-          {
-            "well": "Scharbeauer ranch 20J",
-            "jobType": "Scharbeauer ranch 20J",
-            "crew": "Gael Antonio Avila",
-            "cm": "",
-            "note": "Same crew , very good communication with everyone at this location",
-            "flag": false
-          },
-          {
-            "well": "",
-            "jobType": "",
-            "crew": "Bryan Medlin",
-            "cm": "",
-            "note": "This was a disconnect job removing the flow line from the well the horses h",
-            "flag": false
-          },
-          {
-            "well": "Taken Evans 11F, 6H",
-            "jobType": "Taken Evans 11F, 6H",
-            "crew": "Larry Jaramillo",
-            "cm": "",
-            "note": "Walked into Line of Fire, crew member was hammering on the union, when anot",
+            "note": "Crew preforming ball valve replacement",
             "flag": true
           },
           {
-            "well": "Judkins",
-            "jobType": "Judkins",
-            "crew": "Robert Henigan",
+            "well": "O.W.L Observe / Win / Learn",
+            "jobType": "O.W.L Observe / Win / Learn",
+            "crew": "Bryan Medlin",
             "cm": "",
-            "note": "Wire line still on location",
+            "note": "This was a cellar job the cellar was cleaned out for the crew to replace th",
             "flag": false
           }
         ]
@@ -134,77 +46,54 @@
     ]
   },
   "formReview": {
-    "date": "2026-12-24",
-    "label": "Thursday 12/24",
+    "date": "2026-12-26",
+    "label": "Saturday 12/26",
     "verdict": "",
     "concerns": [
       {
-        "title": "1099 Baldemar Bracamontes — Ovintiv, H&P 379 (Buzz Hurt 36) — 4:25 PM — H2S Safety Supervision Daily Inspection Form",
-        "quote": "to the FR coveralls question and left the"
-      },
-      {
-        "title": "1099 Baldemar Bracamontes — Ovintiv, H&P 379 (Buzz Hurt 36) — 4:25 PM — H2S Safety Supervision Daily Inspection Form",
-        "quote": "to sufficient mask bags."
-      },
-      {
-        "title": "1099 Baldemar Bracamontes — Ovintiv, H&P 379 (Buzz Hurt 36) — 4:25 PM — H2S Safety Supervision Daily Inspection Form",
-        "quote": ""
-      },
-      {
-        "title": "Bobby Fleming — SM Energy, Junior Mint Drill Out — 4:04 PM — H2S Safety Supervision Daily Inspection Form",
-        "quote": ""
+        "title": "JORDAN LEMMONS — Ovintiv, Buzz Hurt 36 (H&P 379), job 38368, submitted 07:09 PM — H2S detected at 100 PPM during the shift. The job close-out records a gas reading well a",
+        "quote": "Finished running tubing sorry to circulate went up there and tested. Got H2 S got 100 PPM diverted it from the gumbo and retested after about an hour went down to zero."
       }
     ]
   },
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
-  "exxonMoments": "<strong>Good communication and teamwork, proper review of the LMRA and job scope, a</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Stefanie Kirschke / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Continue maintaining clear communication and completing all safety checks before and during the job to ensure hazards are identified and controlled.</span><br><br><strong>Disconnect operations were completed without issues</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Stefanie Kirschke / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Build on today’s success by reviewing the job sequence with the crew before the next disconnect and identifying any opportunities to improve.</span><br><br><strong>Blew down the well and tested got some benzene so let it air out and got 0s</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Jordan Lemmons / Kedrick Mccarter 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Talked with mt and found out it was just a well bleed down and that was jt.</span><br><br><strong>Disconnect and flange connection</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Gage Gonzales 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>No high benzene or other gasses present on work zone before and after break.</span><br><br><strong>Job was completed safely with no accident, great communication between all</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Great communication between all crews to ensure both wells were disconnected safely and simultaneously.</span>",
+  "exxonMoments": "<strong>Health safety meeting discussed exclusion zone, and job scope</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ralph Forbes / William \"Jimmy\" Cooper 1099]</span> <span style='font-size:12px;color:#666;'>(Driving)</span><br><span style='font-size:13px;'>Informed how arriving to location and what to do before job starts by company man. Park off to the side . When crew is on location in discussion is head of where placement is going to be of all equipment and vehicles ground guides are to be used at all times no driving on site without them.</span><br><br><strong>Crew had a pre task meeting highlighting potential triggers, all safety pre</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ruben Rojo / Baldemar Bracomontes 1099]</span> <span style='font-size:12px;color:#666;'>(Driving)</span><br><span style='font-size:13px;'>All vehicles and trailers were set up neatly, all exclusion zones were made aware.</span><br><br><strong>Set up for vehicle placement went well with spotters backing them in</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Ralph Forbes]</span> <span style='font-size:12px;color:#666;'>(Driving)</span><br><span style='font-size:13px;'>Set up for vehicle placement went well with spotters backing them in</span><br><br><strong>Held a pre-job safety meeting to discuss the well we would be working on, r</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Dawson Drake / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>Continue improving communication, staying proactive in identifying potential hazards, and maintaining the same level of safety awareness throughout every job.</span><br><br><strong>Crew maintained awareness of changing conditions and equipment movement dur</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Stefanie Kirschke / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>Review task assignments before starting to reduce downtime and confusion.</span>",
   "fieldNews": [
     {
       "type": "good",
-      "week": 28,
-      "level": null,
-      "curated": true,
-      "headline": "New yard, same team: Exxon trailers move to Midland",
-      "detail": "Exxon trailers, the 600 series, are moving to our new Midland yard at 3818 W Wall. When your Exxon job is complete, you'll drop the trailer there, in order from 601 to 610 and on. A layout and a map for getting in and out of the yard, plus the journey plan between the yard and the field, are coming. Morning meetings stay at both shops. Exxon crews will mostly be local to Midland and Odessa, and the list comes out over the next few days. Everyone gets a primary assignment, and we'll still mix clients and jobs when the work calls for it. A tremendous amount of work went into this, and we're excited to carry on together. SM drillouts start this afternoon and evening and run 24 hours a day for 3 to 5 days or more. Most maintenance clients are doing critical work only, and we'll keep you posted. Merry Christmas to you and your families. Stagger your departures and keep a mile between crews.",
-      "psms": "Journey Management · Teamwork"
-    },
-    {
-      "type": "good",
-      "week": 28,
-      "level": null,
-      "curated": true,
-      "headline": "Christmas week: thank the people at home",
-      "detail": "We had a good year because each of us took responsibility and we backed each other up. Our families backed us up too. Call or text them today. Tell them you appreciate them and you're looking forward to the weekend together. We expect drilling and completions to run through Christmas weekend, with SM drillouts in the next day or two. So talk about the plan at home early, tell your Lead what you've got going on, and check on anybody who's far from family. Stay diligent and smart. We all go home.",
-      "psms": "Family · Teamwork"
-    },
-    {
-      "type": "good",
-      "headline": "William Jimmy Cooper — Crew complied with directions from canon rep",
-      "detail": "Verify conditions, brief all personnel, and leave the location better than you found it.",
+      "headline": "Gage Gonzales — Crew preforming ball valve replacement",
+      "detail": "Job completed without incident.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Raymundo Solis — Communication with MT a valve wasn't holding pressure called out Cactus to",
-      "detail": "Nothing, everything went well.",
+      "headline": "Ralph Forbes — Had safety meeting and discussed job scope",
+      "detail": "Try and find something to improve on daily.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Dawson Drake — The communication on location was amazing",
-      "detail": "The communication on location was amazing.",
+      "headline": "Alfredo Vaquera — Crew was very observant about life-saving rules and our escape plan in case",
+      "detail": "Very little room for improvement the Crew worked outstanding with all third parties.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Jordan Lemmons — Job completed as expected and safely crew disconnected the well and we test",
-      "detail": "Job completed and had no accidents and crew understood the assignment thanks to a pumpers help to translate for us.",
-      "psms": "Atmospheric Monitoring",
+      "headline": "Kedrick Mccarter — They just changed out the packing rubber",
+      "detail": "The job was completed and everyone was efficient in their task at hand making sure the work environment and the job was completed safely.",
+      "psms": "Operational Discipline",
+      "level": null
+    },
+    {
+      "type": "good",
+      "headline": "Ruben Rojo — A reconnect of parts on wellhead",
+      "detail": "Bring another charger.",
+      "psms": "Operational Discipline",
       "level": null
     },
     {
@@ -215,8 +104,8 @@
       "psms": "OWL Program"
     }
   ],
-  "todaysChallenge": "The best hand on location can't watch every line. Today, make one deliberate hand-off: tell the next person exactly what you checked and what you're not sure of.",
-  "todaysChallengeSubtext": "“Talent wins games, but teamwork and intelligence win championships.” — Michael Jordan",
+  "todaysChallenge": "Do one thing today nobody asked for: re-walk the location before you leave, top off the truck for the next shift, double-check the SCBA the checklist already passed. The extra mile is empty — be on it.",
+  "todaysChallengeSubtext": "“There are no traffic jams along the extra mile.” — Roger Staubach",
   "compliance": {
     "weekOf": "Week of December 21, 2026",
     "metrics": [
