@@ -2,7 +2,7 @@
   "generated": "2026-12-28",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (204 PDFs, 113 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (210 PDFs, 116 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-28",
     "end": "2027-01-03"
@@ -177,6 +177,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-28": {
+          "date": "2026-12-28",
+          "failed": []
+        },
         "2026-12-14": {
           "date": "2026-12-20",
           "failed": []
@@ -190,14 +194,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-20",
-      "daysSince": 8,
+      "lastInspected": "2026-12-28",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 7,
-      "status": "hold"
+      "inspections30d": 8,
+      "status": "submitted"
     },
     {
       "unit": 13,
@@ -445,6 +449,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-28": {
+          "date": "2026-12-28",
+          "failed": []
+        },
         "2026-12-21": {
           "date": "2026-12-22",
           "failed": []
@@ -462,14 +470,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-22",
-      "daysSince": 6,
+      "lastInspected": "2026-12-28",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 4,
-      "status": "hold"
+      "inspections30d": 5,
+      "status": "submitted"
     },
     {
       "unit": 7,
@@ -511,6 +519,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-28": {
+          "date": "2026-12-28",
+          "failed": []
+        },
         "2026-12-07": {
           "date": "2026-12-13",
           "failed": []
@@ -520,14 +532,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-13",
-      "daysSince": 15,
+      "lastInspected": "2026-12-28",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 4,
-      "status": "hold"
+      "inspections30d": 5,
+      "status": "submitted"
     },
     {
       "unit": 10,
@@ -730,6 +742,60 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Larry Jaramillo",
+      "key": "LARRY JARAMILLO",
+      "date": "2026-12-28",
+      "time": "13:37",
+      "submitted": "2026-12-28 13:40",
+      "submitDelayMin": 3,
+      "location": "Unnamed Road, Jal, NM 88252",
+      "address": "Unnamed Road, Jal, NM 88252",
+      "mileage": 29712,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "None",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.28.2026_13.40.pdf",
+      "unit": 12,
+      "div": "WTX"
+    },
+    {
+      "driver": "Caleb Smith",
+      "key": "CALEB SMITH",
+      "date": "2026-12-28",
+      "time": "13:33",
+      "submitted": "2026-12-28 13:37",
+      "submitDelayMin": 4,
+      "location": "Andrews shop",
+      "address": "CSRHI ANDREWS SHOP | 2060, Se 5501, Andrews, Texas 79714",
+      "mileage": 16359,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.28.2026_13.37.pdf",
+      "unit": 9,
+      "div": "ETX"
+    },
+    {
+      "driver": "Justin Pack",
+      "key": "JUSTIN PACK",
+      "date": "2026-12-28",
+      "time": "12:53",
+      "submitted": "2026-12-28 12:56",
+      "submitDelayMin": 3,
+      "location": "Mt Pleasant",
+      "address": "621 Co Rd 1153, Mt Pleasant, TX 75455",
+      "mileage": 16606,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "The plastic on the tailgate is scratched but it has been for awhile",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.28.2026_12.56.pdf",
+      "unit": 6,
+      "div": "ETX"
+    },
     {
       "driver": "Jimmy White",
       "key": "JIMMY WHITE",
@@ -2983,7 +3049,7 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 94,
+    "inspections": 97,
     "drivers": 18,
     "withFailure": 43,
     "failedItems": 71,

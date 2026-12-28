@@ -2,7 +2,7 @@
   "source": "Monthly Employee Form Compliance Reports \u2014 current month scored live from the daily compliance worksheets",
   "generated": "2026-12-28",
   "ytdPct": 86.9,
-  "ytdMissed": 2225,
+  "ytdMissed": 2230,
   "months": [
     {
       "month": "January 2026",
@@ -3458,25 +3458,25 @@
       "month": "December 2026",
       "year": 2026,
       "monthNum": 12,
-      "compliancePct": 94.2,
-      "overallPct": 93.3,
-      "overallYesTotal": 1368,
-      "overallNoTotal": 99,
-      "trailerInspYes": 253,
-      "trailerReadyYes": 231,
-      "missedTotal": 107,
-      "dailyNo": 54,
+      "compliancePct": 93.8,
+      "overallPct": 93.0,
+      "overallYesTotal": 1385,
+      "overallNoTotal": 104,
+      "trailerInspYes": 256,
+      "trailerReadyYes": 234,
+      "missedTotal": 112,
+      "dailyNo": 59,
       "trailerInspNo": 10,
       "trailerReadyNo": 35,
-      "problemRows": 156,
+      "problemRows": 163,
       "blanks": 19,
       "employees": 78,
-      "cleanEmployees": 42,
-      "dailyYesTotal": 884,
-      "dailyNoTotal": 54,
-      "rawRows": 1371,
-      "daysCovered": 26,
-      "sheetsInMonth": 26,
+      "cleanEmployees": 41,
+      "dailyYesTotal": 895,
+      "dailyNoTotal": 59,
+      "rawRows": 1408,
+      "daysCovered": 27,
+      "sheetsInMonth": 27,
       "byDay": [
         {
           "date": "12/1",
@@ -3607,20 +3607,25 @@
           "date": "12/26",
           "missed": 7,
           "pct": 73
+        },
+        {
+          "date": "12/27",
+          "missed": 5,
+          "pct": 69
         }
       ],
       "watch": [
         {
           "name": "Benjamin Boutte",
-          "totalMissed": 11,
-          "dailyMissed": 11,
+          "totalMissed": 12,
+          "dailyMissed": 12,
           "trailerMissed": 0,
           "dailyYes": 18,
-          "dailyNo": 11,
-          "pct": 62,
+          "dailyNo": 12,
+          "pct": 60,
           "overallYes": 20,
-          "overallNo": 11,
-          "overallPct": 64.5,
+          "overallNo": 12,
+          "overallPct": 62.5,
           "trailerInspMissed": 0,
           "trailerReadyMissed": 0
         },
@@ -3629,12 +3634,12 @@
           "totalMissed": 10,
           "dailyMissed": 2,
           "trailerMissed": 8,
-          "dailyYes": 14,
+          "dailyYes": 15,
           "dailyNo": 2,
           "pct": 88,
-          "overallYes": 20,
+          "overallYes": 21,
           "overallNo": 10,
-          "overallPct": 66.7,
+          "overallPct": 67.7,
           "trailerInspMissed": 2,
           "trailerReadyMissed": 6
         },
@@ -3650,6 +3655,20 @@
           "overallNo": 5,
           "overallPct": 73.7,
           "trailerInspMissed": 1,
+          "trailerReadyMissed": 0
+        },
+        {
+          "name": "Larry Taylor",
+          "totalMissed": 8,
+          "dailyMissed": 8,
+          "trailerMissed": 0,
+          "dailyYes": 24,
+          "dailyNo": 8,
+          "pct": 75,
+          "overallYes": 26,
+          "overallNo": 8,
+          "overallPct": 76.5,
+          "trailerInspMissed": 0,
           "trailerReadyMissed": 0
         },
         {
@@ -3681,16 +3700,16 @@
           "trailerReadyMissed": 4
         },
         {
-          "name": "Larry Taylor",
-          "totalMissed": 6,
-          "dailyMissed": 6,
+          "name": "Allen White",
+          "totalMissed": 3,
+          "dailyMissed": 3,
           "trailerMissed": 0,
-          "dailyYes": 23,
-          "dailyNo": 6,
-          "pct": 79,
-          "overallYes": 25,
-          "overallNo": 6,
-          "overallPct": 80.6,
+          "dailyYes": 15,
+          "dailyNo": 3,
+          "pct": 83,
+          "overallYes": 15,
+          "overallNo": 3,
+          "overallPct": 83.3,
           "trailerInspMissed": 0,
           "trailerReadyMissed": 0
         },
@@ -3713,12 +3732,12 @@
           "totalMissed": 4,
           "dailyMissed": 2,
           "trailerMissed": 2,
-          "dailyYes": 21,
+          "dailyYes": 22,
           "dailyNo": 2,
-          "pct": 91,
-          "overallYes": 26,
+          "pct": 92,
+          "overallYes": 27,
           "overallNo": 4,
-          "overallPct": 86.7,
+          "overallPct": 87.1,
           "trailerInspMissed": 1,
           "trailerReadyMissed": 1
         },
@@ -3735,24 +3754,10 @@
           "overallPct": 87.2,
           "trailerInspMissed": 0,
           "trailerReadyMissed": 4
-        },
-        {
-          "name": "Barthol Caesar",
-          "totalMissed": 2,
-          "dailyMissed": 2,
-          "trailerMissed": 0,
-          "dailyYes": 12,
-          "dailyNo": 2,
-          "pct": 86,
-          "overallYes": 14,
-          "overallNo": 2,
-          "overallPct": 87.5,
-          "trailerInspMissed": 0,
-          "trailerReadyMissed": 0
         }
       ],
       "live": true,
-      "throughDate": "12/26"
+      "throughDate": "12/27"
     }
   ]
 }
