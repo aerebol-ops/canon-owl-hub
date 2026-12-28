@@ -1,19 +1,13 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (196 PDFs, 109 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (199 PDFs, 111 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
-    "start": "2026-12-21",
-    "end": "2026-12-27"
+    "start": "2026-12-28",
+    "end": "2027-01-03"
   },
   "weeks": [
-    {
-      "start": "2026-11-16",
-      "end": "2026-11-22",
-      "label": "11/16–11/22",
-      "current": false
-    },
     {
       "start": "2026-11-23",
       "end": "2026-11-29",
@@ -42,6 +36,12 @@
       "start": "2026-12-21",
       "end": "2026-12-27",
       "label": "12/21–12/27",
+      "current": false
+    },
+    {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "12/28–1/3",
       "current": true
     }
   ],
@@ -76,13 +76,13 @@
         }
       },
       "lastInspected": "2026-12-27",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 6,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 3,
@@ -93,6 +93,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": "2026-10-29",
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-27",
+          "failed": []
+        },
         "2026-12-14": {
           "date": "2026-12-20",
           "failed": []
@@ -110,13 +114,13 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-20",
-      "daysSince": 7,
+      "lastInspected": "2026-12-27",
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
       "cleared": false,
-      "inspections30d": 7,
+      "inspections30d": 8,
       "status": "hold"
     },
     {
@@ -154,15 +158,15 @@
         }
       },
       "lastInspected": "2026-12-27",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [
         "Windshield cracked"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 7,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 12,
@@ -187,7 +191,7 @@
         }
       },
       "lastInspected": "2026-12-20",
-      "daysSince": 7,
+      "daysSince": 8,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -213,7 +217,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 26,
+      "daysSince": 27,
       "lastFailed": [
         "Body damage",
         "Registration/insurance card missing"
@@ -247,13 +251,13 @@
         }
       },
       "lastInspected": "2026-12-21",
-      "daysSince": 6,
+      "daysSince": 7,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 5,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 17,
@@ -287,23 +291,16 @@
           "failed": [
             "Tire tread"
           ]
-        },
-        "2026-11-16": {
-          "date": "2026-11-16",
-          "failed": [
-            "Tire tread",
-            "Registration/insurance card missing"
-          ]
         }
       },
       "lastInspected": "2026-12-27",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 8,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 18,
@@ -340,14 +337,10 @@
             "Tires under-inflated",
             "Dashboard warning light on"
           ]
-        },
-        "2026-11-16": {
-          "date": "2026-11-16",
-          "failed": []
         }
       },
       "lastInspected": "2026-12-20",
-      "daysSince": 7,
+      "daysSince": 8,
       "lastFailed": [
         "Tire tread"
       ],
@@ -366,6 +359,13 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": "2026-11-13",
       "weeks": {
+        "2026-12-21": {
+          "date": "2026-12-27",
+          "failed": [
+            "Tires under-inflated",
+            "Tire tread"
+          ]
+        },
         "2026-12-14": {
           "date": "2026-12-19",
           "failed": [
@@ -389,8 +389,8 @@
           ]
         }
       },
-      "lastInspected": "2026-12-19",
-      "daysSince": 8,
+      "lastInspected": "2026-12-27",
+      "daysSince": 1,
       "lastFailed": [
         "Tires under-inflated",
         "Tire tread"
@@ -398,7 +398,7 @@
       "confirmation": null,
       "thisWeek": false,
       "cleared": false,
-      "inspections30d": 9,
+      "inspections30d": 10,
       "status": "hold"
     },
     {
@@ -428,13 +428,13 @@
         }
       },
       "lastInspected": "2026-12-27",
-      "daysSince": 0,
+      "daysSince": 1,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 8,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 6,
@@ -460,20 +460,16 @@
         "2026-11-23": {
           "date": "2026-11-29",
           "failed": []
-        },
-        "2026-11-16": {
-          "date": "2026-11-21",
-          "failed": []
         }
       },
       "lastInspected": "2026-12-22",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 4,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 7,
@@ -494,7 +490,7 @@
         }
       },
       "lastInspected": "2026-12-14",
-      "daysSince": 13,
+      "daysSince": 14,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -521,7 +517,7 @@
         }
       },
       "lastInspected": "2026-12-13",
-      "daysSince": 14,
+      "daysSince": 15,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -551,16 +547,16 @@
         }
       },
       "lastInspected": "2026-12-22",
-      "daysSince": 5,
+      "daysSince": 6,
       "lastFailed": [
         "Body damage",
         "Windshield cracked"
       ],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 3,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 11,
@@ -589,13 +585,13 @@
         }
       },
       "lastInspected": "2026-12-21",
-      "daysSince": 6,
+      "daysSince": 7,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": true,
+      "thisWeek": false,
       "cleared": false,
       "inspections30d": 4,
-      "status": "submitted"
+      "status": "hold"
     },
     {
       "unit": 14,
@@ -612,7 +608,7 @@
         }
       },
       "lastInspected": "2026-12-01",
-      "daysSince": 26,
+      "daysSince": 27,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -653,7 +649,7 @@
         }
       },
       "lastInspected": "2026-12-20",
-      "daysSince": 7,
+      "daysSince": 8,
       "lastFailed": [],
       "confirmation": null,
       "thisWeek": false,
@@ -723,6 +719,45 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Tyrell Sanders",
+      "key": "TYRELL SANDERS",
+      "date": "2026-12-27",
+      "time": "22:05",
+      "submitted": "2026-12-27 22:08",
+      "submitDelayMin": 3,
+      "location": "Andrews",
+      "address": "125, Se 1901, Andrews, Texas 79714",
+      "mileage": 39348,
+      "failed": [
+        "Tires under-inflated",
+        "Tire tread"
+      ],
+      "answered": 14,
+      "damageNote": "Last person who had truck 19",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.27.2026_22.08.pdf",
+      "unit": 19,
+      "div": "WTX"
+    },
+    {
+      "driver": "Humberto Marquez Salazar",
+      "key": "HUMBERTO MARQUEZ SALAZAR",
+      "date": "2026-12-27",
+      "time": "17:51",
+      "submitted": "2026-12-27 17:53",
+      "submitDelayMin": 2,
+      "location": "Odessa",
+      "address": "4805 Corral Ct, Odessa, TX 79762",
+      "mileage": 28143,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.27.2026_17.53.pdf",
+      "unit": 3,
+      "div": "WTX"
+    },
     {
       "driver": "Jerry Gonzales",
       "key": "JERRY GONZALES",
@@ -2898,32 +2933,32 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 90,
+    "inspections": 92,
     "drivers": 18,
-    "withFailure": 41,
-    "failedItems": 67,
+    "withFailure": 42,
+    "failedItems": 69,
     "trucksInspected": 17,
     "trucksAssigned": 17,
-    "fullWeeks": 2,
-    "truckWeeks": 34,
-    "truckWeeksHit": 24,
-    "truckWeeksMissed": 10,
+    "fullWeeks": 3,
+    "truckWeeks": 51,
+    "truckWeeksHit": 34,
+    "truckWeeksMissed": 17,
     "byItem": [
       {
         "item": "Tire tread",
-        "n": 22
+        "n": 23
       },
       {
         "item": "Windshield cracked",
         "n": 15
       },
       {
-        "item": "Body damage",
+        "item": "Tires under-inflated",
         "n": 10
       },
       {
-        "item": "Tires under-inflated",
-        "n": 9
+        "item": "Body damage",
+        "n": 10
       },
       {
         "item": "Registration/insurance card missing",

@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 85,
-  "weekForms": 99,
+  "weekJobs": 80,
+  "weekForms": 93,
   "weekFlagRate": 2,
-  "weekWells": 79,
-  "weekCrews": 23
+  "weekWells": 75,
+  "weekCrews": 22
  },
  "days": [
-  {
-   "date": "2026-11-22",
-   "forms": 2,
-   "jobs": 1,
-   "flags": 0,
-   "AGT": 1,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-23",
    "forms": 18,
@@ -5974,17 +5964,6 @@
    "cm": "Shelly Thiel",
    "note": "Very well use of life-saving rules on the Crew wow forklift in motion Crew",
    "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-22",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "XBC GIDDINGS ESTATE 1301H",
-   "crew": "Dawson Drake / Marcos Morales 1099",
-   "cm": "Rick Parks",
-   "note": "Job was rescheduled due to it needing a conversation",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]
