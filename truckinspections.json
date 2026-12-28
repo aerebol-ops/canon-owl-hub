@@ -2987,28 +2987,32 @@
     ]
   },
   "report": {
-    "subject": "Truck Inspection Review – Week of 12/14–12/20/2026: 59%, 4 failed items",
-    "received": "2026-12-22T09:06",
+    "subject": "Truck Inspection Review – Week of 12/21–12/27/2026: 59%, 5 failed items",
+    "received": "2026-12-28T07:51",
     "month": null,
-    "label": "Weekly Review — Week of 12/14–12/20",
-    "summary": "Compliance this week (Mon 12/14–Sun 12/20) was 59%: 10 of 17 assigned trucks inspected, down from 82% (14 of 17) the week before. Month-to-date it is 76% (39 of 51 truck-weeks), against 21% in November. 10 forms came in this week, and 3 of them had a failed item (4 failed items in total).",
+    "label": "Weekly Review — Week of 12/21–12/27",
+    "summary": "Compliance for 12/21-12/27 was 59%: 10 of 17 assigned trucks inspected, the same as the week before (10 of 17). December month-to-date (weeks 11/30-12/27) is 49 of 68 truck-weeks (72%), up from about 22% in November. Since 10/01 it is 65 of 221 (29%). This week had 5 failed items on 3 of 11 forms, against 4 failed items on 3 of 10 forms the week before. Forms came in only on 12/21-12/22 and 12/27. None were submitted 12/23-12/26.",
     "topActions": [
-      "Unit 19 (Tyrell Sanders): tires are failing. Tires underinflated and tread not acceptable on every form from 12/03 to 12/19 (7 forms, 36,427→38,371 mi). They wrote on 12/02 that they need new tires. Get them replaced.",
-      "Unit 18 (Stefanie Kirschke): tread is failing. Tread not acceptable on every form from 12/01 to 12/20 (7 forms, now 36,421 mi). The windshield crack has passed since 12/13 with no repair noted; confirm it was fixed.",
-      "Missing drivers: Ruben Rojo (unit 13) has never submitted a form since 10/01. Jimmy White (unit 10) and Brey Rasco (unit 14) have missed 2 weeks in a row. Justin Pack (6) and Caleb Smith (9) missed this week. Dawson Drake (15) and Jerry Gonzales (20) inspected on Monday 12/21, so those forms count toward next week.",
-      "Unit 4 (Pablo Soto): windshield chip still open. They have reported the same small chip on every form since 12/01, most recently 12/20. Decide whether to repair it."
+      "Unit 19 (Tyrell Sanders): replace the tires. Tire inflation and tread have failed on every form since 12/03 (9 in a row). Tread has failed since 12/02. The truck has been driven 1,876 miles since 12/13 (37,472 to 39,348).",
+      "Unit 10 (Jimmy White): get a written account of the new damage. On 12/22 they marked body damage and a windshield defect, with 2 photos. Their note doesn't say what happened, how, or where.",
+      "Follow up on the 7 trucks with no inspection this week: Daniel Medrano (7), Caleb Smith (9), Larry Jaramillo (12), Ruben Rojo (13), Brey Rasco (14), Josh Blassingame (16) and Stefanie Kirschke (18). Ruben Rojo has never submitted one. Brey Rasco has missed 3 weeks in a row, Caleb Smith 2.",
+      "Unit 18 (Stefanie Kirschke): check the tires and windshield. Tread failed on all 7 of her December forms, and she skipped this week. The windshield crack reported 11/08-12/07 has been marked OK since 12/13, with no repair noted.",
+      "Update the truck unit list (last updated 11/17). Ray Solis is in a different truck (mileage dropped from 36,198 to 3,791). Ralph Forbes submits weekly but isn't on the list. On 12/01 Caleb Smith inspected unit 13, which is Ruben Rojo's truck."
     ],
     "dataQuality": [
-      "Ray Solis (unit 2 on the list) has been in 3 trucks. Their readings were 32,871 on 11/05 and 36,198 on 12/01, then 21,565–21,656 on 12/03–12/04, then 1,633–2,786 on 12/13–12/20. Confirm which unit they drives now, and whether a new truck was issued.",
-      "Caleb Smith submitted two trucks on 12/01. At 9:13 AM they reported 21,458 mi with body damage and no registration card; at 12:55 PM they reported 13,409 mi. The 21,458-mi truck next appears under Ray Solis on 12/03 (21,565 mi).",
-      "Jimmy White's mileage dropped from 34,324 (12/01, rock chip to the windshield on Hwy 176) to 23,718 (12/04, Kilgore). That is a different truck. Brey Rasco reported 23,486 on 12/01, so it may be their unit 14 (likely, not confirmed).",
-      "Identical mileage: Stefanie Kirschke reported 33,045 on both 12/02 and 12/03.",
-      "Forms that contradict themselves: Tyrell Sanders marks \"no visible body damage\" but attaches a damage photo and blames the previous driver on every December form. Daniel Medrano (12/07, tailgate ding) and Justin Pack (12/07, tailgate scratches) described damage while marking \"no damage\". Ralph Forbes marked body damage on every form from 12/02 to 12/13 with no description or photo.",
-      "Items that passed later with no repair noted: Stefanie Kirschke's windshield (fail 11/08, pass 11/16, fail 11/23–12/07, pass 12/13 on); Bryan Medlin's tread (fail 11/16–12/04, pass 12/13 on); Jerry Gonzales's headlight (fail 12/13, pass 12/21). Ask for a repair note or receipt.",
-      "A likely entry error: Josh Blassingame's 12/09 form marks all 9 exterior items as failed. Their 12/20 form passes everything. Confirm with them.",
-      "Not on the unit list: Ralph Forbes (6 forms, 13,061→14,986 mi), Alexander Clubb (11/18) and Jacob Hernandez (11/12, unit 19 by mileage). \"Kelby Hammer Training\" (12/07, 24 mi, Kilgore) looks like a test or training submission. Add these drivers to the unit list if they have assigned trucks.",
-      "Forms with no address: Humberto Marquez-Salazar (12/02) and Ray Solis (12/03).",
-      "Duplicates: the three \"(1)\" files from November (11/02, 11/05, 11/18) have the same text as their originals and are counted once. There are no duplicates in December."
+      "Ray Solis switches trucks. Their mileage reads 36,198 (12/01), then 21,565-21,656 (12/03-12/04), then 1,633 to 3,791 (12/13-12/27). That is three trucks. The low-mileage truck doesn't match any unit on the list, and unit 2's condition is unknown since 12/01.",
+      "Jimmy White's 12/04 form reads 23,718 miles at CSRHI Kilgore. Their other forms read 34,324 and 37,692, so that inspection was likely of a yard or spare truck.",
+      "Caleb Smith filed two forms on 12/01: unit 13 at 21,458 (Ruben Rojo's truck) and unit 9 at 13,409.",
+      "Kelby Hammer \"Training\", 12/07, 24 miles, Kilgore: likely a test submission or a brand-new truck.",
+      "Joshua Blassingame, 12/09: all 9 exterior items marked No, all interior Yes, with no description or photos. Their 12/20 form passes everything. This looks like a form filled in wrong.",
+      "Body damage marked OK while the note describes damage: Tyrell Sanders (unit 19, every form since 11/13), Justin Pack, Daniel Medrano, Larry Jaramillo (tailgates).",
+      "Body damage marked failed with no description or photo: Ralph Forbes, on 5 of 6 December forms.",
+      "Defects that cleared with no repair noted: unit 17 tread and unit 18 windshield (both OK from 12/13). Confirm the repairs were actually done.",
+      "Duplicates: three \" (1)\" copies in the old folder (11/02, 11/05, 11/18). Each matches its original and was counted once. None in December.",
+      "Mileage: no meter goes backwards within one truck, and no two drivers share a reading in December.",
+      "Update COMPANY TRUCK UNIT NUMBERS.xlsx with Ray Solis's current truck, Ralph Forbes's truck, and who has units 13 and 22.",
+      "Add a required Unit # field to the form.",
+      "Have drivers describe damage and attach a photo whenever a box fails, and record repairs when a defect clears."
     ]
   },
   "confirmations": [],
