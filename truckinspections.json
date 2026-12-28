@@ -2,7 +2,7 @@
   "generated": "2026-12-28",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (199 PDFs, 111 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (201 PDFs, 113 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-28",
     "end": "2027-01-03"
@@ -480,6 +480,10 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-28": {
+          "date": "2026-12-28",
+          "failed": []
+        },
         "2026-12-14": {
           "date": "2026-12-14",
           "failed": []
@@ -489,14 +493,14 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-14",
-      "daysSince": 14,
+      "lastInspected": "2026-12-28",
+      "daysSince": 0,
       "lastFailed": [],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 2,
-      "status": "hold"
+      "inspections30d": 3,
+      "status": "submitted"
     },
     {
       "unit": 9,
@@ -534,6 +538,13 @@
       "vehicle": "2026 GMC Sierra 2500HD",
       "since": null,
       "weeks": {
+        "2026-12-28": {
+          "date": "2026-12-28",
+          "failed": [
+            "Body damage",
+            "Windshield cracked"
+          ]
+        },
         "2026-12-21": {
           "date": "2026-12-22",
           "failed": [
@@ -546,17 +557,17 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-22",
-      "daysSince": 6,
+      "lastInspected": "2026-12-28",
+      "daysSince": 0,
       "lastFailed": [
         "Body damage",
         "Windshield cracked"
       ],
       "confirmation": null,
-      "thisWeek": false,
+      "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
-      "status": "hold"
+      "inspections30d": 4,
+      "status": "submitted"
     },
     {
       "unit": 11,
@@ -719,6 +730,45 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Jimmy White",
+      "key": "JIMMY WHITE",
+      "date": "2026-12-28",
+      "time": "07:41",
+      "submitted": "2026-12-28 07:47",
+      "submitDelayMin": 6,
+      "location": "Kilgore yard",
+      "address": "CSRHI KILGORE | 1800 Cox Dr, Kilgore, TX 75662",
+      "mileage": 38197,
+      "failed": [
+        "Body damage",
+        "Windshield cracked"
+      ],
+      "answered": 14,
+      "damageNote": "Windshield chip not new happened this summer in WTX. Notes: Rock dent happened on 12/18 Notes: Rock hit mirror happened on 12/18 Notes: All three that were hit, were hit by rocks while driving down highways.",
+      "damagePhotos": 2,
+      "file": "Truck Inspection Form-12.28.2026_07.47.pdf",
+      "unit": 10,
+      "div": "ETX"
+    },
+    {
+      "driver": "Daniel Medrano",
+      "key": "DANIEL MEDRANO",
+      "date": "2026-12-28",
+      "time": "07:40",
+      "submitted": "2026-12-28 07:42",
+      "submitDelayMin": 2,
+      "location": "Kilgore yard",
+      "address": "CSRHI KILGORE | 10 Cox Dr, Kilgore, TX 75662",
+      "mileage": 31621,
+      "failed": [],
+      "answered": 14,
+      "damageNote": "",
+      "damagePhotos": 0,
+      "file": "Truck Inspection Form-12.28.2026_07.42.pdf",
+      "unit": 7,
+      "div": "ETX"
+    },
     {
       "driver": "Tyrell Sanders",
       "key": "TYRELL SANDERS",
@@ -2933,10 +2983,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 92,
+    "inspections": 94,
     "drivers": 18,
-    "withFailure": 42,
-    "failedItems": 69,
+    "withFailure": 43,
+    "failedItems": 71,
     "trucksInspected": 17,
     "trucksAssigned": 17,
     "fullWeeks": 3,
@@ -2950,14 +3000,14 @@
       },
       {
         "item": "Windshield cracked",
-        "n": 15
-      },
-      {
-        "item": "Tires under-inflated",
-        "n": 10
+        "n": 16
       },
       {
         "item": "Body damage",
+        "n": 11
+      },
+      {
+        "item": "Tires under-inflated",
         "n": 10
       },
       {
