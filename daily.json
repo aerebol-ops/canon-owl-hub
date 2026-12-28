@@ -17,28 +17,44 @@
   "formCounts": [],
   "leadershipThought": "Situational awareness is not a skill. It's a habit. You build it before you need it. The drive to location is the first job of the day — and the most dangerous thing most of us will do all week.",
   "yesterdaysJobs": {
-    "date": "2026-12-26",
-    "label": "Saturday, December 26",
-    "count": 2,
-    "flags": 1,
+    "date": "2026-12-27",
+    "label": "Sunday, December 27",
+    "count": 4,
+    "flags": 0,
     "groups": [
       {
         "category": "AGT",
         "jobs": [
           {
-            "well": "Nobles 3245SH",
-            "jobType": "Nobles 3245SH",
-            "crew": "Gage Gonzales",
+            "well": "University 3-19 702h",
+            "jobType": "University 3-19 702h",
+            "crew": "Jordan Lemmons",
             "cm": "",
-            "note": "Crew preforming ball valve replacement",
-            "flag": true
+            "note": "Had to wait for workover to rig down but once finished crew got to work and",
+            "flag": false
           },
           {
-            "well": "O.W.L Observe / Win / Learn",
-            "jobType": "O.W.L Observe / Win / Learn",
-            "crew": "Bryan Medlin",
+            "well": "Leonard revocable",
+            "jobType": "Leonard revocable",
+            "crew": "Jordan Lemmons",
             "cm": "",
-            "note": "This was a cellar job the cellar was cleaned out for the crew to replace th",
+            "note": "Job completed tested the area and got all 0s",
+            "flag": false
+          },
+          {
+            "well": "University 3-19",
+            "jobType": "University 3-19",
+            "crew": "Gael Antonio Avila",
+            "cm": "",
+            "note": "Pretty essay and quick meeting great crew and maintenance tech today",
+            "flag": false
+          },
+          {
+            "well": "Leonard revocable trust",
+            "jobType": "Leonard revocable trust",
+            "crew": "Gael Antonio Avila",
+            "cm": "",
+            "note": "Same crew almost same job, reconditioning a well head",
             "flag": false
           }
         ]
@@ -75,36 +91,36 @@
   "fieldNews": [
     {
       "type": "good",
-      "headline": "Cindy Smith — The Caddo crew replaced the lubricator on this well",
-      "detail": "Communication is key.",
-      "psms": "Operational Discipline",
-      "level": "duck"
-    },
-    {
-      "type": "good",
-      "headline": "Bryan Medlin — This was a cellar job the cellar was cleaned out for the crew to replace th",
-      "detail": "Once the valve was closed and the stand pipe bled off I tested the area with the RKI monitoring system there were no gases detected.",
+      "headline": "Jacob Hernandez — Great communication of job scope to crew",
+      "detail": "Job scope completed safely.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Luis Zarate — Had an issue at the beginning of the job with cactus wanting to enter and d",
-      "detail": "Continue to grow communication with MT and crew.",
-      "psms": "Confined Space Entry",
+      "headline": "Humberto Marquez-Salazar — Crew worked safe , had good verbal communication, use a spotter always when",
+      "detail": "Verify conditions, brief all personnel, and leave the location better than you found it.",
+      "psms": "Mobile Equipment",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Baldemar Bracamontes — Had our pretask meeting outlining all LSRA's associated with the disconnect",
-      "detail": "All LSRA's associated with the task were used properly while using proper hold points.",
-      "psms": "Atmospheric Monitoring",
+      "headline": "Trevor Mckenzie — MT did the job safely and in his method",
+      "detail": "Immediately go talk to MT upon arrival.",
+      "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Robert King — Hooked up to well head to bleed down pressure",
-      "detail": "Completed job scope with no issues.",
+      "headline": "Robert Henigan — Crew was using the pressure washer without a facemask",
+      "detail": "Crew was using the pressure washer without a facemask. We stopped them and asked them to put on a face shield for protect protection.",
+      "psms": "Operational Discipline",
+      "level": null
+    },
+    {
+      "type": "good",
+      "headline": "Jordan Lemmons — Had to wait for workover to rig down but once finished crew got to work and",
+      "detail": "Let the crew know our readings and tests did our meeting and got to work.",
       "psms": "Operational Discipline",
       "level": null
     },

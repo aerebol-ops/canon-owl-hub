@@ -3,10 +3,10 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 80,
-  "weekForms": 93,
+  "weekJobs": 86,
+  "weekForms": 99,
   "weekFlagRate": 2,
-  "weekWells": 75,
+  "weekWells": 80,
   "weekCrews": 22
  },
  "days": [
@@ -319,10 +319,86 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-27",
+   "forms": 6,
+   "jobs": 6,
+   "flags": 0,
+   "AGT": 6,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-27",
+   "category": "AGT",
+   "jobType": "",
+   "well": "University 3-19 702h",
+   "crew": "Jordan Lemmons",
+   "cm": "",
+   "note": "Had to wait for workover to rig down but once finished crew got to work and",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-27",
+   "category": "AGT",
+   "jobType": "",
+   "well": "University 3-19",
+   "crew": "Gael Antonio Avila",
+   "cm": "",
+   "note": "Pretty essay and quick meeting great crew and maintenance tech today",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-27",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Leonard revocable trust",
+   "crew": "Gael Antonio Avila",
+   "cm": "",
+   "note": "Same crew almost same job, reconditioning a well head",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-27",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Leonard revocable",
+   "crew": "Jordan Lemmons",
+   "cm": "",
+   "note": "Job completed tested the area and got all 0s",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-27",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Davis leanard44C 4H",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-27",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Davis",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-26",
    "category": "AGT",
