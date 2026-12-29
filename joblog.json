@@ -3,11 +3,11 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 59,
-  "weekForms": 70,
-  "weekFlagRate": 3,
-  "weekWells": 56,
-  "weekCrews": 17
+  "weekJobs": 83,
+  "weekForms": 98,
+  "weekFlagRate": 2,
+  "weekWells": 78,
+  "weekCrews": 23
  },
  "days": [
   {
@@ -319,10 +319,284 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-28",
+   "forms": 28,
+   "jobs": 24,
+   "flags": 0,
+   "AGT": 24,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "university 3-31 5H",
+   "crew": "Ruben Rojo",
+   "cm": "Bryan Hamilton",
+   "note": "Job was done fast and easy, disconnect of pipeline and valves placed on",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Yater 10K 211",
+   "crew": "Gael Antonio Avila",
+   "cm": "Foreman_East Ops 5",
+   "note": "So far everything went good essay and quick disconnect",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Xbc giddings 1062D",
+   "crew": "Andrew Bailey",
+   "cm": "",
+   "note": "We observed gaskets being replaced on pump line",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "XBC Giddings EST 3071H",
+   "crew": "Robert King",
+   "cm": "Rick Parks",
+   "note": "Valve replaced on wellhead",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "XBC Giddings EST 3049H",
+   "crew": "Robert King",
+   "cm": "Rick Parks",
+   "note": "Changed seal and replaced valve",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "XBC GIDDINGS EST #1062",
+   "crew": "Justin Fontenot",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Williams Eiland 3H 208H",
+   "crew": "Cindy Smith",
+   "cm": "Foreman_East Ops 1",
+   "note": "When we arrived on location there was a workover rig onsite",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Willaims Eiland 3H 208H",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "job canceled due to workover on site",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Strain Ranch 12-1B 2703VH",
+   "crew": "Jeremy Norris",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Strain Ranch 12-1-B 2703VH",
+   "crew": "Cindy Smith",
+   "cm": "Foreman_East Ops 1",
+   "note": "The Zealous crew reconnected as much of the flowline as they could, as more",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "O.W.L Observe / Win / Learn",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "Safety practices utilized",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "KYLE 2600 UNIT 1 2621SH",
+   "crew": "Ruben Rojo",
+   "cm": "Andrew Mcfadden",
+   "note": "Job was done is a safe and effective way, no rushing and no problems on get",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "James O 45-50 4215H",
+   "crew": "Luis Zarate",
+   "cm": "Wes Tankersley",
+   "note": "Crew reconnected wellhead, flowline and injection stack",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "James 4215H",
+   "crew": "Blake Moore",
+   "cm": "",
+   "note": "Crew rigging up backside casing line",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Fasten Evans",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Fasken Evan's",
+   "crew": "Alexander Clubb",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Calvery McDaniels 303H",
+   "crew": "Blake Moore",
+   "cm": "",
+   "note": "Crew disconnected flow line",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Calverley-McDaniels 23C 303H",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Brook N-13WB 202H",
+   "crew": "Alexander Clubb",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Brook",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Blocker Flanagan",
+   "crew": "Jerry Gonzales",
+   "cm": "Foreman_East Ops 1",
+   "note": "We observed a crew do a conversation",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Ruben Rojo",
+   "crew": "Ruben Rojo",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Humberto Marquez-Salazar",
+   "crew": "Humberto Marquez-Salazar",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-28",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Bryan Medlin",
+   "crew": "Bryan Medlin",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-27",
    "category": "AGT",
