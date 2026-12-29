@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 86,
-  "weekForms": 99,
-  "weekFlagRate": 2,
-  "weekWells": 80,
-  "weekCrews": 22
+  "weekJobs": 59,
+  "weekForms": 70,
+  "weekFlagRate": 3,
+  "weekWells": 56,
+  "weekCrews": 17
  },
  "days": [
-  {
-   "date": "2026-11-23",
-   "forms": 18,
-   "jobs": 9,
-   "flags": 2,
-   "AGT": 9,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-24",
    "forms": 32,
@@ -5941,105 +5931,6 @@
    "cm": "",
    "note": "",
    "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WINDHAM R #3",
-   "crew": "Pablo Soto / Bobby Galindo 1099",
-   "cm": "",
-   "note": "Communicated with MC our ETA",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 33 UNIT 1 4014AH",
-   "crew": "Humberto Salazar / Kedrick Mccarter 1099",
-   "cm": "Bjorn Baal",
-   "note": "Job planned, , everyone understood the job , hazards",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TURNER E41C 3H",
-   "crew": "Bryan Medlin / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "On 11/23/2026, I technician Bryan Medlin, was assigned to the Turner E41C 3",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHULL CRAWFORD 15MM 113H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ROCKER B 182H-185H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "PEMBROOK UNIT A115",
-   "crew": "Alexander Clubb / Gael \"Antonio\" Avila 1099",
-   "cm": "Clay Mateo",
-   "note": "Essay meeting, essay and quick job, great people at location",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "LOCKLAR HOLIMAN 28N 114H",
-   "crew": "Bryan Medlin / Justin Fontenot 1099",
-   "cm": "Shelly Thiel",
-   "note": "This was a reconfiguration job",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "KYLE 2600 UNIT 2 2625SH",
-   "crew": "Humberto Salazar / Kedrick Mccarter 1099",
-   "cm": "Andrew Mcfadden",
-   "note": "No near miss, a reconnect on a well",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-23",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CASS COUNTISS 20G 7H",
-   "crew": "Jerry Gonzales / Alfredo Vaquera 1099",
-   "cm": "Shelly Thiel",
-   "note": "Very well use of life-saving rules on the Crew wow forklift in motion Crew",
-   "psms": "Mobile Equipment",
    "flag": false
   }
  ]
