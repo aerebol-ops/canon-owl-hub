@@ -1,0 +1,258 @@
+{
+  "generated": "2026-12-30 00:26",
+  "received": "2026-12-28T08:49",
+  "label": "Shifts by month, Jul – Dec (1–27) 2026",
+  "source": "Matt Croom's shift counts from the daily job boards",
+  "method": "Every tech named in the day or night column of a job row counts as one shift; two techs on one row are two shifts. Unassigned, standby, on hold, cancelled and rescheduled slots are not counted. The current month is partial.",
+  "regions": [
+    {
+      "key": "wtx",
+      "name": "Permian (WTX)",
+      "types": [
+        "Supervision",
+        "Air Job",
+        "Confined Space",
+        "Davit Arm",
+        "Well Testing"
+      ],
+      "months": [
+        {
+          "m": "Jul",
+          "types": {
+            "Supervision": 568,
+            "Air Job": 794,
+            "Confined Space": 0,
+            "Davit Arm": 0,
+            "Well Testing": 0
+          },
+          "total": 1362,
+          "perDay": 45.4,
+          "days": 30,
+          "day": 1129,
+          "night": 233,
+          "people": 61
+        },
+        {
+          "m": "Aug",
+          "types": {
+            "Supervision": 400,
+            "Air Job": 787,
+            "Confined Space": 2,
+            "Davit Arm": 0,
+            "Well Testing": 16
+          },
+          "total": 1205,
+          "perDay": 38.9,
+          "days": 31,
+          "day": 1021,
+          "night": 184,
+          "people": 55
+        },
+        {
+          "m": "Sep",
+          "types": {
+            "Supervision": 366,
+            "Air Job": 966,
+            "Confined Space": 2,
+            "Davit Arm": 10,
+            "Well Testing": 30
+          },
+          "total": 1374,
+          "perDay": 45.8,
+          "days": 30,
+          "day": 1262,
+          "night": 112,
+          "people": 56
+        },
+        {
+          "m": "Oct",
+          "types": {
+            "Supervision": 240,
+            "Air Job": 939,
+            "Confined Space": 6,
+            "Davit Arm": 15,
+            "Well Testing": 4
+          },
+          "total": 1204,
+          "perDay": 38.8,
+          "days": 31,
+          "day": 1127,
+          "night": 77,
+          "people": 49
+        },
+        {
+          "m": "Nov",
+          "types": {
+            "Supervision": 167,
+            "Air Job": 726,
+            "Confined Space": 22,
+            "Davit Arm": 26,
+            "Well Testing": 26
+          },
+          "total": 967,
+          "perDay": 32.2,
+          "days": 30,
+          "day": 920,
+          "night": 47,
+          "people": 43
+        },
+        {
+          "m": "Dec (1–27)",
+          "types": {
+            "Supervision": 155,
+            "Air Job": 639,
+            "Confined Space": 11,
+            "Davit Arm": 32,
+            "Well Testing": 8
+          },
+          "total": 845,
+          "perDay": 31.3,
+          "days": 27,
+          "day": 802,
+          "night": 43,
+          "people": 41
+        }
+      ],
+      "received": "2026-12-28T08:49",
+      "highlights": [
+        "1,362 shifts in Jul (45.4 a day) to 845 in Dec 1–27 (31.3 a day), down 31% per day.",
+        "Dec is on pace for about 970 shifts, about the same daily rate as Nov.",
+        "Biggest gain: Davit Arm, 0 shifts in Jul to 26 in Nov.",
+        "Biggest drop: Supervision, 568 shifts in Jul to 167 in Nov.",
+        "Night shifts: 233 in Jul, 43 in Dec 1–27.",
+        "People working these jobs: 61 in Jul, 41 in Dec 1–27."
+      ]
+    },
+    {
+      "key": "etx",
+      "name": "East Texas",
+      "types": [
+        "Supervision",
+        "Air Job",
+        "Confined Space",
+        "Gate Guard",
+        "HSE / Safety",
+        "Traffic Control",
+        "Inspections"
+      ],
+      "months": [
+        {
+          "m": "Jul",
+          "types": {
+            "Supervision": 118,
+            "Air Job": 1,
+            "Confined Space": 0,
+            "Gate Guard": 5,
+            "HSE / Safety": 2,
+            "Traffic Control": 0,
+            "Inspections": 30
+          },
+          "total": 156,
+          "perDay": 5.2,
+          "days": 30,
+          "day": 127,
+          "night": 29,
+          "people": 22
+        },
+        {
+          "m": "Aug",
+          "types": {
+            "Supervision": 140,
+            "Air Job": 12,
+            "Confined Space": 1,
+            "Gate Guard": 81,
+            "HSE / Safety": 0,
+            "Traffic Control": 0,
+            "Inspections": 31
+          },
+          "total": 265,
+          "perDay": 8.5,
+          "days": 31,
+          "day": 184,
+          "night": 81,
+          "people": 25
+        },
+        {
+          "m": "Sep",
+          "types": {
+            "Supervision": 205,
+            "Air Job": 9,
+            "Confined Space": 0,
+            "Gate Guard": 25,
+            "HSE / Safety": 9,
+            "Traffic Control": 20,
+            "Inspections": 30
+          },
+          "total": 298,
+          "perDay": 9.9,
+          "days": 30,
+          "day": 207,
+          "night": 91,
+          "people": 32
+        },
+        {
+          "m": "Oct",
+          "types": {
+            "Supervision": 185,
+            "Air Job": 4,
+            "Confined Space": 0,
+            "Gate Guard": 73,
+            "HSE / Safety": 29,
+            "Traffic Control": 8,
+            "Inspections": 32
+          },
+          "total": 331,
+          "perDay": 10.7,
+          "days": 31,
+          "day": 233,
+          "night": 98,
+          "people": 26
+        },
+        {
+          "m": "Nov",
+          "types": {
+            "Supervision": 166,
+            "Air Job": 2,
+            "Confined Space": 3,
+            "Gate Guard": 174,
+            "HSE / Safety": 84,
+            "Traffic Control": 63,
+            "Inspections": 30
+          },
+          "total": 522,
+          "perDay": 17.4,
+          "days": 30,
+          "day": 315,
+          "night": 207,
+          "people": 40
+        },
+        {
+          "m": "Dec (1–27)",
+          "types": {
+            "Supervision": 171,
+            "Air Job": 2,
+            "Confined Space": 0,
+            "Gate Guard": 192,
+            "HSE / Safety": 81,
+            "Traffic Control": 58,
+            "Inspections": 28
+          },
+          "total": 532,
+          "perDay": 19.7,
+          "days": 27,
+          "day": 301,
+          "night": 231,
+          "people": 38
+        }
+      ],
+      "received": "2026-12-28T08:29",
+      "highlights": [
+        "156 shifts in Jul (5.2 a day) to 532 in Dec 1–27 (19.7 a day), about 3.8 times the daily rate.",
+        "Dec is on pace for about 610 shifts (above Nov's 17.4 a day).",
+        "Biggest gain: Gate Guard, 5 shifts in Jul to 174 in Nov.",
+        "Night shifts: 29 in Jul, 231 in Dec 1–27. Dec is close to half nights.",
+        "People working these jobs: 22 in Jul, 38 in Dec 1–27."
+      ]
+    }
+  ]
+}

@@ -5755,6 +5755,7 @@ let _formqc = null;
 let _ssreview = null;
 let _compstats = null;
 let _gpshealth = null;
+let _workvol = null;   // workvolume.json: Matt's shift counts by month, totals by job type only (no customers)
 
 // Trailer GPS health (Matt Croom's Friday Samsara report → gpshealth.json).
 // compact = the morning-template version: count + the numbered actions only.
@@ -5901,8 +5902,12 @@ async function renderJobLog() {
     const rg = await fetch('gpshealth.json?_=' + Date.now(), { cache: 'no-store' });
     if (rg.ok) _gpshealth = await rg.json();
   } catch (e) { _gpshealth = null; }
+  try {
+    const rw = await fetch('workvolume.json?_=' + Date.now(), { cache: 'no-store' });
+    if (rw.ok) _workvol = await rw.json();
+  } catch (e) { _workvol = null; }
   const dayList = (_joblog.days || []).filter(d => d.jobs).map(d => d.date).sort().reverse();
-  if (!_jlView || (_jlView !== 'flags' && _jlView !== 'trends' && _jlView !== 'qc' && _jlView !== 'review' && _jlView !== 'compstats' && !dayList.includes(_jlView))) {
+  if (!_jlView || (_jlView !== 'flags' && _jlView !== 'trends' && _jlView !== 'qc' && _jlView !== 'review' && _jlView !== 'compstats' && _jlView !== 'volume' && !dayList.includes(_jlView))) {
     _jlView = dayList[0] || 'trends';
   }
   _jlPaint();
@@ -6240,6 +6245,7 @@ function _jlPaint() {
     (_formqc ? chip('qc', '&#10003; FORM QC', { color: '#BF8F00' }) : '') +
     (_ssreview && _ssreview.latest ? chip('review', `&#128203; FORM REVIEW${(_ssreview.latest.concerns || []).length ? ` (${_ssreview.latest.concerns.length})` : ''}`, { color: '#7f1d1d' }) : '') +
     (_compstats && _compstats.month ? chip('compstats', '&#128202; COMPLIANCE STATS', { color: '#0f766e' }) : '') +
+    (_workvol && (_workvol.regions || []).length ? chip('volume', '&#128230; WORK VOLUME', { color: '#475569' }) : '') +
     dayList.map(d => {
       const meta = (jl.days || []).find(x => x.date === d) || {};
       return chip(d, `${_jlDayName(d)} ${_jlFmtDay(d)} &middot; ${meta.jobs}${meta.flags ? ' <span style="color:#FFD966;">&#9679;</span>' : ''}`);
@@ -6781,6 +6787,28 @@ function _jlPaint() {
       ${spWrap}
       ${_gpsCardHtml(_gpshealth, false)}
       ${wkHtml}`;
+  } else if (_jlView === 'volume' && _workvol && (_workvol.regions || []).length) {
+    // Matt's shift counts by month (Mike 12/29/2026: totals only, no customer names)
+    const wv = _workvol, fmt = n => (n == null ? '' : Number(n).toLocaleString('en-US'));
+    const regHtml = r => {
+      const ms = r.months || [], max = Math.max(...ms.map(m => m.perDay || 0), 1);
+      const hdr = [['Month', 1.3], ...r.types.map(t => [t, 1]), ['Total', 1, 'font-weight:800;'], ['Per day', 1.1], ['Day / night', 1.2], ['People', 0.9]];
+      const cell = (v, f, st) => `<span style="flex:${f}; min-width:${f * 44}px; ${st || ''}">${v}</span>`;
+      const row = (cells, i, h) => `<div style="display:flex; gap:6px; padding:${h ? '6px' : '5px'} 10px; font-size:${h ? '9.5px' : '12px'}; ${h ? 'background:#eef2f9; font-weight:800; text-transform:uppercase; color:var(--navy);' : (i % 2 ? 'background:#fafafa;' : '')}">${cells.map(c => cell(...c)).join('')}</div>`;
+      const rows = ms.map((m, i) => row([[`<b>${m.m}</b>`, 1.3], ...r.types.map(t => [fmt(m.types[t]) || '0', 1, m.types[t] ? '' : 'color:#b8c0cc;']),
+        [`<b>${fmt(m.total)}</b>`, 1], [`<span style="white-space:nowrap;"><span style="display:inline-block; height:8px; width:${Math.round((m.perDay || 0) / max * 34)}px; background:#475569; border-radius:4px; margin-right:5px; vertical-align:middle;"></span>${m.perDay != null ? m.perDay.toFixed(1) : ''}</span>`, 1.1],
+        [m.day != null ? `${fmt(m.day)} / ${fmt(m.night)}` : '', 1.2], [m.people != null ? fmt(m.people) : '', 0.9]], i, false)).join('');
+      return `<div style="font-size:13px; font-weight:800; color:#334155; margin:16px 0 6px;">${r.name}</div>
+        ${(r.highlights || []).length ? `<ul style="margin:0 0 8px; padding-left:20px; font-size:12.5px; line-height:1.5; color:#1a2233;">${r.highlights.map(h => `<li>${h}</li>`).join('')}</ul>` : ''}
+        <div style="background:#fff; border:1px solid #dde3ee; border-radius:10px; overflow-x:auto;"><div style="min-width:${(hdr.length + 2) * 62}px;">${row(hdr, 0, true)}${rows}</div></div>`;
+    };
+    body = `
+      <div style="background:#475569; color:#fff; border-radius:0 8px 8px 8px; padding:10px 14px; margin-bottom:4px;">
+        <div style="font-size:14px; font-weight:800;">&#128230; Work Volume &mdash; ${wv.label || 'shifts by month'}</div>
+        <div style="font-size:11.5px; opacity:.9; margin-top:2px;">${wv.source || ''}${wv.received ? ` &middot; received ${new Date(wv.received).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}` : ''}</div>
+      </div>
+      ${wv.regions.map(regHtml).join('')}
+      <div style="font-size:11px; color:var(--muted); margin-top:10px; line-height:1.5;">${wv.method || ''}</div>`;
   } else {
     // a single day's sheet, grouped by category like the job board
     const dayJobs = jobs.filter(j => j.date === _jlView);
@@ -6808,7 +6836,7 @@ function _jlPaint() {
       <button onclick="shareJobLogPDF()" style="flex-shrink:0; background:#fff; color:var(--navy); border:2px solid var(--gold); border-radius:8px; padding:9px 14px; font-size:12.5px; font-weight:800; cursor:pointer;">&#128196; Share PDF</button>
     </div>
     <div style="display:flex; gap:4px; overflow-x:auto; padding:0 0 0 2px; margin-bottom:0;">${tabs}</div>
-    <div style="border-top:2px solid ${_jlView === 'flags' ? '#b00020' : _jlView === 'trends' ? '#375623' : _jlView === 'qc' ? '#BF8F00' : _jlView === 'review' ? '#7f1d1d' : _jlView === 'compstats' ? '#0f766e' : 'var(--navy)'}; padding-top:12px;">${body}</div>
+    <div style="border-top:2px solid ${_jlView === 'flags' ? '#b00020' : _jlView === 'trends' ? '#375623' : _jlView === 'qc' ? '#BF8F00' : _jlView === 'review' ? '#7f1d1d' : _jlView === 'compstats' ? '#0f766e' : _jlView === 'volume' ? '#475569' : 'var(--navy)'}; padding-top:12px;">${body}</div>
     <div style="font-size:11px; color:var(--muted); text-align:center; margin:14px 0;">Jobs deduped by well + day &middot; form counts reconcile with the OWL leaderboard &middot; flags and PSMS topics mined from the crews' own notes</div>`;
 }
 
