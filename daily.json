@@ -166,25 +166,25 @@
     ]
   },
   "formReview": {
-    "date": "2026-12-28",
-    "label": "Monday 12/28",
+    "date": "2026-12-29",
+    "label": "Tuesday 12/29",
     "verdict": "",
     "concerns": [
       {
-        "title": "Raymundo Solis — SM Energy, Black Marlin CTB, 12:54 PM, job 38439 (ticket 103800). The job close-out records a spool change on top of a tank with no atmospheric test perf",
-        "quote": "Swapped out a spool on top on the tank no atmospheric test done crew was under air and went up on a man lift."
+        "title": "Tony Mitchell — Rose City Resources, Steinberg #3 / Salmon 1H, 11:58 AM, job 38481. The rig check records the loud alarms and lights as not tested.",
+        "quote": "Loud Alarms and Lights Tested?: No"
       },
       {
-        "title": "Pablo Soto — SM Energy, Moria CTB, 04:42 PM, job 38428 (ticket 103799). A confined-space entry was stopped at the wellsite.",
-        "quote": "The pusher wanted to enter the separator. I told him he could not because he didn't have a confined space certification.. job was completed safely."
+        "title": "Tony Mitchell — Rose City Resources, Steinberg #4 / Excalibur 1H, 1:51 PM, job 38420. The same answer on the second rig up of the day.",
+        "quote": "Loud Alarms and Lights Tested?: No"
       },
       {
-        "title": "Brianda Sandoval — trailer 134, 06:46 AM, Andrews. The spare tire is missing from the trailer. The Spare Tire photo carries the note \"there was no spare tire\" and the com",
-        "quote": "and the comments field reads:"
+        "title": "Tony Mitchell — Rose City Resources, Steinberg #4 / Excalibur 1H, 1:51 PM, job 38420. Sensors on location flagged as needing calibration.",
+        "quote": "Equipment Issues Need Attention: Otis sensors will need to be calibrated. Battery levels 3.5 or above with good signal strength"
       },
       {
-        "title": "Raymundo Solis — trailer 128, 05:57 PM, Andrews shop. The cascade low-pressure alarm is leaking. The note attached to the Cascade Low Pressure Alarm photo reads",
-        "quote": "Original alarm leaks we are on the verge of putting a new one as soon as we get some in"
+        "title": "Raymundo Solis — trailer 125, Trailer Inspection Form filed 2:02 PM from the Andrews shop. A cascade leak on an air trailer, reported and escalated.",
+        "quote": "Trailer 272 is going to replace trailer 125. Trailer 125 started leaking from cascade Blake was notified"
       }
     ]
   },
@@ -195,36 +195,36 @@
   "fieldNews": [
     {
       "type": "good",
-      "headline": "Andrew Bailey — We observed gaskets being replaced on pump line",
-      "detail": "We will complete the next job to the same standard.",
-      "psms": "Operational Discipline",
-      "level": "duck"
-    },
-    {
-      "type": "good",
-      "headline": "Robert King — Changed seal and replaced valve",
-      "detail": "Everything went according to job scope.",
-      "psms": "Operational Discipline",
-      "level": "duck"
-    },
-    {
-      "type": "good",
-      "headline": "Blake Moore — Crew disconnected flow line",
-      "detail": "Observe hazards better.",
+      "headline": "Ruben Rojo — Job was done fast and easy, disconnect of pipeline and valves placed on",
+      "detail": "Nothing to improve on.",
       "psms": "Atmospheric Monitoring",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Cindy Smith — When we arrived on location there was a workover rig onsite",
-      "detail": "Verify conditions, brief all personnel, and leave the location better than you found it.",
+      "headline": "William Jimmy Cooper — Safety practices utilized",
+      "detail": "Safety practices utilized.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Luis Zarate — Crew reconnected wellhead, flowline and injection stack",
-      "detail": "Continue to grow communication with crew and MT.",
+      "headline": "Otibio Jones — Safety meeting prior to starting work",
+      "detail": "Learn the crews hand signals for working the forklift.",
+      "psms": "Mobile Equipment",
+      "level": null
+    },
+    {
+      "type": "good",
+      "headline": "Baldemar Bracamontes — Used SCBAs to test surrounding areas",
+      "detail": "L - Learn: One thing we'll do better next time.",
+      "psms": "Operational Discipline",
+      "level": null
+    },
+    {
+      "type": "good",
+      "headline": "Bryan Medlin — Rig on location job cancelled",
+      "detail": "L - Learn: One thing we'll do better next time.",
       "psms": "Operational Discipline",
       "level": null
     },

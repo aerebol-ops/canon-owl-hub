@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 83,
-  "weekForms": 98,
-  "weekFlagRate": 2,
-  "weekWells": 78,
-  "weekCrews": 23
+  "weekJobs": 63,
+  "weekForms": 70,
+  "weekFlagRate": 3,
+  "weekWells": 59,
+  "weekCrews": 22
  },
  "days": [
-  {
-   "date": "2026-11-24",
-   "forms": 32,
-   "jobs": 17,
-   "flags": 4,
-   "AGT": 17,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-25",
    "forms": 32,
@@ -6018,193 +6008,6 @@
    "cm": "Tim Blackwell",
    "note": "Good team and great communication",
    "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "WINDHAM 7 #6",
-   "crew": "Bryan Medlin / Michael Jobe",
-   "cm": "Chad Farr",
-   "note": "There was pressure on the stuffing box",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY BLK 9 G MS 002H",
-   "crew": "Raymundo Solis / Jacob Hernandez",
-   "cm": "Shelly Thiel",
-   "note": "Job completed without any issues",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "UNIVERSITY 2-30R 118H",
-   "crew": "Humberto Salazar / Kedrick Mccarter 1099",
-   "cm": "",
-   "note": "Everyone worked as team to complete task safely",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 33-27 ALLOC 4009BH",
-   "crew": "Dawson Drake / Gael \"Antonio\" Avila 1099",
-   "cm": "Bjorn Baal",
-   "note": "Went good easy and quick",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHULL MIDKIFF 15G 7H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHULL CRAWFORD 15MM 113H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHACKELFORD W17H 8H",
-   "crew": "Dawson Drake / Gael \"Antonio\" Avila 1099",
-   "cm": "Abe Espinoza",
-   "note": "Essay and quick job same crew and very good communication",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SCHARBAUER RANCH #1605",
-   "crew": "Pablo Soto / Gage Gonzales 1099",
-   "cm": "",
-   "note": "Crew installing injection line, using breaking cont",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ROMAN 22B #5",
-   "crew": "Jerry Gonzales / Bobby Galindo 1099",
-   "cm": "",
-   "note": "Crew set up their exclusion zones; no issues to report; all went well",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "ROMAN 22B #2",
-   "crew": "Jerry Gonzales / Bobby Galindo 1099",
-   "cm": "",
-   "note": "exclusion zones was implemented; no incidents to report; no gases was detec",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JRS FARMS 13-25B 2H",
-   "crew": "Humberto Salazar / Kedrick Mccarter 1099",
-   "cm": "",
-   "note": "A near miss, stop work authority was discussed",
-   "psms": "Stop Work Authority",
-   "flag": true
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DAVIDSON-HALE 62A 1H",
-   "crew": "Ruben Rojo / Justin Fontenot 1099",
-   "cm": "Foreman_South Ops 4",
-   "note": "Safety meeting was conducted went over everything along with setting up exc",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CRAWFORD WELCHEST 27G 7H",
-   "crew": "Larry Jaramillo / Alfredo Vaquera 1099",
-   "cm": "Shelly Thiel",
-   "note": "We had a great conversation about our emergency action plan very well commu",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "COX-CARLOS 19A 1H",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "",
-   "note": "Crew using good safety practices",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CASS COUNTISS 20G 7H",
-   "crew": "Pablo Soto / Gage Gonzales 1099",
-   "cm": "",
-   "note": "Crew replacing spool, using WAME, breaking cont, Mechanical lifting",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BUCHANAN H #1",
-   "crew": "Alexander Clubb / Benjamin Boutte 1099",
-   "cm": "Foreman_West Ops 10",
-   "note": "Job scope was hang polished",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-24",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOKS CRESPI 30K 11H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
    "flag": false
   }
  ]
