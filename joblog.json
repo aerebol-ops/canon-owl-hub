@@ -3,11 +3,11 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 63,
-  "weekForms": 70,
-  "weekFlagRate": 3,
-  "weekWells": 59,
-  "weekCrews": 22
+  "weekJobs": 89,
+  "weekForms": 102,
+  "weekFlagRate": 2,
+  "weekWells": 82,
+  "weekCrews": 24
  },
  "days": [
   {
@@ -319,10 +319,306 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-29",
+   "forms": 32,
+   "jobs": 26,
+   "flags": 0,
+   "AGT": 26,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "XBC GIDDINGS EST",
+   "crew": "Ruben Rojo",
+   "cm": "",
+   "note": "Disconnect of poly line and replacement of clamp",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Williams eiland",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Williams Elian's 208 H",
+   "crew": "Jacob Hernandez",
+   "cm": "",
+   "note": "Another crew finish job",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Williams Eiland 3H 208H",
+   "crew": "Cindy Smith",
+   "cm": "",
+   "note": "Operational Discipline \u2014 Cindy Smith",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Williams Eiland 3H 205 H",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "University 8b #1d",
+   "crew": "Justin Fontenot",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "University 4-8 #2d",
+   "crew": "Justin Fontenot",
+   "cm": "Foreman_South Ops 9",
+   "note": "Operational Discipline \u2014 Justin Fontenot",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "University 4-4h",
+   "crew": "Michael Jobe",
+   "cm": "Foreman_South Ops 9",
+   "note": "The pipe was all corroded",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Stimson E17G 107H",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "Crew went underneath the grating inside cellar to complete below grate conv",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Shauna w42A 1H",
+   "crew": "Gael Antonio Avila",
+   "cm": "Brian Murphree",
+   "note": "We got another crew on this job but we had a great meeting and everything w",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Shauna w42 a 1H",
+   "crew": "Jerry Gonzales",
+   "cm": "",
+   "note": "Crews urgency to get job and task at hand completed",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Sally E26E 105H",
+   "crew": "Cindy Smith",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Sally 105 H",
+   "crew": "Jacob Hernandez",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Powell 34, well 8",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "Good observation and communication",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Parks 25#1",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Parks 25 # 25",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Midkiff-half 39-46",
+   "crew": "Gael Antonio Avila",
+   "cm": "Keane Robinson",
+   "note": "We had a great meeting wihr the crew and MT",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Midkiff half 39-46",
+   "crew": "Jerry Gonzales",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "McAllister 330-15H",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "MIDKIFF 34-46 4611",
+   "crew": "Ruben Rojo",
+   "cm": "Keane Robinson",
+   "note": "Disconnect, some parts were harder than others but with teamwork and patien",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Locklar holiman 28E 105H",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Frank 12 109 H",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Frank",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Dwight midkiff 25D 4H",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Michael Jobe",
+   "crew": "Michael Jobe",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-29",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Humberto Marquez-Salazar",
+   "crew": "Humberto Marquez-Salazar",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-28",
    "category": "AGT",
