@@ -3,11 +3,11 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 66,
-  "weekForms": 76,
-  "weekFlagRate": 2,
-  "weekWells": 62,
-  "weekCrews": 22
+  "weekJobs": 87,
+  "weekForms": 100,
+  "weekFlagRate": 1,
+  "weekWells": 80,
+  "weekCrews": 24
  },
  "days": [
   {
@@ -319,10 +319,251 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-30",
+   "forms": 24,
+   "jobs": 21,
+   "flags": 0,
+   "AGT": 21,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Turner 1201 13:",
+   "crew": "William Jimmy Cooper",
+   "cm": "Wes Tankersley",
+   "note": "Discussion of Job and hazards",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Turner 1201 #13",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Texas ten miles 37A 1H",
+   "crew": "Gael Antonio Avila",
+   "cm": "Shelly Thiel",
+   "note": "Great team today at this location, great communication and everything went",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Stimson E17A 101H",
+   "crew": "Gael Antonio Avila",
+   "cm": "Shelly Thiel",
+   "note": "Dame crew and almost same job did a great job",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "SCHARBAUER RANCH 302H",
+   "crew": "Marcos Morales",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "SCHARBAUER 1220H",
+   "crew": "Marcos Morales",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "PEMBROOK UNIT 1427H",
+   "crew": "Ruben Rojo",
+   "cm": "Jeff Jones",
+   "note": "Reconnect of well parts back into wellhead",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Northeast scharbauer",
+   "crew": "Michael Jobe",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "North brook",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Mccaslister 330-15H",
+   "crew": "Jorge Castillo",
+   "cm": "",
+   "note": "Operational Discipline \u2014 Jorge Castillo",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Mcalister 330-15H",
+   "crew": "Larry Jaramillo",
+   "cm": "",
+   "note": "Rigged up Wireline crew, discussed possible hazards due to explosives being",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Giddings estate fee 1-3",
+   "crew": "Justin Fontenot",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Giddings Estate Fee 1-3-1",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "DRIVER C E10C 103H",
+   "crew": "Ruben Rojo",
+   "cm": "Clay Mateo",
+   "note": "Disconnect of pipeline and replacement with flanges",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Cowden 39-03",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Cowden",
+   "crew": "Robert Henigan",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Tyrell Sanders",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Pablo Soto",
+   "crew": "Pablo Soto",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Michael Jobe",
+   "crew": "Michael Jobe",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Humberto Marquez-Salazar",
+   "crew": "Humberto Marquez-Salazar",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-30",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Bryan Medlin",
+   "crew": "Bryan Medlin",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-29",
    "category": "AGT",
