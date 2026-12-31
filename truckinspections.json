@@ -2,7 +2,7 @@
   "generated": "2026-12-31",
   "rechecks": [],
   "policy": "Every company truck gets a Truck Inspection Form every week, submitted on Sunday (the Mon–Sun week). Not negotiable for anyone in a company truck: no inspection on file for the week = the truck does not roll until one is submitted. Wednesday 12/2: every truck inspects again, then back to Sundays.",
-  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (210 PDFs, 116 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
+  "source": "Dropbox · Truck Inspection + Truck Inspection Forms (212 PDFs, 117 unique forms) · reviewed by Kristin Croom (16 forms in her log) · roster sheet \"Updated 11-17-2026\"",
   "currentWeek": {
     "start": "2026-12-28",
     "end": "2027-01-03"
@@ -551,10 +551,9 @@
       "since": null,
       "weeks": {
         "2026-12-28": {
-          "date": "2026-12-28",
+          "date": "2026-12-31",
           "failed": [
-            "Body damage",
-            "Windshield cracked"
+            "Body damage"
           ]
         },
         "2026-12-21": {
@@ -569,16 +568,15 @@
           "failed": []
         }
       },
-      "lastInspected": "2026-12-28",
-      "daysSince": 3,
+      "lastInspected": "2026-12-31",
+      "daysSince": 0,
       "lastFailed": [
-        "Body damage",
-        "Windshield cracked"
+        "Body damage"
       ],
       "confirmation": null,
       "thisWeek": true,
       "cleared": false,
-      "inspections30d": 3,
+      "inspections30d": 4,
       "status": "submitted"
     },
     {
@@ -742,6 +740,26 @@
     }
   ],
   "inspections": [
+    {
+      "driver": "Jimmy White",
+      "key": "JIMMY WHITE",
+      "date": "2026-12-31",
+      "time": "11:08",
+      "submitted": "2026-12-31 11:24",
+      "submitDelayMin": 16,
+      "location": "Kilgore yard",
+      "address": "CSRHI KILGORE | 1800 Cox Dr, Kilgore, TX 75662",
+      "mileage": 31277,
+      "failed": [
+        "Body damage"
+      ],
+      "answered": 14,
+      "damageNote": "Scuff mark rear driver fender Notes: Scuff mark rear passenger fender Notes: Rear passenger fender Notes: Rock chip rear pass fender in front of tire behind rear door on passenger side Notes: Rock chip pass rear door handle Notes: Paint chip pass rear door Notes: Pass front fender behind headlight paint chip Notes: Several rock paintings chip front bumper Notes: Several rock paintings chips front bumper Notes: Rock paint chips front bumper below headlight Notes: Not sure how all this damage happened. Just noting it before given truck #5 to Dawson.",
+      "damagePhotos": 9,
+      "file": "Truck Inspection Form-12.31.2026_11.23.pdf",
+      "unit": 10,
+      "div": "ETX"
+    },
     {
       "driver": "Larry Jaramillo",
       "key": "LARRY JARAMILLO",
@@ -3049,10 +3067,10 @@
   ],
   "month": {
     "label": "December 2026",
-    "inspections": 97,
+    "inspections": 98,
     "drivers": 18,
-    "withFailure": 43,
-    "failedItems": 71,
+    "withFailure": 44,
+    "failedItems": 72,
     "trucksInspected": 17,
     "trucksAssigned": 17,
     "fullWeeks": 3,
@@ -3070,7 +3088,7 @@
       },
       {
         "item": "Body damage",
-        "n": 11
+        "n": 12
       },
       {
         "item": "Tires under-inflated",
