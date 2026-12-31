@@ -3460,7 +3460,7 @@
       "monthNum": 12,
       "compliancePct": 94.1,
       "overallPct": 93.2,
-      "overallYesTotal": 1527,
+      "overallYesTotal": 1533,
       "overallNoTotal": 111,
       "trailerInspYes": 284,
       "trailerReadyYes": 259,
@@ -3468,11 +3468,11 @@
       "dailyNo": 62,
       "trailerInspNo": 12,
       "trailerReadyNo": 37,
-      "problemRows": 174,
-      "blanks": 21,
+      "problemRows": 170,
+      "blanks": 14,
       "employees": 80,
-      "cleanEmployees": 41,
-      "dailyYesTotal": 984,
+      "cleanEmployees": 42,
+      "dailyYesTotal": 990,
       "dailyNoTotal": 62,
       "rawRows": 1547,
       "daysCovered": 29,
@@ -3585,13 +3585,13 @@
         },
         {
           "date": "12/22",
-          "missed": 5,
-          "pct": 90
+          "missed": 6,
+          "pct": 89
         },
         {
           "date": "12/23",
-          "missed": 13,
-          "pct": 84
+          "missed": 12,
+          "pct": 86
         },
         {
           "date": "12/24",
@@ -3654,6 +3654,20 @@
           "trailerReadyMissed": 6
         },
         {
+          "name": "Dennis Easley",
+          "totalMissed": 3,
+          "dailyMissed": 2,
+          "trailerMissed": 1,
+          "dailyYes": 5,
+          "dailyNo": 2,
+          "pct": 71,
+          "overallYes": 7,
+          "overallNo": 3,
+          "overallPct": 70.0,
+          "trailerInspMissed": 1,
+          "trailerReadyMissed": 0
+        },
+        {
           "name": "Michael Hutt",
           "totalMissed": 5,
           "dailyMissed": 4,
@@ -3694,20 +3708,6 @@
           "overallPct": 80.0,
           "trailerInspMissed": 0,
           "trailerReadyMissed": 0
-        },
-        {
-          "name": "Gage Gonzales",
-          "totalMissed": 6,
-          "dailyMissed": 4,
-          "trailerMissed": 2,
-          "dailyYes": 22,
-          "dailyNo": 4,
-          "pct": 85,
-          "overallYes": 27,
-          "overallNo": 6,
-          "overallPct": 81.8,
-          "trailerInspMissed": 1,
-          "trailerReadyMissed": 1
         },
         {
           "name": "Alexander Clubb",
