@@ -1,25 +1,15 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 89,
-  "weekForms": 102,
+  "weekJobs": 66,
+  "weekForms": 76,
   "weekFlagRate": 2,
-  "weekWells": 82,
-  "weekCrews": 24
+  "weekWells": 62,
+  "weekCrews": 22
  },
  "days": [
-  {
-   "date": "2026-11-25",
-   "forms": 32,
-   "jobs": 16,
-   "flags": 2,
-   "AGT": 16,
-   "Maintenance": 0,
-   "Well Testing": 0,
-   "Other": 0
-  },
   {
    "date": "2026-11-27",
    "forms": 7,
@@ -6128,182 +6118,6 @@
    "cm": "",
    "note": "",
    "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TXL 9 UNIT 2 0430 0430SH",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TEXAS TEN Y PU 3612H",
-   "crew": "Dawson Drake / Gage Gonzales 1099",
-   "cm": "Shelly Thiel",
-   "note": "Crew preformed disconnect using WAME, mechanical lifting, breaking cont",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "TARZAN UNIT 1 2061DH",
-   "crew": "Ruben Rojo / Alfredo Vaquera 1099",
-   "cm": "Foreman_East Ops 7",
-   "note": "All third-party personnel had great observations on how to stay safe on the",
-   "psms": "Mobile Equipment",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SHACKELFORD 9E 5H",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Abe Espinoza",
-   "note": "Had safety meeting went over job scope set up exclusion zone took initial E",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "SCARLET UNIT 2 2907BH",
-   "crew": "Ruben Rojo / Alfredo Vaquera 1099",
-   "cm": "Foreman_East Ops 4",
-   "note": "Very good communication between all parties great action plan put in place",
-   "psms": "Stop Work Authority",
-   "flag": true
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "Northeast Scharbauer 1220H",
-   "crew": "Dawson Drake / Gage Gonzales 1099",
-   "cm": "",
-   "note": "Excavation of exposing the casing valve at surface and Intermediate",
-   "psms": "Excavation",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MORGAN-OWENS 24G 7H",
-   "crew": "Humberto Salazar / Kedrick Mccarter 1099",
-   "cm": "Jeff Jones",
-   "note": "Everyone was using the right tools for the job",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "MORGAN-OWENS 24A 1H",
-   "crew": "Humberto Salazar / Kedrick Mccarter 1099",
-   "cm": "Jeff Jones",
-   "note": "Rostabout crew worked as a team to complete task safely",
-   "psms": "Operational Discipline",
-   "flag": true
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "KATHLEEN FLANAGAN 10E 105H",
-   "crew": "Bryan Medlin / Bobby Galindo 1099",
-   "cm": "Foreman_East Ops 1",
-   "note": "There were no gases detected",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "KATHLEEN FLANAGAN 10B 102H",
-   "crew": "Bryan Medlin / Bobby Galindo 1099",
-   "cm": "Foreman_East Ops 1",
-   "note": "On 11/25/2026, I technician Bryan Medlin was assigned to the Kathleen Flana",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "JUDKINS-DRIVER 38A 1H",
-   "crew": "Ralph Forbes / William \"Jimmy\" Cooper 1099",
-   "cm": "Abe Espinoza",
-   "note": "Held safety meeting talked about the job",
-   "psms": "Atmospheric Monitoring",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "DRIVER C W10B 2H",
-   "crew": "Jerry Gonzales / Gael \"Antonio\" Avila 1099",
-   "cm": "Clay Mateo",
-   "note": "Same crew essay and quick",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "CHEATHAM #13",
-   "crew": "Alexander Clubb / Luis Zarate",
-   "cm": "Foreman_East Ops 8",
-   "note": "Job scope was kill the well to replace master valve",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BROOK N-13WH 208H",
-   "crew": "Jerry Gonzales / Gael \"Antonio\" Avila 1099",
-   "cm": "",
-   "note": "Did a quick and essay meeting with all the info needed so that way we could",
-   "psms": "Operational Discipline",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BIGBY-TXL E15 F 106H",
-   "crew": "",
-   "cm": "",
-   "note": "",
-   "psms": "",
-   "flag": false
-  },
-  {
-   "date": "2026-11-25",
-   "category": "AGT",
-   "jobType": "Air Job",
-   "well": "BIGBY-TXL E15 E 105H",
-   "crew": "Pablo Soto / Justin Fontenot 1099",
-   "cm": "Tim Blackwell",
-   "note": "Good team and great communication",
-   "psms": "Operational Discipline",
    "flag": false
   }
  ]
