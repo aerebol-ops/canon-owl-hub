@@ -1,0 +1,467 @@
+{
+  "year": 2026,
+  "title": "2026 Year in Review",
+  "generated": "2027-01-01",
+  "received": "2026-12-31T08:05",
+  "source": "Matt Croom's Year-End Compliance Review, scored from the Daily Internal Compliance workbook",
+  "method": "Completion = Yes &divide; (Yes + No); blanks and N/A left out. A miss is a No. Day forms, trailer inspection and readiness count to the day tech, night forms to the night tech. Weeks run Thursday to Wednesday. The last week is partial (holiday week, low volume).",
+  "takeaways": [
+    "January to September ran 80.3&ndash;87.3% on all checks. November and December ran 94.3% and 93.2%. Misses dropped from as many as 366 a month to 93 and 111.",
+    "Since the weekly compliance reports started (Oct 29–Dec 29): 93.6% on all checks vs 86.8% in the 8 weeks before. Misses per job-day went from 0.152 to 0.072, about half.",
+    "Best week of the year: Dec 3–Dec 9, 97.9% with only 9 misses.",
+    "Day forms (96.2%) and trailer inspections (96.2%) held strong. The weakest check since the reports began is night forms, at 76.6%.",
+    "The last 3 weeks slipped to 91% (night forms 67.7%, readiness 82.7%). That's still above anything before October, but it's the trend to turn around in January."
+  ],
+  "talk": [
+    "What changed in October that moved us from the low 80s to over 90%? How do we keep doing it?",
+    "Night forms are our weakest check. What gets in the way on a night shift, and what would make it automatic?",
+    "Trailer readiness slipped in December. What's our end-of-day routine before we leave the trailer?",
+    "The first week of December hit 97.9%. What did that week look like, and how do we make it normal?",
+    "What's one paperwork habit each of us is taking into 2027?"
+  ],
+  "focus": [
+    "Turn around the December slide in the first two weeks of January.",
+    "Night forms: every night shift, every form, before you leave location.",
+    "Trailer readiness: the end-of-day readiness check on every job, NORM jobs included.",
+    "When you follow up on a missed form, write it in the Notes (text, call, result) so we can see what works."
+  ],
+  "months": [
+    {
+      "m": "Jan",
+      "label": "January",
+      "jobDays": 1167,
+      "all": 84.8,
+      "misses": 207
+    },
+    {
+      "m": "Feb",
+      "label": "February",
+      "jobDays": 1339,
+      "all": 84.1,
+      "misses": 224
+    },
+    {
+      "m": "Mar",
+      "label": "March",
+      "jobDays": 1536,
+      "all": 86.7,
+      "misses": 203
+    },
+    {
+      "m": "Apr",
+      "label": "April",
+      "jobDays": 1462,
+      "all": 87.3,
+      "misses": 182
+    },
+    {
+      "m": "May",
+      "label": "May",
+      "jobDays": 1529,
+      "all": 85.1,
+      "misses": 219
+    },
+    {
+      "m": "Jun",
+      "label": "June",
+      "jobDays": 1619,
+      "all": 84.4,
+      "misses": 235
+    },
+    {
+      "m": "Jul",
+      "label": "July",
+      "jobDays": 1667,
+      "all": 80.3,
+      "misses": 366
+    },
+    {
+      "m": "Aug",
+      "label": "August",
+      "jobDays": 1498,
+      "all": 81.9,
+      "misses": 301
+    },
+    {
+      "m": "Sep",
+      "label": "September",
+      "jobDays": 1788,
+      "all": 83.2,
+      "misses": 348
+    },
+    {
+      "m": "Oct",
+      "label": "October",
+      "jobDays": 1643,
+      "all": 90.7,
+      "misses": 175
+    },
+    {
+      "m": "Nov",
+      "label": "November",
+      "jobDays": 1452,
+      "all": 94.3,
+      "misses": 93
+    },
+    {
+      "m": "Dec",
+      "label": "December (thru 12/29)",
+      "jobDays": 1449,
+      "all": 93.2,
+      "misses": 111
+    }
+  ],
+  "periods": [
+    {
+      "label": "8 weeks before reports (Sep 3–Oct 28)",
+      "jobDays": 3162,
+      "misses": 480,
+      "perJobDay": 0.152,
+      "day": 91.6,
+      "night": 56.8,
+      "nightFrac": null,
+      "insp": 87.4,
+      "ready": 73.7,
+      "all": 86.8
+    },
+    {
+      "label": "All report weeks (Oct 29–Dec 29)",
+      "jobDays": 3048,
+      "misses": 219,
+      "perJobDay": 0.072,
+      "day": 96.2,
+      "night": 76.6,
+      "nightFrac": null,
+      "insp": 96.2,
+      "ready": 87.4,
+      "all": 93.6
+    },
+    {
+      "label": "First 4 report weeks (Oct 29–Nov 25)",
+      "jobDays": 1405,
+      "misses": 99,
+      "perJobDay": 0.07,
+      "day": 96.5,
+      "night": 79.2,
+      "nightFrac": null,
+      "insp": 96.0,
+      "ready": 86.4,
+      "all": 93.9
+    },
+    {
+      "label": "Last 5 report weeks (Nov 26–Dec 29)",
+      "jobDays": 1643,
+      "misses": 120,
+      "perJobDay": 0.073,
+      "day": 96.0,
+      "night": 75.0,
+      "nightFrac": null,
+      "insp": 96.3,
+      "ready": 88.2,
+      "all": 93.4
+    },
+    {
+      "label": "Last 3 weeks (Dec 10–Dec 29)",
+      "jobDays": 969,
+      "misses": 96,
+      "perJobDay": 0.099,
+      "day": 94.8,
+      "night": 67.7,
+      "nightFrac": null,
+      "insp": 94.8,
+      "ready": 82.7,
+      "all": 91.0
+    }
+  ],
+  "weeks": [
+    {
+      "label": "Sep 3–Sep 9",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 411,
+      "misses": 89,
+      "day": 83.9,
+      "night": 40.9,
+      "nightFrac": [
+        9,
+        22
+      ],
+      "insp": 84.6,
+      "ready": 75.0,
+      "all": 80.9
+    },
+    {
+      "label": "Sep 10–Sep 16",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 451,
+      "misses": 72,
+      "day": 92.5,
+      "night": 48.5,
+      "nightFrac": [
+        16,
+        33
+      ],
+      "insp": 83.8,
+      "ready": 76.8,
+      "all": 86.3
+    },
+    {
+      "label": "Sep 17–Sep 23",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 405,
+      "misses": 83,
+      "day": 91.9,
+      "night": 23.5,
+      "nightFrac": [
+        4,
+        17
+      ],
+      "insp": 80.6,
+      "ready": 56.3,
+      "all": 82.3
+    },
+    {
+      "label": "Sep 24–Sep 30",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 399,
+      "misses": 76,
+      "day": 89.7,
+      "night": 44.4,
+      "nightFrac": [
+        8,
+        18
+      ],
+      "insp": 80.3,
+      "ready": 67.6,
+      "all": 83.2
+    },
+    {
+      "label": "Oct 1–Oct 7",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 321,
+      "misses": 38,
+      "day": 93.3,
+      "night": 76.2,
+      "nightFrac": [
+        16,
+        21
+      ],
+      "insp": 92.2,
+      "ready": 79.6,
+      "all": 90.3
+    },
+    {
+      "label": "Oct 8–Oct 14",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 386,
+      "misses": 50,
+      "day": 93.5,
+      "night": 83.3,
+      "nightFrac": [
+        15,
+        18
+      ],
+      "insp": 91.8,
+      "ready": 73.1,
+      "all": 89.5
+    },
+    {
+      "label": "Oct 15–Oct 21",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 414,
+      "misses": 46,
+      "day": 91.9,
+      "night": 74.1,
+      "nightFrac": [
+        20,
+        27
+      ],
+      "insp": 89.0,
+      "ready": 86.7,
+      "all": 89.7
+    },
+    {
+      "label": "Oct 22–Oct 28",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 375,
+      "misses": 26,
+      "day": 97.7,
+      "night": 66.7,
+      "nightFrac": [
+        4,
+        6
+      ],
+      "insp": 97.1,
+      "ready": 78.1,
+      "all": 93.7
+    },
+    {
+      "label": "Oct 29–Nov 4",
+      "reportsStart": true,
+      "partial": false,
+      "jobDays": 348,
+      "misses": 27,
+      "day": 97.0,
+      "night": 92.9,
+      "nightFrac": [
+        13,
+        14
+      ],
+      "insp": 91.5,
+      "ready": 81.4,
+      "all": 93.0
+    },
+    {
+      "label": "Nov 5–Nov 11",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 363,
+      "misses": 20,
+      "day": 95.8,
+      "night": 90.9,
+      "nightFrac": [
+        10,
+        11
+      ],
+      "insp": 100.0,
+      "ready": 88.6,
+      "all": 95.2
+    },
+    {
+      "label": "Nov 12–Nov 18",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 361,
+      "misses": 27,
+      "day": 94.7,
+      "night": 76.0,
+      "nightFrac": [
+        19,
+        25
+      ],
+      "insp": 98.6,
+      "ready": 91.4,
+      "all": 93.7
+    },
+    {
+      "label": "Nov 19–Nov 25",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 333,
+      "misses": 25,
+      "day": 98.7,
+      "night": 68.2,
+      "nightFrac": [
+        15,
+        22
+      ],
+      "insp": 94.0,
+      "ready": 84.3,
+      "all": 93.6
+    },
+    {
+      "label": "Nov 26–Dec 2",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 315,
+      "misses": 15,
+      "day": 96.8,
+      "night": 76.2,
+      "nightFrac": [
+        16,
+        21
+      ],
+      "insp": 96.3,
+      "ready": 95.9,
+      "all": 95.2
+    },
+    {
+      "label": "Dec 3–Dec 9",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 359,
+      "misses": 9,
+      "day": 98.4,
+      "night": 89.7,
+      "nightFrac": [
+        26,
+        29
+      ],
+      "insp": 100.0,
+      "ready": 97.3,
+      "all": 97.9
+    },
+    {
+      "label": "Dec 10–Dec 16",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 385,
+      "misses": 28,
+      "day": 96.9,
+      "night": 84.2,
+      "nightFrac": [
+        16,
+        19
+      ],
+      "insp": 96.1,
+      "ready": 82.9,
+      "all": 93.6
+    },
+    {
+      "label": "Dec 17–Dec 23",
+      "reportsStart": false,
+      "partial": false,
+      "jobDays": 349,
+      "misses": 40,
+      "day": 93.4,
+      "night": 65.0,
+      "nightFrac": [
+        13,
+        20
+      ],
+      "insp": 94.7,
+      "ready": 81.6,
+      "all": 90.0
+    },
+    {
+      "label": "Dec 24–Dec 30",
+      "reportsStart": false,
+      "partial": true,
+      "jobDays": 235,
+      "misses": 28,
+      "day": 92.8,
+      "night": 56.5,
+      "nightFrac": [
+        13,
+        23
+      ],
+      "insp": 92.9,
+      "ready": 84.6,
+      "all": 87.8
+    }
+  ],
+  "improved": [
+    {
+      "name": "Josh Blassingame",
+      "early": "5 / 21 (24%)",
+      "recent": "1 / 27 (4%)"
+    },
+    {
+      "name": "Kedrick McCarter",
+      "early": "8 / 32 (25%)",
+      "recent": "2 / 17 (12%)"
+    },
+    {
+      "name": "Michael Jobe",
+      "early": "5 / 52 (10%)",
+      "recent": "3 / 47 (6%)"
+    }
+  ]
+}

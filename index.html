@@ -3614,6 +3614,88 @@ function _tplScenOrder(w, daily) {
   return n <= per ? weekOrder : Array.from({ length: per }, (_, k) => weekOrder[((dayIdx * per) + k) % n]);
 }
 
+// ── 2026 Year in Review (Job Forms tab) ─────────────────────────────────────
+// Mike 1/1/2027: "integrate all the year end stats into the hub for an easy
+// analysis with my team". Group numbers only (public hub): no named negatives,
+// no customers. Built from yearend.json (make_yearend_json.py).
+function _yearEndView(ye, ex) {
+  const C = '#1e3a5f';
+  const col = p => p == null ? '#64748b' : p >= 95 ? '#166534' : p >= 90 ? '#15803d' : p >= 85 ? '#b45309' : '#991b1b';
+  const pc = p => p == null ? '&ndash;' : `${p % 1 ? p.toFixed(1) : p}%`;
+  const sec = (t, sub) => `<div style="font-size:13.5px; font-weight:800; color:${C}; margin:18px 0 4px;">${t}</div>${sub ? `<div style="font-size:11.5px; color:var(--muted); margin-bottom:8px;">${sub}</div>` : ''}`;
+  const card = 'background:#fff; border:1px solid #dde3ee; border-radius:10px;';
+  const P = ye.periods || [], W = ye.weeks || [], M = ye.months || [];
+  const before = P.find(p => /before/i.test(p.label)) || P[0] || {};
+  const after = P.find(p => /^all report/i.test(p.label)) || P[1] || {};
+  const last3 = P.find(p => /last 3/i.test(p.label)) || P[P.length - 1] || {};
+  const full = W.filter(w => !w.partial);
+  const best = full.reduce((a, w) => (!a || w.all > a.all || (w.all === a.all && w.misses < a.misses)) ? w : a, null) || {};
+  const shifts = (_workvol && _workvol.regions || []).reduce((t, r) => t + (r.months || []).reduce((u, m) => u + (m.total || 0), 0), 0);
+
+  // hero tiles (stat tiles, not charts)
+  const tile = (big, lbl, sub, c) => `<div style="${card} flex:1 1 150px; padding:12px 14px; border-top:4px solid ${c || C};">
+      <div style="font-size:28px; font-weight:900; color:${c || C}; line-height:1; font-variant-numeric:tabular-nums;">${big}</div>
+      <div style="font-size:10.5px; font-weight:800; text-transform:uppercase; letter-spacing:.6px; color:#334155; margin-top:6px;">${lbl}</div>
+      <div style="font-size:11.5px; color:var(--muted); margin-top:3px; line-height:1.35;">${sub}</div></div>`;
+  const tiles = [
+    tile(pc(after.all), 'All checks since the weekly reports', `Up from ${pc(before.all)} in the 8 weeks before`, col(after.all)),
+    tile(`${after.perJobDay}`, 'Misses per job-day', `Was ${before.perJobDay} before the reports. Cut in half.`, '#166534'),
+    tile(pc(best.all), 'Best week of the year', `${best.label}: only ${best.misses} misses`, col(best.all)),
+    ex && ex.owl ? tile(Number(ex.owl).toLocaleString('en-US'), `OWL forms turned in, ${ye.year}`, 'Every one read. The crew\'s voice for the year.', '#BF8F00') : '',
+    shifts ? tile(shifts.toLocaleString('en-US'), 'Shifts worked, Jul&ndash;Dec', 'Permian + East Texas, all job types', '#475569') : '',
+  ].join('');
+
+  // misses by month: bars from zero (magnitude), completion % printed under each month
+  const maxMiss = Math.max(...M.map(m => m.misses), 1);
+  const monthBars = M.map(m => {
+    const h = Math.max(3, Math.round(m.misses / maxMiss * 120));
+    return `<div title="${m.label}: ${m.misses} misses, ${pc(m.all)} on all checks, ${m.jobDays.toLocaleString('en-US')} job-days" style="flex:1; min-width:30px; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; cursor:default;">
+        <div style="font-size:10.5px; font-weight:700; color:#334155; margin-bottom:3px; font-variant-numeric:tabular-nums;">${m.misses}</div>
+        <div style="width:70%; max-width:26px; height:${h}px; background:${m.m === 'Nov' || m.m === 'Dec' || m.m === 'Oct' ? C : '#94a3b8'}; border-radius:4px 4px 0 0;"></div>
+        <div style="border-top:1px solid #cbd5e1; width:100%; text-align:center; font-size:10.5px; font-weight:800; color:#334155; padding-top:4px;">${m.m}</div>
+        <div style="font-size:10px; font-weight:800; color:${col(m.all)}; font-variant-numeric:tabular-nums;">${pc(m.all)}</div></div>`;
+  }).join('');
+
+  // five checks: before / since reports / last 3 weeks
+  const chk = [['Day forms', 'day'], ['Night forms', 'night'], ['Trailer inspection', 'insp'], ['Trailer readiness', 'ready'], ['All checks', 'all']];
+  const cmpHdr = ['Check', '8 wks before', 'Since reports', 'Last 3 wks'];
+  const cmpRows = chk.map(([lbl, k], i) => `<tr style="${i % 2 ? 'background:#fafafa;' : ''}${k === 'all' ? 'font-weight:800; border-top:2px solid #dde3ee;' : ''}">
+      <td style="padding:6px 10px; font-weight:700;">${lbl}</td>
+      ${[before, after, last3].map(p => `<td style="padding:6px 10px; text-align:right; color:${col(p[k])}; font-weight:800; font-variant-numeric:tabular-nums;">${pc(p[k])}</td>`).join('')}</tr>`).join('');
+
+  // week by week: all-checks bar from zero, night + readiness alongside
+  const wkRows = W.map((w, i) => `<tr style="${w.reportsStart ? 'border-top:2px solid #BF8F00;' : ''}${w === best ? 'background:#ecfdf5;' : i % 2 ? 'background:#fafafa;' : ''}">
+      <td style="padding:5px 8px; white-space:nowrap; font-weight:700;">${w.label}${w.partial ? '*' : ''}${w.reportsStart ? ' <span style="font-size:9.5px; font-weight:800; color:#8a6d00; background:#fff8e6; border-radius:4px; padding:1px 5px;">REPORTS START</span>' : ''}${w === best ? ' <span style="font-size:9.5px; font-weight:800; color:#166534;">&#9733; BEST</span>' : ''}</td>
+      <td style="padding:5px 8px; white-space:nowrap;" title="All checks ${pc(w.all)}"><span style="display:inline-block; width:60px; height:8px; background:#eef2f9; border-radius:4px; vertical-align:middle; margin-right:6px;"><span style="display:block; height:8px; width:${Math.round((w.all || 0) * 0.6)}px; background:${col(w.all)}; border-radius:4px;"></span></span><b style="color:${col(w.all)}; font-variant-numeric:tabular-nums;">${pc(w.all)}</b></td>
+      <td style="padding:5px 8px; text-align:right; color:${col(w.night)}; font-variant-numeric:tabular-nums;">${pc(w.night)}</td>
+      <td style="padding:5px 8px; text-align:right; color:${col(w.ready)}; font-variant-numeric:tabular-nums;">${pc(w.ready)}</td>
+      <td style="padding:5px 8px; text-align:right; font-variant-numeric:tabular-nums;">${w.misses}</td></tr>`).join('');
+  const th = t => `<th style="padding:6px 8px; text-align:left; font-size:9.5px; text-transform:uppercase; letter-spacing:.5px; color:${C}; background:#eef2f9;">${t}</th>`;
+  const list = (items, ordered) => `<${ordered ? 'ol' : 'ul'} style="margin:0; padding-left:20px; font-size:13px; line-height:1.55; color:#1a2233;">${items.map(t => `<li style="margin-bottom:4px;">${t}</li>`).join('')}</${ordered ? 'ol' : 'ul'}>`;
+
+  return `
+    <div style="background:${C}; color:#fff; border-radius:0 8px 8px 8px; padding:12px 14px; margin-bottom:10px;">
+      <div style="font-size:16px; font-weight:800;">&#127942; ${ye.title}: Paperwork &amp; Compliance</div>
+      <div style="font-size:11.5px; opacity:.9; margin-top:2px;">${ye.source}${ye.received ? ` &middot; received ${new Date(ye.received).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}` : ''} &middot; group numbers only</div>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">${tiles}</div>
+    ${sec('What the year says')}
+    <div style="${card} padding:12px 14px;">${list(ye.takeaways || [])}</div>
+    ${sec('Misses by month', `Bars are misses (lower is better). The % under each month is completion on all checks.${ex && ex.daily != null ? ` Daily forms alone for the full year: ${pc(ex.daily)}.` : ''}`)}
+    <div style="${card} padding:12px 10px 8px; overflow-x:auto;"><div style="display:flex; gap:4px; align-items:flex-end; min-width:420px; height:175px;">${monthBars}</div></div>
+    ${sec('Before vs after the weekly reports', `8 weeks before = ${(before.label || '').replace(/^.*\(|\)$/g, '')} &middot; since reports = ${(after.label || '').replace(/^.*\(|\)$/g, '')} &middot; last 3 weeks = ${(last3.label || '').replace(/^.*\(|\)$/g, '')}`)}
+    <div style="${card} overflow-x:auto;"><table style="width:100%; border-collapse:collapse; font-size:12.5px;"><thead><tr>${cmpHdr.map((h, i) => i ? th(h).replace('text-align:left', 'text-align:right') : th(h)).join('')}</tr></thead><tbody>${cmpRows}</tbody></table></div>
+    ${sec('Week by week', 'Weeks run Thursday to Wednesday. Gold line = first weekly report. * partial holiday week.')}
+    <div style="${card} overflow-x:auto;"><table style="width:100%; min-width:460px; border-collapse:collapse; font-size:12px;"><thead><tr>${th('Week')}${th('All checks')}${th('Night forms').replace('text-align:left', 'text-align:right')}${th('Readiness').replace('text-align:left', 'text-align:right')}${th('Misses').replace('text-align:left', 'text-align:right')}</tr></thead><tbody>${wkRows}</tbody></table></div>
+    ${(ye.improved || []).length ? `${sec('Sustained improvers', 'Fewer misses in December than in the first report weeks. Say it out loud.')}
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">${ye.improved.map(p => `<div style="${card} flex:1 1 170px; padding:10px 12px; border-left:4px solid #166534;"><div style="font-weight:800; color:#166534;">&#11088; ${p.name}</div><div style="font-size:11.5px; color:var(--muted); margin-top:2px;">misses: ${p.early.replace(/\s*\(.*\)/, '')} checks &rarr; ${p.recent.replace(/\s*\(.*\)/, '')}</div></div>`).join('')}</div>` : ''}
+    ${sec('Talk it through with your team', 'Take one or two of these per meeting. Let the crew do the talking.')}
+    <div style="background:#fff8e6; border-left:4px solid var(--gold); border-radius:8px; padding:12px 14px;">${list(ye.talk || [], true)}</div>
+    ${sec(`January focus`)}
+    <div style="${card} padding:12px 14px; border-left:4px solid ${C};">${list(ye.focus || [])}</div>
+    <div style="font-size:11px; color:var(--muted); margin-top:12px; line-height:1.5;">${ye.method || ''}</div>`;
+}
+
 async function renderTemplate() {
   // fetch daily.json for leadership thought + ops content
   let daily = null;
@@ -4495,6 +4577,7 @@ async function renderFormLeaderboard() {
       const os = await r.json();
       if (os.windowLabel) winLabel = os.windowLabel;
       if (os.ytdSubmitted) ytd = { year: os.ytdYear, submitted: os.ytdSubmitted, filled: os.ytdFilled || 0 };
+      else if (os.prevYearSubmitted) ytd = { year: os.prevYear, submitted: os.prevYearSubmitted, filled: os.prevYearFilled || 0, final: true };
       if (os.people && os.people.length) {
         // Rank by FILL RATE with a 10-chance floor (same methodology as the
         // Form Compliance section — percentages, not raw counts), tie-broken
@@ -4527,8 +4610,8 @@ async function renderFormLeaderboard() {
     <div style="background:#1F3864; border:2px solid #BF8F00; border-radius:12px; padding:14px 18px; margin-bottom:14px; display:flex; align-items:center; gap:18px; flex-wrap:wrap;">
       <div style="font-size:44px; font-weight:900; color:#FFD966; letter-spacing:1px; line-height:1; font-variant-numeric:tabular-nums;">${ytd.submitted.toLocaleString()}</div>
       <div style="flex:1; min-width:220px;">
-        <div style="font-size:11px; font-weight:800; letter-spacing:1.6px; text-transform:uppercase; color:#FFD966;">OWL Forms Submitted &mdash; ${ytd.year} Running Tally</div>
-        <div style="font-size:12.5px; color:rgba(255,255,255,.88); margin-top:3px;">${ytd.filled.toLocaleString()} carried real detail from the field. Every form gets read &mdash; this number is the crew's voice, growing every day.</div>
+        <div style="font-size:11px; font-weight:800; letter-spacing:1.6px; text-transform:uppercase; color:#FFD966;">OWL Forms Submitted &mdash; ${ytd.year} ${ytd.final ? 'Final Tally' : 'Running Tally'}</div>
+        <div style="font-size:12.5px; color:rgba(255,255,255,.88); margin-top:3px;">${ytd.filled.toLocaleString()} carried real detail from the field. Every form gets read &mdash; ${ytd.final ? `that's the crew's voice for ${ytd.year}. The ${ytd.year + 1} count starts with the first form in.` : "this number is the crew's voice, growing every day."}</div>
       </div>
     </div>` : ''}
     <div style="background:var(--card,#fff); border:2px solid #BF8F00; border-radius:12px; overflow:hidden; margin-bottom:20px;">
@@ -5772,6 +5855,7 @@ let _formqc = null;
 let _ssreview = null;
 let _compstats = null;
 let _gpshealth = null;
+let _yearend = null, _yeExtra = {};   // yearend.json: Matt's Year-End Compliance Review, group numbers only (Mike 1/1/2027)
 let _workvol = null;   // workvolume.json: Matt's shift counts by month, totals by job type only (no customers)
 
 // Trailer GPS health (Matt Croom's Friday Samsara report → gpshealth.json).
@@ -5923,8 +6007,20 @@ async function renderJobLog() {
     const rw = await fetch('workvolume.json?_=' + Date.now(), { cache: 'no-store' });
     if (rw.ok) _workvol = await rw.json();
   } catch (e) { _workvol = null; }
+  try {
+    const ry = await fetch('yearend.json?_=' + Date.now(), { cache: 'no-store' });
+    if (ry.ok) _yearend = await ry.json();
+    if (_yearend) {
+      const [ro, rf] = await Promise.all([fetch('owlstats.json?_=' + Date.now(), { cache: 'no-store' }), fetch('formcompliance.json?_=' + Date.now(), { cache: 'no-store' })]);
+      const os = ro.ok ? await ro.json() : {}, fc = rf.ok ? await rf.json() : {};
+      _yeExtra = {
+        owl: os.prevYear === _yearend.year ? os.prevYearSubmitted : (os.ytdYear === _yearend.year ? os.ytdSubmitted : null),
+        daily: fc.ytdYear === _yearend.year || (!fc.ytdYear && (fc.months || []).every(m => m.year === _yearend.year)) ? fc.ytdPct : null,
+      };
+    }
+  } catch (e) { _yearend = null; }
   const dayList = (_joblog.days || []).filter(d => d.jobs).map(d => d.date).sort().reverse();
-  if (!_jlView || (_jlView !== 'flags' && _jlView !== 'trends' && _jlView !== 'qc' && _jlView !== 'review' && _jlView !== 'compstats' && _jlView !== 'volume' && !dayList.includes(_jlView))) {
+  if (!_jlView || (_jlView !== 'flags' && _jlView !== 'yearend' && _jlView !== 'trends' && _jlView !== 'qc' && _jlView !== 'review' && _jlView !== 'compstats' && _jlView !== 'volume' && !dayList.includes(_jlView))) {
     _jlView = dayList[0] || 'trends';
   }
   _jlPaint();
@@ -6257,6 +6353,7 @@ function _jlPaint() {
     return `<button onclick="renderJobLogView('${id}')" style="flex-shrink:0; border:2px solid ${c}; border-bottom:${on ? '2px solid #fff' : `2px solid ${c}`}; background:${on ? '#fff' : c}; color:${on ? c : '#fff'}; border-radius:8px 8px 0 0; padding:7px 12px; font-size:12px; font-weight:800; cursor:pointer; white-space:nowrap;">${label}</button>`;
   };
   const tabs =
+    (_yearend ? chip('yearend', `&#127942; ${_yearend.year} YEAR IN REVIEW`, { color: '#1e3a5f' }) : '') +
     chip('flags', `&#9888; RED FLAGS${flagged.length ? ` (${flagged.length})` : ''}`, { color: '#b00020' }) +
     chip('trends', '&#128200; TRENDS', { color: '#375623' }) +
     (_formqc ? chip('qc', '&#10003; FORM QC', { color: '#BF8F00' }) : '') +
@@ -6804,6 +6901,8 @@ function _jlPaint() {
       ${spWrap}
       ${_gpsCardHtml(_gpshealth, false)}
       ${wkHtml}`;
+  } else if (_jlView === 'yearend' && _yearend) {
+    body = _yearEndView(_yearend, _yeExtra);
   } else if (_jlView === 'volume' && _workvol && (_workvol.regions || []).length) {
     // Matt's shift counts by month (Mike 12/29/2026: totals only, no customer names)
     const wv = _workvol, fmt = n => (n == null ? '' : Number(n).toLocaleString('en-US'));
@@ -6853,7 +6952,7 @@ function _jlPaint() {
       <button onclick="shareJobLogPDF()" style="flex-shrink:0; background:#fff; color:var(--navy); border:2px solid var(--gold); border-radius:8px; padding:9px 14px; font-size:12.5px; font-weight:800; cursor:pointer;">&#128196; Share PDF</button>
     </div>
     <div style="display:flex; gap:4px; overflow-x:auto; padding:0 0 0 2px; margin-bottom:0;">${tabs}</div>
-    <div style="border-top:2px solid ${_jlView === 'flags' ? '#b00020' : _jlView === 'trends' ? '#375623' : _jlView === 'qc' ? '#BF8F00' : _jlView === 'review' ? '#7f1d1d' : _jlView === 'compstats' ? '#0f766e' : _jlView === 'volume' ? '#475569' : 'var(--navy)'}; padding-top:12px;">${body}</div>
+    <div style="border-top:2px solid ${_jlView === 'flags' ? '#b00020' : _jlView === 'trends' ? '#375623' : _jlView === 'qc' ? '#BF8F00' : _jlView === 'review' ? '#7f1d1d' : _jlView === 'compstats' ? '#0f766e' : _jlView === 'volume' ? '#475569' : _jlView === 'yearend' ? '#1e3a5f' : 'var(--navy)'}; padding-top:12px;">${body}</div>
     <div style="font-size:11px; color:var(--muted); text-align:center; margin:14px 0;">Jobs deduped by well + day &middot; form counts reconcile with the OWL leaderboard &middot; flags and PSMS topics mined from the crews' own notes</div>`;
 }
 
