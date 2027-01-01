@@ -3,10 +3,10 @@
  "since": "2026-09-17",
  "source": "FieldForce job forms \u00b7 Exxon OWL daily export \u00b7 jobs deduped by well+day",
  "tiles": {
-  "weekJobs": 85,
-  "weekForms": 98,
+  "weekJobs": 95,
+  "weekForms": 109,
   "weekFlagRate": 1,
-  "weekWells": 78,
+  "weekWells": 86,
   "weekCrews": 24
  },
  "days": [
@@ -329,10 +329,130 @@
    "Maintenance": 0,
    "Well Testing": 0,
    "Other": 0
+  },
+  {
+   "date": "2026-12-31",
+   "forms": 11,
+   "jobs": 10,
+   "flags": 0,
+   "AGT": 10,
+   "Maintenance": 0,
+   "Well Testing": 0,
+   "Other": 0
   }
  ],
  "repeatFlagWells": [],
  "recent": [
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "University 1-32 5h",
+   "crew": "Justin Fontenot",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Tubb",
+   "crew": "Robert Henigan",
+   "cm": "Victor Cruz",
+   "note": "Atmospheric Monitoring \u2014 Robert Henigan",
+   "psms": "Atmospheric Monitoring",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "TXL 35 unit 1 3842SH",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "TXL 27 unit 3 1071JH",
+   "crew": "Luis Zarate",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "TXL 27 Unit3 1072 1071JH",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "Nobles a 2810",
+   "crew": "Michael Jobe",
+   "cm": "Victor Cruz",
+   "note": "Crew showed up got set up went right to work",
+   "psms": "Operational Discipline",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "CASS-COUNTISS 20N 14H",
+   "crew": "Marcos Morales",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) William Jimmy Cooper",
+   "crew": "William Jimmy Cooper",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Tyrell Sanders",
+   "crew": "Tyrell Sanders",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
+  {
+   "date": "2026-12-31",
+   "category": "AGT",
+   "jobType": "",
+   "well": "(no location) Humberto Marquez-Salazar",
+   "crew": "Humberto Marquez-Salazar",
+   "cm": "",
+   "note": "",
+   "psms": "",
+   "flag": false
+  },
   {
    "date": "2026-12-30",
    "category": "AGT",
