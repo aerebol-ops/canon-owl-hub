@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "week": 29,
-  "day": 4,
+  "day": 5,
   "topicWeek": 6,
   "displayWeek": 20,
   "cycle": 3,
@@ -11,11 +11,11 @@
     "topic": "Driving · Journey Management",
     "marker": "New Year's — a driving week, fittingly: everyone home safe, every morning on time"
   },
-  "openingMessage": "Every crew in the field comes home today. That's not a goal — that's the standard. Here's how we hold it.",
+  "openingMessage": "The field doesn't care how your morning started. It cares whether you're ready. Let's make sure we are.",
   "openingAttribution": null,
-  "openingWhy": "A man goes down at a thief hatch and every good hand's first instinct is to run to him. That instinct — no air, no test — is how one man down becomes three. The standard exists so that nobody's best instinct becomes the worst decision of his life.",
+  "openingWhy": "H2S doesn't know you slept bad, fought with the house, or that the truck's AC quit. A hundred ppm at the hatch is a hundred ppm. The gas shows up ready every single day. The only question on the table is whether you do.",
   "formCounts": [],
-  "leadershipThought": "Journey management is not paperwork for long hauls. It's somebody knowing where you are, what route you're on, and when to worry. On a lease road at 2 AM, that call-in is your attendant.",
+  "leadershipThought": "Awareness means you notice things before they become incidents — the crossing traffic at the gate, the eyes drooping in the driver's seat, the speed creeping up. That is not luck. That is discipline built over time.",
   "yesterdaysJobs": {
     "date": "2026-12-30",
     "label": "Wednesday, December 30",
@@ -135,40 +135,40 @@
   "opsDate": "2026-07-22",
   "opsContent": "<strong>Active Jobs (2026-07-22):</strong><br>No active jobs captured.<br><strong>Carry-Forward:</strong><br>None noted.",
   "lessonsLearned": null,
-  "exxonMoments": "<strong>Operational Discipline — Jorge Castillo</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Jorge Castillo]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>Educated crews in wind direction awareness and how muster points change based on wind direction.</span><br><br><strong>The crew followed all safety procedures, maintained communication, and rema</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Stefanie Kirschke / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Continue reinforcing hazard awareness, following LSRAs, and maintaining continuous atmospheric monitoring to ensure the safety of all personnel during future operations.</span><br><br><strong>The crew accessed the cellar and ensured proper safety measures were in pla</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Nathan Contreras / Rolando Flores 1099]</span> <span style='font-size:12px;color:#666;'>(Atmospheric Monitoring)</span><br><span style='font-size:13px;'>Continue to improve communication and hazard awareness before entering the cellar, and maintain atmospheric testing and safety controls throughout the job.</span><br><br><strong>Good communication and awareness of nearby operations</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Stefanie Kirschke]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>Good communication and awareness of nearby operations. The horsehead was not</span><br><br><strong>The crew communicated effectively, followed the LSRAs, and maintained good</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[1099 Rolando Flores]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>The crew communicated effectively, followed the LSRAs, and maintained good awareness</span>",
+  "exxonMoments": "<strong>Spotter was spotting the forklift driver and tag liner was making sure the</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[1099 Rolando Flores]</span> <span style='font-size:12px;color:#666;'>(Mobile Equipment)</span><br><span style='font-size:13px;'>Spotter was spotting the forklift driver and tag liner was making sure the pieces didn't go</span><br><br><strong>Crew was communicating, spotter was there to spot the forklift driver</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[1099 Rolando Flores]</span> <span style='font-size:12px;color:#666;'>(Mobile Equipment)</span><br><span style='font-size:13px;'>Crew was communicating, spotter was there to spot the forklift driver</span><br><br><strong>Forklift driver didn't move the forklift until he saw his spotter in place</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[1099 Hayden Haugh]</span> <span style='font-size:12px;color:#666;'>(Mobile Equipment)</span><br><span style='font-size:13px;'>Forklift driver didn't move the forklift until he saw his spotter in place ready to go.</span><br><br><strong>Exclusion Zone Breach — Third-Party Personnel (Near Miss)</strong> <span style='font-size:12px;color:#666;'>(Line of Fire)</span><br><span style='font-size:13px;'>When SimOps create unplanned traffic near your exclusion zone, proactive interception by all crew members — not just the safety tech — is what prevents a line-of-fire exposure.</span><br><br><strong>Operational Discipline — Cindy Smith</strong> <span style='font-size:12px;color:#888;font-style:italic;'>[Cindy Smith]</span> <span style='font-size:12px;color:#666;'>(Operational Discipline)</span><br><span style='font-size:13px;'>Verify conditions, brief all personnel, and leave the location better than you found it.</span>",
   "fieldNews": [
     {
       "type": "good",
-      "headline": "Bryan Medlin — This was a reconnection job",
-      "detail": "Well the flow line was reconnected without any issues.",
+      "headline": "Ruben Rojo — Disconnect of pipeline and replacement with flanges",
+      "detail": "Nothing to improve on.",
+      "psms": "Atmospheric Monitoring",
+      "level": null
+    },
+    {
+      "type": "good",
+      "headline": "Luis Zarate — Crew connected to the casing to blow down well",
+      "detail": "Continue to grow communication with crew and MT.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Ruben Rojo — Reconnect of well parts back into wellhead",
-      "detail": "Nothing to improve upon.",
+      "headline": "Robert King — Job scope was converting the well",
+      "detail": "No issue observed in job scope.",
       "psms": "Operational Discipline",
       "level": null
     },
     {
       "type": "good",
-      "headline": "William Jimmy Cooper — Discussion of Job and hazards",
-      "detail": "Discuss safety more in depth.",
-      "psms": "Operational Discipline",
+      "headline": "Otibio Jones — Disconnected flowline from wellhead",
+      "detail": "Introduce myself to a crew member I don't know.",
+      "psms": "Atmospheric Monitoring",
       "level": null
     },
     {
       "type": "good",
-      "headline": "Cindy Smith — The Zealous crew reconnected as much of the flowline as they could, as more",
-      "detail": "Communication is key.",
-      "psms": "Operational Discipline",
-      "level": null
-    },
-    {
-      "type": "good",
-      "headline": "Luis Zarate — Crew connected open top to the surface casing valve to bleed down pressure",
-      "detail": "Continue growing communication with MT and crew.",
+      "headline": "Baldemar Bracamontes — Job is completed with no accident or any triggers",
+      "detail": "Had pretask briefing outlining everybody's role and any potential hazards that are associated with the job task at hand. Make sure everyone on location understood all LSR",
       "psms": "Operational Discipline",
       "level": null
     },
@@ -180,8 +180,8 @@
       "psms": "OWL Program"
     }
   ],
-  "todaysChallenge": "Run your monitor check the full way today — pump, tubing, cal date, mode — not the short way. How you do it every day is how you'll do it the day it matters.",
-  "todaysChallengeSubtext": "“Practice does not make perfect. Only perfect practice makes perfect.” — Vince Lombardi",
+  "todaysChallenge": "Good week so far? Don't coast on it. Find one thing on today's job you can do a notch better than yesterday, and do it.",
+  "todaysChallengeSubtext": "“Handle success like you handle failure — with grace and a hunger to improve.” — Pat Summitt",
   "compliance": {
     "weekOf": "Week of December 28, 2026",
     "metrics": [
@@ -202,35 +202,5 @@
       }
     ],
     "footerNote": "Live from Daily Internal Compliance — Mon through Wed 12/30"
-  },
-  "specialFocus": {
-    "week": 29,
-    "until": "2026-12-31",
-    "title": "New Year's Eve: Finish 2026 Strong, Get Home Safe",
-    "why": "<p style='margin:0 0 8px;font-size:14px;line-height:1.5;'><b>Alex, it's the last day of 2026.</b> We said finish strong, protect the group, talk early. Today we do all three and get everyone home for New Year's.</p><div style='display:flex;flex-wrap:wrap;gap:10px;'><div style='flex:1 1 260px;border:1px solid #b7d8bb;border-top:5px solid #166534;border-radius:8px;padding:10px 12px;background:#f3faf4;'><div style='font-weight:800;color:#166534;margin-bottom:6px;'>&#9312; THANK YOU: clean records</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Daniel Medrano:</b> truck inspection with all fourteen checks clear.</li><li style='margin:0 0 4px;'><b>Hayden Haugh:</b> a complete H2S daily on the night shift.</li><li style='margin:0 0 4px;'><b>Rolando Flores:</b> a complete H2S daily at Junior Mint W2.</li><li style='margin:0 0 4px;'><b>Josh Blassingame:</b> both dailies in, and when one ran late, said so in the comments instead of leaving it to be found.</li></ul><div style='font-size:13px;color:#1a2233;margin-top:8px;padding:6px 10px;background:#e6f4e8;border-radius:6px;line-height:1.45;'><b>Saying it before someone has to find it</b> is communication too.</div></div><div style='flex:1 1 260px;border:1px solid #b9c8da;border-top:5px solid #1f3a5f;border-radius:8px;padding:10px 12px;background:#f5f8fc;'><div style='font-weight:800;color:#1f3a5f;margin-bottom:6px;'>&#9313; THIS WEEK, ONE MORE TIME</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>Monday: stay diligent, finish strong.</b> Exxon runs out of Midland now. New yard, same steps.</li><li style='margin:0 0 4px;'><b>Tuesday: protect the group.</b> We're only as good as our last job.</li><li style='margin:0 0 4px;'><b>Wednesday: talk early.</b> The pivots worked because the calls went out and got confirmed back.</li><li style='margin:0 0 4px;'><b>Today: put all three together</b> and get everybody home.</li></ul></div><div style='flex:1 1 260px;border:1px solid #f3d39b;border-top:5px solid #b45309;border-radius:8px;padding:10px 12px;background:#fffbf0;'><div style='font-weight:800;color:#b45309;margin-bottom:6px;'>&#9314; HOME SAFE FOR NEW YEAR'S</div><ul style='margin:0;padding-left:20px;font-size:13.5px;line-height:1.5;'><li style='margin:0 0 4px;'><b>New Year's Eve roads:</b> impaired and distracted drivers are out early. Drive for them too.</li><li style='margin:0 0 4px;'><b>Stagger your departure</b> and keep <b>one mile</b> between crews.</li><li style='margin:0 0 4px;'><b>Don't race the countdown home.</b> Get there the safe way.</li><li style='margin:0 0 4px;'><b>Celebrating tonight?</b> Have your ride home planned before it starts. Look out for each other.</li></ul><div style='font-size:13px;color:#1a2233;margin-top:8px;padding:6px 10px;background:#fdf0d5;border-radius:6px;line-height:1.45;'><b>Happy New Year</b> to you and your families. Last forms of 2026 in tonight, so 2027 starts clean.</div></div></div><div style='margin-top:8px;padding:8px 12px;background:#fff6f5;border:1px solid #f1c0bb;border-radius:6px;font-size:13.5px;line-height:1.45;color:#1a2233;'><b style='color:#b91c1c;'>&#9888;&#65039; Read your work order before you leave.</b> Below grade means the Davit Arm goes with you.</div><div style='margin-top:8px;font-size:12.5px;color:#5b6670;line-height:1.45;'><b>Five minutes:</b> thank-yous (1) &middot; the week in one line each (1) &middot; round the room (2) &middot; home safe, Happy New Year (1).</div>",
-    "standardLabel": "New Year's Eve",
-    "standard": [
-      "<b>Same steps, last day or not.</b> Diligent and smart.",
-      "<b>Talk early, confirm back.</b>",
-      "<b>Stagger departures, one mile between crews.</b>",
-      "<b>Phone down.</b> Pull over to make the call.",
-      "<b>Every form in tonight,</b> so 2027 starts clean."
-    ],
-    "questions": [
-      "What's one thing from this week you're taking into 2027?",
-      "Who's working tonight and tomorrow, and how are we getting them home safe?",
-      "What's your plan to get home safe tonight?"
-    ],
-    "nonNegotiable": "Finish strong, get home safe. Happy New Year. We all go home.",
-    "sprinkle": {
-      "opening": "Last day of 2026. Monday: finish strong. Tuesday: protect the group. Wednesday: talk early. Today we put all three together and get everyone home for New Year's.",
-      "openingWhy": "New Year's Eve is one of the worst nights of the year on the road. Tired crews, holiday traffic and impaired drivers all share the same highway. Everything we talked about this week, staying diligent, looking out for each other, calling it early, is what gets every one of us home tonight.",
-      "psms": "New Year's Eve roads: impaired and distracted drivers are out early. Drive for them too, keep one mile between crews, and pull over to make the call.",
-      "findings": "Last forms of 2026: every field answered, photos taken today, in tonight. Let 2027 start with a clean record.",
-      "recognition": "Name someone who protected the group this week: a pivot that worked, a teammate pulled back in, a call made early.",
-      "challenge": "Finish the year the way we want to start the next one: every step, every form, every call. Then get home safe.",
-      "challengeSub": "Stay diligent. Protect the group. Talk early. Home safe. Happy New Year.",
-      "thought": "How you finish is what people remember. The last job of the year carries our name into the next one. Finish it right, together, and let's start 2027 the same way."
-    }
   }
 }
